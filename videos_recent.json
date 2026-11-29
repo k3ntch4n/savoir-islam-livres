@@ -1,69 +1,40 @@
 {
- "generated_at": "2026-11-28T15:12:16+00:00",
+ "generated_at": "2026-11-29T15:14:56+00:00",
  "channels": [
-  {
-   "handle": "lesentierdusalut",
-   "title": "Sentier du Salut",
-   "videos": [
-    {
-     "id": "XHKUtzZdHQU",
-     "title": "🎥 ‘Umdat al-Ahkam - Cours n°50 - Le gaspillage d’eau pour al-wudhu",
-     "date": "2026-11-28T15:00:13Z"
-    }
-   ]
-  },
-  {
-   "handle": "BilalAbouHafsa",
-   "title": "Bilal Abou Hafsa",
-   "videos": [
-    {
-     "id": "f8HgUhpGNLw",
-     "title": "Se marier dans le dos de ses parents ou de sa famille.",
-     "date": "2026-11-28T11:48:11Z"
-    },
-    {
-     "id": "FzJm3_mJrDg",
-     "title": "Les méfaits du divorce [ Partie 2/2 ]",
-     "date": "2026-11-27T11:17:30Z"
-    }
-   ]
-  },
-  {
-   "handle": "sofianibnmoubarak",
-   "title": "Sofian ibn Moubarak - سفيان بن مبارك",
-   "videos": [
-    {
-     "id": "yW4LIfrkp5w",
-     "title": "La foi aux messagers (Niveau 2 - Cours n°6)",
-     "date": "2026-11-28T07:59:20Z"
-    },
-    {
-     "id": "4awEVKhd2cY",
-     "title": "La foi aux livres (Niveau 2 - Cours n°5)",
-     "date": "2026-11-27T07:55:29Z"
-    }
-   ]
-  },
-  {
-   "handle": "salmanbassa",
-   "title": "Salman Bassa (da'wah salafiyyah)",
-   "videos": [
-    {
-     "id": "xHoeMk1Cax8",
-     "title": "L'homme qui tua 99 personnes 🎙️ Salman Bassa",
-     "date": "2026-11-28T05:52:05Z"
-    },
-    {
-     "id": "cJ283VtCYiM",
-     "title": "(9) Explication du livre « Les trois fondements et leurs preuves » 🎙️ Salman Bassa",
-     "date": "2026-11-26T21:27:35Z"
-    }
-   ]
-  },
   {
    "handle": "islamlegifere",
    "title": "ISLAM LÉGIFÉRÉ",
    "videos": [
+    {
+     "id": "d21SIg2M3tQ",
+     "title": "Invocation à dire pour dissiper la tristesse - Sofian Ibn Moubarak #islam",
+     "date": "2026-11-29T14:34:07Z"
+    },
+    {
+     "id": "EZLdR8pAoSQ",
+     "title": "4- Elle se rend parfois à la mosquée pour la prière en commun (dernière partie)",
+     "date": "2026-11-29T10:33:00Z"
+    },
+    {
+     "id": "b42YJKCPRno",
+     "title": "Retarder la prière ? - Cheikh Tchalabi",
+     "date": "2026-11-29T08:36:32Z"
+    },
+    {
+     "id": "0jFIQlGxgPs",
+     "title": "Dois-je lui faire le rappel ? - Cheikh Tchalabi",
+     "date": "2026-11-28T17:56:28Z"
+    },
+    {
+     "id": "FDk4V8w-xvU",
+     "title": "29- Quelques fawaid concernant le jeûne - Partie 2",
+     "date": "2026-11-28T17:00:26Z"
+    },
+    {
+     "id": "2lrVDmcayb8",
+     "title": "29- Quelques fawaid concernant le jeûne - Partie 1",
+     "date": "2026-11-28T17:00:23Z"
+    },
     {
      "id": "sONEX5qVY78",
      "title": "4- Elle se rend parfois à la mosquée pour la prière en commun (partie 2)",
@@ -83,31 +54,121 @@
      "id": "sn_kN_Tbn4E",
      "title": "L'avis du cheikh Al Albani sur le Niqab - Cheikh Tchalabi",
      "date": "2026-11-26T16:22:45Z"
+    }
+   ]
+  },
+  {
+   "handle": "BilalAbouHafsa",
+   "title": "Bilal Abou Hafsa",
+   "videos": [
+    {
+     "id": "yQc56da5YiM",
+     "title": "29 novembre 2026",
+     "date": "2026-11-29T12:32:27Z"
     },
     {
-     "id": "gtJkZlgIBEg",
-     "title": "27- Les personnes dispensées du jeûne",
-     "date": "2026-11-26T14:04:00Z"
+     "id": "f8HgUhpGNLw",
+     "title": "Se marier dans le dos de ses parents ou de sa famille.",
+     "date": "2026-11-28T11:48:11Z"
     },
     {
-     "id": "j9m3xgJpovg",
-     "title": "4- Elle se rend parfois à la mosquée pour la prière en commun (partie 1)",
-     "date": "2026-11-26T10:32:02Z"
+     "id": "FzJm3_mJrDg",
+     "title": "Les méfaits du divorce [ Partie 2/2 ]",
+     "date": "2026-11-27T11:17:30Z"
+    }
+   ]
+  },
+  {
+   "handle": "gghuraba",
+   "title": "ghuraba",
+   "videos": [
+    {
+     "id": "1Y90NNDLTsY",
+     "title": "Relations intimes : la voie anale et la bouche, quel jugement ? | Cheikh Salih As-Souhaymi",
+     "date": "2026-11-29T11:25:27Z"
     },
     {
-     "id": "nP4fjhhDox0",
-     "title": "7- Explication de la sourate An-Naba",
-     "date": "2026-11-26T10:00:05Z"
+     "id": "d8mAxNrIHuE",
+     "title": "Nuit de noces : ton épouse n'est PAS vierge, que faire ? | Cheikh Aziz Farhan Al-Anizi",
+     "date": "2026-11-28T18:46:56Z"
     },
     {
-     "id": "XXD993oicis",
-     "title": "Tu es très proche d'Allah pourquoi tu ne l'invoques pas ? - Cheikh Tchalabi #islam",
-     "date": "2026-11-26T06:54:51Z"
+     "id": "xTJpWyhVQjo",
+     "title": "Comment se RAPPROCHER d'Allah et se tourner vers l'AU-DELA ? Cheikh Khalid Isma'il",
+     "date": "2026-11-27T16:22:13Z"
     },
     {
-     "id": "uZ8wdovR07M",
-     "title": "2/3 - Elle adore son Seigneur, elle accomplit les cinq prières obligatoires",
-     "date": "2026-11-25T19:59:02Z"
+     "id": "XhUfX5zUY8Q",
+     "title": "Mémorise cette INVOCATION : elle te SUFFIRA // Cheikh Aziz Farhan",
+     "date": "2026-11-27T13:55:34Z"
+    },
+    {
+     "id": "7Tl2iJTDejk",
+     "title": "RIEN ne pourra te nuire (INVOCATION) Cheikh Aziz Farhan #shortislamic #invocationislamique",
+     "date": "2026-11-27T09:36:50Z"
+    },
+    {
+     "id": "3ffEZJkWwQE",
+     "title": "Allah t'empêche de devenir RICHE ? Un signe de Son AMOUR envers toi ? | Cheikh Abd ar-Razzaq al-Badr",
+     "date": "2026-11-26T18:28:32Z"
+    },
+    {
+     "id": "eDHscgG4LEQ",
+     "title": "Tu essayes de JEUNER mais ça augmente tes DESIRS ? Cheikh Muhammad Bazmoul",
+     "date": "2026-11-26T16:43:16Z"
+    }
+   ]
+  },
+  {
+   "handle": "salmanbassa",
+   "title": "Salman Bassa (da'wah salafiyyah)",
+   "videos": [
+    {
+     "id": "jcm0szbEx-Y",
+     "title": "Sacrifier sur le pas de porte de sa nouvelle maison 🎙️ Salman Bassa",
+     "date": "2026-11-29T09:28:41Z"
+    },
+    {
+     "id": "xHoeMk1Cax8",
+     "title": "L'homme qui tua 99 personnes 🎙️ Salman Bassa",
+     "date": "2026-11-28T05:52:05Z"
+    },
+    {
+     "id": "cJ283VtCYiM",
+     "title": "(9) Explication du livre « Les trois fondements et leurs preuves » 🎙️ Salman Bassa",
+     "date": "2026-11-26T21:27:35Z"
+    }
+   ]
+  },
+  {
+   "handle": "Abdullahalalbani",
+   "title": "Abdullah Al Albani",
+   "videos": [
+    {
+     "id": "iSd8FeT4JIE",
+     "title": "Les 3 fondements",
+     "date": "2026-11-29T05:44:29Z"
+    }
+   ]
+  },
+  {
+   "handle": "fatwasfr",
+   "title": "FatwasFr",
+   "videos": [
+    {
+     "id": "2z0fhSh2NJ8",
+     "title": "🎙️Se rappeler la mort rend heureux !Cheikh 'Aziz Farhan Al 'Anizi",
+     "date": "2026-11-28T19:18:06Z"
+    },
+    {
+     "id": "JneadPW2f7E",
+     "title": "🎙️S’associer avec un commerçant qui vend du tabac ? Cheikh 'Aziz Farhan Al 'Anizi",
+     "date": "2026-11-27T18:56:44Z"
+    },
+    {
+     "id": "TM8uDA5Tlu8",
+     "title": "🎙️Un conseil à ceux qui vapotent !Cheikh 'Aziz Farhan Al 'Anizi",
+     "date": "2026-11-26T18:16:13Z"
     }
    ]
   },
@@ -115,6 +176,11 @@
    "handle": "omradusavoir",
    "title": "Omra DuSavoir",
    "videos": [
+    {
+     "id": "R47dW4Hkzfg",
+     "title": "Aïcha : pourquoi les plus grands compagnons venaient-ils la consulter ?",
+     "date": "2026-11-28T17:27:34Z"
+    },
     {
      "id": "S2aO0rqTs94",
      "title": "Ce que demanderont les gens de l'Enfer… et la réponse qu'ils recevront",
@@ -129,32 +195,33 @@
      "id": "fuE87clCddk",
      "title": "Ce moment du vendredi où Allah exauce les invocations",
      "date": "2026-11-26T17:51:55Z"
-    },
-    {
-     "id": "NiFhNAoKbS4",
-     "title": "Jésus (‘Îsâ) passera par cette vallée lorsqu'il reviendra : la connais-tu ?",
-     "date": "2026-11-25T18:09:47Z"
     }
    ]
   },
   {
-   "handle": "fatwasfr",
-   "title": "FatwasFr",
+   "handle": "lesentierdusalut",
+   "title": "Sentier du Salut",
    "videos": [
     {
-     "id": "JneadPW2f7E",
-     "title": "🎙️S’associer avec un commerçant qui vend du tabac ? Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-11-27T18:56:44Z"
+     "id": "XHKUtzZdHQU",
+     "title": "🎥 ‘Umdat al-Ahkam - Cours n°50 - Le gaspillage d’eau pour al-wudhu",
+     "date": "2026-11-28T15:00:13Z"
+    }
+   ]
+  },
+  {
+   "handle": "sofianibnmoubarak",
+   "title": "Sofian ibn Moubarak - سفيان بن مبارك",
+   "videos": [
+    {
+     "id": "yW4LIfrkp5w",
+     "title": "La foi aux messagers (Niveau 2 - Cours n°6)",
+     "date": "2026-11-28T07:59:20Z"
     },
     {
-     "id": "TM8uDA5Tlu8",
-     "title": "🎙️Un conseil à ceux qui vapotent !Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-11-26T18:16:13Z"
-    },
-    {
-     "id": "SdYQIMIl5Fw",
-     "title": "🎙️Une erreur de Qibla annule-t-elle tes prières ? Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-11-25T19:06:14Z"
+     "id": "4awEVKhd2cY",
+     "title": "La foi aux livres (Niveau 2 - Cours n°5)",
+     "date": "2026-11-27T07:55:29Z"
     }
    ]
   },
@@ -186,52 +253,6 @@
    ]
   },
   {
-   "handle": "gghuraba",
-   "title": "ghuraba",
-   "videos": [
-    {
-     "id": "xTJpWyhVQjo",
-     "title": "Comment se RAPPROCHER d'Allah et se tourner vers l'AU-DELA ? Cheikh Khalid Isma'il",
-     "date": "2026-11-27T16:22:13Z"
-    },
-    {
-     "id": "XhUfX5zUY8Q",
-     "title": "Mémorise cette INVOCATION : elle te SUFFIRA // Cheikh Aziz Farhan",
-     "date": "2026-11-27T13:55:34Z"
-    },
-    {
-     "id": "7Tl2iJTDejk",
-     "title": "RIEN ne pourra te nuire (INVOCATION) Cheikh Aziz Farhan #shortislamic #invocationislamique",
-     "date": "2026-11-27T09:36:50Z"
-    },
-    {
-     "id": "3ffEZJkWwQE",
-     "title": "Allah t'empêche de devenir RICHE ? Un signe de Son AMOUR envers toi ? | Cheikh Abd ar-Razzaq al-Badr",
-     "date": "2026-11-26T18:28:32Z"
-    },
-    {
-     "id": "eDHscgG4LEQ",
-     "title": "Tu essayes de JEUNER mais ça augmente tes DESIRS ? Cheikh Muhammad Bazmoul",
-     "date": "2026-11-26T16:43:16Z"
-    },
-    {
-     "id": "r4jAWYUQSAg",
-     "title": "Si Allah te PRIVES de ce que tu DESIRES, rappelle toi de cette RÈGLE absolue! Cheikh Khalid Isma'il",
-     "date": "2026-11-26T15:00:12Z"
-    },
-    {
-     "id": "B33JAWoozq4",
-     "title": "Tu veux être au paradis AVEC le prophète et les gens de HAUT rang ? Cheikh Khalid Isma'il  #shorts",
-     "date": "2026-11-25T22:27:19Z"
-    },
-    {
-     "id": "Jz6FTydjKYw",
-     "title": "Ton BONHEUR dépend UNIQUEMENT d'Allah ! Cheikh Khalid Isma'il #islam #bonheur #shorts",
-     "date": "2026-11-25T21:26:06Z"
-    }
-   ]
-  },
-  {
    "handle": "islam_les_sentiers_du_savoir",
    "title": "Islam Les Sentiers du Savoir",
    "videos": [
@@ -255,21 +276,6 @@
      "id": "Ye2OwdqpKVg",
      "title": "51- L'explication des 3 fondements du cheikh Ibn 'Outhaymin",
      "date": "2026-11-26T15:25:19Z"
-    },
-    {
-     "id": "uO_rCAzURQQ",
-     "title": "50- L'explication des 3 fondements du cheikh Muhammad Ibn 'Abdil wahhāb par le cheikh Ibn 'Outhaymin",
-     "date": "2026-11-26T15:15:06Z"
-    },
-    {
-     "id": "Lg84WEmuM-Y",
-     "title": "8- Les repères de la sunnah exposés... du cheikh Hāfidh Al-hakami",
-     "date": "2026-11-26T15:04:20Z"
-    },
-    {
-     "id": "1gSDLXWRKQo",
-     "title": "45- Annotation au recueil de l'imam Al-nawawi par le cheikh Ibn 'Outhaymin",
-     "date": "2026-11-26T14:48:34Z"
     }
    ]
   }
