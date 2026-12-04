@@ -1,10 +1,135 @@
 {
- "generated_at": "2026-12-03T06:30:58+00:00",
+ "generated_at": "2026-12-04T14:28:22+00:00",
  "channels": [
+  {
+   "handle": "islam_les_sentiers_du_savoir",
+   "title": "Islam Les Sentiers du Savoir",
+   "videos": [
+    {
+     "id": "Skc3GCQrO9k",
+     "title": "BIOGRAPHIE DE L'IMAM MALIK",
+     "date": "2026-12-04T10:28:56Z"
+    },
+    {
+     "id": "-zThs7eY6yI",
+     "title": "COMMENT CHOISIR SON CONJOINT? (L'IMAM IBN BAZ)",
+     "date": "2026-12-01T10:44:51Z"
+    },
+    {
+     "id": "rQZEMiNkZN8",
+     "title": "ILS COMBATTENT NOS SOURCES AFIN DE NOUS ÉCARTER DE L'ISLAM",
+     "date": "2026-11-30T14:41:40Z"
+    }
+   ]
+  },
+  {
+   "handle": "salmanbassa",
+   "title": "Salman Bassa (da'wah salafiyyah)",
+   "videos": [
+    {
+     "id": "YayqQcpjjlo",
+     "title": "Le vœu est une adoration étrange 🎙️ Salman Bassa",
+     "date": "2026-12-04T06:31:47Z"
+    },
+    {
+     "id": "qdk5AMgeEI0",
+     "title": "L'entraide dans la daʿwah 🎙️ du Cheikh Ṣāliḥ Āl ach-Cheikh",
+     "date": "2026-12-02T07:47:54Z"
+    },
+    {
+     "id": "70quLzECCPI",
+     "title": "Les huit conditions du repentir 🎙️ Salman Bassa",
+     "date": "2026-12-01T07:11:22Z"
+    }
+   ]
+  },
+  {
+   "handle": "BilalAbouHafsa",
+   "title": "Bilal Abou Hafsa",
+   "videos": [
+    {
+     "id": "J8EI1oFUXuU",
+     "title": "Ton argent est-il halal ? Livret A, crédit, assurance : le riba expliqué",
+     "date": "2026-12-03T19:00:34Z"
+    },
+    {
+     "id": "mP5Ke-ksY0w",
+     "title": "Ta vente est-elle valide en islam ? Les 7 conditions à connaître avant de vendre ou d'acheter.",
+     "date": "2026-12-01T18:30:32Z"
+    },
+    {
+     "id": "hD5lsRCSGUQ",
+     "title": "30 novembre 2026",
+     "date": "2026-11-30T12:03:02Z"
+    },
+    {
+     "id": "yQc56da5YiM",
+     "title": "29 novembre 2026",
+     "date": "2026-11-29T12:32:27Z"
+    }
+   ]
+  },
+  {
+   "handle": "ilyesabousouheyl",
+   "title": "Ilyes Abou Souheyl",
+   "videos": [
+    {
+     "id": "FDu2wOspywQ",
+     "title": "16-Tu sacrifies ton éternité pour quelques instants de plaisir",
+     "date": "2026-12-03T18:30:16Z"
+    }
+   ]
+  },
+  {
+   "handle": "omradusavoir",
+   "title": "Omra DuSavoir",
+   "videos": [
+    {
+     "id": "OGrQj-_VwFE",
+     "title": "Seule et dans la douleur : le moment le plus dur de la vie de Maryam - Épisode 1/3",
+     "date": "2026-12-03T17:47:02Z"
+    },
+    {
+     "id": "URdI0pAe-x0",
+     "title": "Ibn Bâz, Al-Albânî, Ibn Al-Uthaymîn, … : leur réaction face à une question religieuse",
+     "date": "2026-12-02T17:05:14Z"
+    },
+    {
+     "id": "nV32PkdUNCE",
+     "title": "Partir en Omra passé un certain âge ? Le conseil de Nasser",
+     "date": "2026-12-01T18:04:33Z"
+    },
+    {
+     "id": "elcXnywL53U",
+     "title": "Un père et son fils, muezzins à la mosquée du Prophète ﷺ",
+     "date": "2026-11-30T16:56:41Z"
+    },
+    {
+     "id": "WzgH-yMHHIk",
+     "title": "Tu crois qu’il est trop tard pour apprendre ? Regarde ce savant de 80 ans - Ibn ‘Aqîl",
+     "date": "2026-11-30T07:52:21Z"
+    }
+   ]
+  },
   {
    "handle": "islamlegifere",
    "title": "ISLAM LÉGIFÉRÉ",
    "videos": [
+    {
+     "id": "S5u-xLLqJHI",
+     "title": "33- Chapitre du pèlerinage",
+     "date": "2026-12-03T17:00:08Z"
+    },
+    {
+     "id": "wxncXkuPKRs",
+     "title": "Les derniers instants de la vie du prophète ﷺ - Abdullah Al Albani",
+     "date": "2026-12-03T13:35:12Z"
+    },
+    {
+     "id": "XSjs0Z4WcZo",
+     "title": "Il ne suffit pas d'avoir étudié auprès des savants - Souleymane Bebel",
+     "date": "2026-12-03T07:03:59Z"
+    },
     {
      "id": "RD3YbNs5jpM",
      "title": "5- Elle participe aux prières relatives aux deux fêtes (partie 2)",
@@ -44,47 +169,6 @@
      "id": "d21SIg2M3tQ",
      "title": "Invocation à dire pour dissiper la tristesse - Sofian Ibn Moubarak #islam",
      "date": "2026-11-29T14:34:07Z"
-    },
-    {
-     "id": "EZLdR8pAoSQ",
-     "title": "4- Elle se rend parfois à la mosquée pour la prière en commun (dernière partie)",
-     "date": "2026-11-29T10:33:00Z"
-    },
-    {
-     "id": "b42YJKCPRno",
-     "title": "Retarder la prière ? - Cheikh Tchalabi",
-     "date": "2026-11-29T08:36:32Z"
-    },
-    {
-     "id": "0jFIQlGxgPs",
-     "title": "Dois-je lui faire le rappel ? - Cheikh Tchalabi",
-     "date": "2026-11-28T17:56:28Z"
-    }
-   ]
-  },
-  {
-   "handle": "omradusavoir",
-   "title": "Omra DuSavoir",
-   "videos": [
-    {
-     "id": "URdI0pAe-x0",
-     "title": "Ibn Bâz, Al-Albânî, Ibn Al-Uthaymîn, … : leur réaction face à une question religieuse",
-     "date": "2026-12-02T17:05:14Z"
-    },
-    {
-     "id": "nV32PkdUNCE",
-     "title": "Partir en Omra passé un certain âge ? Le conseil de Nasser",
-     "date": "2026-12-01T18:04:33Z"
-    },
-    {
-     "id": "elcXnywL53U",
-     "title": "Un père et son fils, muezzins à la mosquée du Prophète ﷺ",
-     "date": "2026-11-30T16:56:41Z"
-    },
-    {
-     "id": "WzgH-yMHHIk",
-     "title": "Tu crois qu’il est trop tard pour apprendre ? Regarde ce savant de 80 ans - Ibn ‘Aqîl",
-     "date": "2026-11-30T07:52:21Z"
     }
    ]
   },
@@ -121,58 +205,6 @@
      "id": "4dFRLV2U9y0",
      "title": "Ce que tu as demandé TARDE à venir ? Ne sois PAS pressé | Cheikh Al-ʿUthaymîn #shortislamic",
      "date": "2026-11-30T11:47:01Z"
-    },
-    {
-     "id": "1Y90NNDLTsY",
-     "title": "Relations intimes : la voie anale et la bouche, quel jugement ? | Cheikh Salih As-Souhaymi",
-     "date": "2026-11-29T11:25:27Z"
-    },
-    {
-     "id": "d8mAxNrIHuE",
-     "title": "Nuit de noces : ton épouse n'est PAS vierge, que faire ? | Cheikh Aziz Farhan Al-Anizi",
-     "date": "2026-11-28T18:46:56Z"
-    }
-   ]
-  },
-  {
-   "handle": "salmanbassa",
-   "title": "Salman Bassa (da'wah salafiyyah)",
-   "videos": [
-    {
-     "id": "qdk5AMgeEI0",
-     "title": "L'entraide dans la daʿwah 🎙️ du Cheikh Ṣāliḥ Āl ach-Cheikh",
-     "date": "2026-12-02T07:47:54Z"
-    },
-    {
-     "id": "70quLzECCPI",
-     "title": "Les huit conditions du repentir 🎙️ Salman Bassa",
-     "date": "2026-12-01T07:11:22Z"
-    },
-    {
-     "id": "jcm0szbEx-Y",
-     "title": "Sacrifier sur le pas de porte de sa nouvelle maison 🎙️ Salman Bassa",
-     "date": "2026-11-29T09:28:41Z"
-    }
-   ]
-  },
-  {
-   "handle": "BilalAbouHafsa",
-   "title": "Bilal Abou Hafsa",
-   "videos": [
-    {
-     "id": "mP5Ke-ksY0w",
-     "title": "Ta vente est-elle valide en islam ? Les 7 conditions à connaître avant de vendre ou d'acheter.",
-     "date": "2026-12-01T18:30:32Z"
-    },
-    {
-     "id": "hD5lsRCSGUQ",
-     "title": "30 novembre 2026",
-     "date": "2026-11-30T12:03:02Z"
-    },
-    {
-     "id": "yQc56da5YiM",
-     "title": "29 novembre 2026",
-     "date": "2026-11-29T12:32:27Z"
     }
    ]
   },
@@ -184,22 +216,6 @@
      "id": "mpUtD8a9gt0",
      "title": "🎥 Al-Adab Al-Mufrad #244 - La « nasihah » envers les musulmans",
      "date": "2026-12-01T15:00:10Z"
-    }
-   ]
-  },
-  {
-   "handle": "islam_les_sentiers_du_savoir",
-   "title": "Islam Les Sentiers du Savoir",
-   "videos": [
-    {
-     "id": "-zThs7eY6yI",
-     "title": "COMMENT CHOISIR SON CONJOINT? (L'IMAM IBN BAZ)",
-     "date": "2026-12-01T10:44:51Z"
-    },
-    {
-     "id": "rQZEMiNkZN8",
-     "title": "ILS COMBATTENT NOS SOURCES AFIN DE NOUS ÉCARTER DE L'ISLAM",
-     "date": "2026-11-30T14:41:40Z"
     }
    ]
   },
@@ -237,11 +253,6 @@
      "id": "ZnDVcIPkSS4",
      "title": "Le Fiqh Simplifié : Les conditions de la prière",
      "date": "2026-11-30T05:17:11Z"
-    },
-    {
-     "id": "iSd8FeT4JIE",
-     "title": "Les 3 fondements",
-     "date": "2026-11-29T05:44:29Z"
     }
    ]
   },
@@ -253,17 +264,6 @@
      "id": "nCCXtgQgPhU",
      "title": "Invocation à dire pour dissiper la tristesse :",
      "date": "2026-11-29T16:49:16Z"
-    }
-   ]
-  },
-  {
-   "handle": "fatwasfr",
-   "title": "FatwasFr",
-   "videos": [
-    {
-     "id": "2z0fhSh2NJ8",
-     "title": "🎙️Se rappeler la mort rend heureux !Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-11-28T19:18:06Z"
     }
    ]
   }
