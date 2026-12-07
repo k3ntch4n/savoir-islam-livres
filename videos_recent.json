@@ -1,10 +1,61 @@
 {
- "generated_at": "2026-12-06T15:22:19+00:00",
+ "generated_at": "2026-12-07T18:43:10+00:00",
  "channels": [
+  {
+   "handle": "gghuraba",
+   "title": "ghuraba",
+   "videos": [
+    {
+     "id": "baUTzdExfsE",
+     "title": "Épouser une femme qui a commis la fornication : les deux conditions | Cheikh ash-Shuwayʿir #mariage",
+     "date": "2026-12-07T18:30:38Z"
+    },
+    {
+     "id": "Lm_k47QToqs",
+     "title": "Tu as commis un péché ? Fais vite une aumône | Cheikh ʿAbd as-Salâm ash-Shuwayʿir #shorts",
+     "date": "2026-12-07T14:06:32Z"
+    },
+    {
+     "id": "FEnxwT2-bHc",
+     "title": "Le DHIKR qui te PROTÈGE de la sorcellerie, du MAUVAIS OEIL, de l'envie et des MALHEURS soudains",
+     "date": "2026-12-07T11:55:46Z"
+    },
+    {
+     "id": "hJOZJZSmTV4",
+     "title": "La GRAVITÉ de la turpitude avec une femme MARIEÉ ! Cheikh ʿAbd ar-Razzâq al-Badr #zina #zulm",
+     "date": "2026-12-06T18:59:25Z"
+    },
+    {
+     "id": "cMHyrQA-ak0",
+     "title": "Les MORTS sont-ils TRISTES qu'on ne les visite PAS ? | Cheikh ʿAzîz Farḥân al-ʿAnzî",
+     "date": "2026-12-06T16:25:22Z"
+    },
+    {
+     "id": "0XXa0KOsMlo",
+     "title": "ATTENTION : tes adhkâr du matin et du soir te pèsent ?!  | Cheikh ʿAzîz al-ʿAnzî #shorts",
+     "date": "2026-12-05T20:15:09Z"
+    },
+    {
+     "id": "BaYbrLJSZUc",
+     "title": "Le jugement de la MUSIQUE : ce qu'en disent les QUATRE écoles | Cheikh ʿAzîz Farḥân al-ʿAnzî",
+     "date": "2026-12-05T16:55:00Z"
+    }
+   ]
+  },
   {
    "handle": "islamlegifere",
    "title": "ISLAM LÉGIFÉRÉ",
    "videos": [
+    {
+     "id": "AuQxL4P_HIY",
+     "title": "37- Les interdits lors de l’état de sacralisation",
+     "date": "2026-12-07T17:00:16Z"
+    },
+    {
+     "id": "FixahzMR3do",
+     "title": "36- Les rites du pèlerinage",
+     "date": "2026-12-06T17:00:06Z"
+    },
     {
      "id": "glDOqoVnYk8",
      "title": "Le joueur devient-il mécréant en commettant du shirk dans un jeu vidéo ? #islam",
@@ -54,37 +105,6 @@
      "id": "wxncXkuPKRs",
      "title": "Les derniers instants de la vie du prophète ﷺ - Abdullah Al Albani",
      "date": "2026-12-03T13:35:12Z"
-    },
-    {
-     "id": "XSjs0Z4WcZo",
-     "title": "Il ne suffit pas d'avoir étudié auprès des savants - Souleymane Bebel",
-     "date": "2026-12-03T07:03:59Z"
-    },
-    {
-     "id": "RD3YbNs5jpM",
-     "title": "5- Elle participe aux prières relatives aux deux fêtes (partie 2)",
-     "date": "2026-12-02T19:42:07Z"
-    },
-    {
-     "id": "6QmZ010z16k",
-     "title": "Aperçu de la secte des Ikhwân Al-Muslimîn (frère musulman) - Moughnî Ibn Jourayj",
-     "date": "2026-12-02T06:47:24Z"
-    },
-    {
-     "id": "liC0AclLL1E",
-     "title": "32- Al I’tikaf / Zakate Al fitr",
-     "date": "2026-12-01T17:00:03Z"
-    }
-   ]
-  },
-  {
-   "handle": "Abdullahalalbani",
-   "title": "Abdullah Al Albani",
-   "videos": [
-    {
-     "id": "fajGsoR2oUY",
-     "title": "Les 3 fondements",
-     "date": "2026-12-06T12:16:22Z"
     }
    ]
   },
@@ -92,6 +112,11 @@
    "handle": "omradusavoir",
    "title": "Omra DuSavoir",
    "videos": [
+    {
+     "id": "6di9ZdvZjJA",
+     "title": "Maryam a accouché seule : la leçon sur l'importance d'avoir quelqu'un à ses côtés - Épisode 3/3",
+     "date": "2026-12-07T16:46:39Z"
+    },
     {
      "id": "uhrR-wFTvRM",
      "title": "Hafsa : pourquoi lui a-t-on confié les feuillets du Coran ?",
@@ -111,16 +136,81 @@
      "id": "OGrQj-_VwFE",
      "title": "Seule et dans la douleur : le moment le plus dur de la vie de Maryam - Épisode 1/3",
      "date": "2026-12-03T17:47:02Z"
+    }
+   ]
+  },
+  {
+   "handle": "islam_les_sentiers_du_savoir",
+   "title": "Islam Les Sentiers du Savoir",
+   "videos": [
+    {
+     "id": "z_6eGYrARoU",
+     "title": "LA MORT DU PROPHÈTE ﷺ",
+     "date": "2026-12-07T16:19:18Z"
     },
     {
-     "id": "URdI0pAe-x0",
-     "title": "Ibn Bâz, Al-Albânî, Ibn Al-Uthaymîn, … : leur réaction face à une question religieuse",
-     "date": "2026-12-02T17:05:14Z"
+     "id": "Skc3GCQrO9k",
+     "title": "BIOGRAPHIE DE L'IMAM MALIK",
+     "date": "2026-12-04T10:28:56Z"
+    }
+   ]
+  },
+  {
+   "handle": "Abdullahalalbani",
+   "title": "Abdullah Al Albani",
+   "videos": [
+    {
+     "id": "fajGsoR2oUY",
+     "title": "Les 3 fondements",
+     "date": "2026-12-07T01:20:40Z"
+    }
+   ]
+  },
+  {
+   "handle": "fatwasfr",
+   "title": "FatwasFr",
+   "videos": [
+    {
+     "id": "FvtQViLXilI",
+     "title": "🎙️Quand commence la durée de l'essuyage sur les chaussettes ? Cheikh 'Aziz Farhan Al 'Anizi",
+     "date": "2026-12-06T18:43:22Z"
     },
     {
-     "id": "nV32PkdUNCE",
-     "title": "Partir en Omra passé un certain âge ? Le conseil de Nasser",
-     "date": "2026-12-01T18:04:33Z"
+     "id": "M6cuwWCvWZE",
+     "title": "🎙️Comment effectuer l’essuyage sur les chaussettes ? Cheikh 'Aziz Farhan Al 'Anizi",
+     "date": "2026-12-05T19:01:12Z"
+    }
+   ]
+  },
+  {
+   "handle": "BilalAbouHafsa",
+   "title": "Bilal Abou Hafsa",
+   "videos": [
+    {
+     "id": "YlXXXRGm3r8",
+     "title": "Peut-on annuler un achat en islam ? Arnaques, défauts, vendre ce qu'on n'a pas [3/4]",
+     "date": "2026-12-06T17:00:32Z"
+    },
+    {
+     "id": "J8EI1oFUXuU",
+     "title": "Ton argent est-il halal ? Livret A, crédit, assurance : le riba expliqué [2/4]",
+     "date": "2026-12-03T19:00:34Z"
+    }
+   ]
+  },
+  {
+   "handle": "MinhajAnNubuwwah",
+   "title": "Minhaj An-Nubuwwah",
+   "videos": [
+    {
+     "id": "Tx3bAlUEICg",
+     "title": "Le pantalon large et la chemise sont-ils conformes au hijab légiféré ?",
+     "date": "2026-12-06T15:42:38Z"
+    },
+    {
+     "id": "sSqFqxat1Rs",
+     "title": "Une adoration qui prolonge la vie et repousse la pauvreté - Cheikh 'Abd As-Salam Ash-Shuwayer",
+     "date": "2026-12-05T17:34:48Z"
     }
    ]
   },
@@ -137,11 +227,6 @@
      "id": "YayqQcpjjlo",
      "title": "Le vœu est une adoration étrange 🎙️ Salman Bassa",
      "date": "2026-12-04T06:31:47Z"
-    },
-    {
-     "id": "qdk5AMgeEI0",
-     "title": "L'entraide dans la daʿwah 🎙️ du Cheikh Ṣāliḥ Āl ach-Cheikh",
-     "date": "2026-12-02T07:47:54Z"
     }
    ]
   },
@@ -172,59 +257,6 @@
    ]
   },
   {
-   "handle": "gghuraba",
-   "title": "ghuraba",
-   "videos": [
-    {
-     "id": "0XXa0KOsMlo",
-     "title": "ATTENTION : tes adhkâr du matin et du soir te pèsent ?!  | Cheikh ʿAzîz al-ʿAnzî #shorts",
-     "date": "2026-12-05T20:15:09Z"
-    },
-    {
-     "id": "BaYbrLJSZUc",
-     "title": "Le jugement de la MUSIQUE : ce qu'en disent les QUATRE écoles | Cheikh ʿAzîz Farḥân al-ʿAnzî",
-     "date": "2026-12-05T16:55:00Z"
-    },
-    {
-     "id": "0dBKfqhHTLs",
-     "title": "20 ans, DEMANDÉE  par un homme de 40 ans : que doit-ELLE faire ? | Cheikh ʿAzîz Farḥân al-ʿAnzî",
-     "date": "2026-12-02T16:45:19Z"
-    },
-    {
-     "id": "zY9n-r8L2eY",
-     "title": "Les FEMMES, majorité des gens du Paradis | Cheikh ʿAbdallâh al-Quṣayyir",
-     "date": "2026-12-02T11:00:24Z"
-    },
-    {
-     "id": "wIUbgYKcPIc",
-     "title": "Épouser une femme PIEUSE mais PAS belle ? | Cheikh ʿAzîz Farḥân al-ʿAnzî",
-     "date": "2026-12-01T17:15:29Z"
-    }
-   ]
-  },
-  {
-   "handle": "fatwasfr",
-   "title": "FatwasFr",
-   "videos": [
-    {
-     "id": "M6cuwWCvWZE",
-     "title": "🎙️Comment effectuer l’essuyage sur les chaussettes ? Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-12-05T19:01:12Z"
-    }
-   ]
-  },
-  {
-   "handle": "MinhajAnNubuwwah",
-   "title": "Minhaj An-Nubuwwah",
-   "videos": [
-    {
-     "id": "sSqFqxat1Rs",
-     "title": "Une adoration qui prolonge la vie et repousse la pauvreté - Cheikh 'Abd As-Salam Ash-Shuwayer",
-     "date": "2026-12-05T17:34:48Z"
-    }
-   ]
-  },
-  {
    "handle": "lesentierdusalut",
    "title": "Sentier du Salut",
    "videos": [
@@ -232,38 +264,6 @@
      "id": "ZoEYwWsbdkA",
      "title": "🎥 Kitab At-Tawhid #180 - Le décret d’Allah créationnel et législatif",
      "date": "2026-12-05T15:00:01Z"
-    },
-    {
-     "id": "mpUtD8a9gt0",
-     "title": "🎥 Al-Adab Al-Mufrad #244 - La « nasihah » envers les musulmans",
-     "date": "2026-12-01T15:00:10Z"
-    }
-   ]
-  },
-  {
-   "handle": "islam_les_sentiers_du_savoir",
-   "title": "Islam Les Sentiers du Savoir",
-   "videos": [
-    {
-     "id": "Skc3GCQrO9k",
-     "title": "BIOGRAPHIE DE L'IMAM MALIK",
-     "date": "2026-12-04T10:28:56Z"
-    }
-   ]
-  },
-  {
-   "handle": "BilalAbouHafsa",
-   "title": "Bilal Abou Hafsa",
-   "videos": [
-    {
-     "id": "J8EI1oFUXuU",
-     "title": "Ton argent est-il halal ? Livret A, crédit, assurance : le riba expliqué [2/4]",
-     "date": "2026-12-03T19:00:34Z"
-    },
-    {
-     "id": "mP5Ke-ksY0w",
-     "title": "Ta vente est-elle valide en islam ? Les 7 conditions à connaître avant de vendre ou d'acheter. [1/4]",
-     "date": "2026-12-01T18:30:32Z"
     }
    ]
   }
