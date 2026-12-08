@@ -1,10 +1,20 @@
 {
- "generated_at": "2026-12-07T18:43:10+00:00",
+ "generated_at": "2026-12-08T17:48:59+00:00",
  "channels": [
   {
    "handle": "gghuraba",
    "title": "ghuraba",
    "videos": [
+    {
+     "id": "o5nhy4ojmB8",
+     "title": "Sadîqî : le compagnon et tracker utile des musulmans (version bêta)",
+     "date": "2026-12-08T17:37:27Z"
+    },
+    {
+     "id": "AKo53YeujUw",
+     "title": "Tu ne te réveilleras qu'à la MORT ? | Cheikh Ibn Uthaymin",
+     "date": "2026-12-07T21:53:05Z"
+    },
     {
      "id": "baUTzdExfsE",
      "title": "Épouser une femme qui a commis la fornication : les deux conditions | Cheikh ash-Shuwayʿir #mariage",
@@ -43,9 +53,40 @@
    ]
   },
   {
+   "handle": "omradusavoir",
+   "title": "Omra DuSavoir",
+   "videos": [
+    {
+     "id": "kQEo8rS5sgg",
+     "title": "Tu pars en Omra avec un guide ? Sheikh ‘Abd Ar-Razzâq Al-Badr rappelle ce qui pèse sur lui",
+     "date": "2026-12-08T17:25:03Z"
+    },
+    {
+     "id": "6di9ZdvZjJA",
+     "title": "Maryam a accouché seule : la leçon sur l'importance d'avoir quelqu'un à ses côtés - Épisode 3/3",
+     "date": "2026-12-07T16:46:39Z"
+    },
+    {
+     "id": "uhrR-wFTvRM",
+     "title": "Hafsa : pourquoi lui a-t-on confié les feuillets du Coran ?",
+     "date": "2026-12-06T10:25:45Z"
+    },
+    {
+     "id": "x5U4xW_pGOg",
+     "title": "Le bien immense caché dans la douleur de l'accouchement de Maryam - Épisode 2/3",
+     "date": "2026-12-05T16:11:42Z"
+    }
+   ]
+  },
+  {
    "handle": "islamlegifere",
    "title": "ISLAM LÉGIFÉRÉ",
    "videos": [
+    {
+     "id": "RshcOFGYztg",
+     "title": "38- La fidya et les conditions de la circumambulation et de Saffa et Marwa",
+     "date": "2026-12-08T17:00:38Z"
+    },
     {
      "id": "AuQxL4P_HIY",
      "title": "37- Les interdits lors de l’état de sacralisation",
@@ -85,116 +126,27 @@
      "id": "DNp7gJybT6A",
      "title": "6- Elle accomplit fréquemment les prières surérogatoires",
      "date": "2026-12-04T21:08:34Z"
-    },
-    {
-     "id": "tGbTUtDQpCU",
-     "title": "Ô toi qui delaisses la prière - Abdelaziz Abou Sirine",
-     "date": "2026-12-04T19:18:01Z"
-    },
-    {
-     "id": "ale2yXjwYd0",
-     "title": "34- Description du pèlerinage",
-     "date": "2026-12-04T17:00:31Z"
-    },
-    {
-     "id": "S5u-xLLqJHI",
-     "title": "33- Chapitre du pèlerinage",
-     "date": "2026-12-03T17:00:08Z"
-    },
-    {
-     "id": "wxncXkuPKRs",
-     "title": "Les derniers instants de la vie du prophète ﷺ - Abdullah Al Albani",
-     "date": "2026-12-03T13:35:12Z"
     }
    ]
   },
   {
-   "handle": "omradusavoir",
-   "title": "Omra DuSavoir",
+   "handle": "ilyesabousouheyl",
+   "title": "Ilyes Abou Souheyl",
    "videos": [
     {
-     "id": "6di9ZdvZjJA",
-     "title": "Maryam a accouché seule : la leçon sur l'importance d'avoir quelqu'un à ses côtés - Épisode 3/3",
-     "date": "2026-12-07T16:46:39Z"
+     "id": "MGM_OedNVC4",
+     "title": "43-Et si ta guérison se trouvait dans ta générosité ?",
+     "date": "2026-12-08T17:00:07Z"
     },
     {
-     "id": "uhrR-wFTvRM",
-     "title": "Hafsa : pourquoi lui a-t-on confié les feuillets du Coran ?",
-     "date": "2026-12-06T10:25:45Z"
+     "id": "cvmHNEIQGMo",
+     "title": "42-Un dixième de la religion suffirait-il ?",
+     "date": "2026-12-06T09:00:23Z"
     },
     {
-     "id": "x5U4xW_pGOg",
-     "title": "Le bien immense caché dans la douleur de l'accouchement de Maryam - Épisode 2/3",
-     "date": "2026-12-05T16:11:42Z"
-    },
-    {
-     "id": "XAljQUhPQZM",
-     "title": "Si ton père t'avait laissé une lettre, tu la lirais ?",
-     "date": "2026-12-04T18:03:08Z"
-    },
-    {
-     "id": "OGrQj-_VwFE",
-     "title": "Seule et dans la douleur : le moment le plus dur de la vie de Maryam - Épisode 1/3",
-     "date": "2026-12-03T17:47:02Z"
-    }
-   ]
-  },
-  {
-   "handle": "islam_les_sentiers_du_savoir",
-   "title": "Islam Les Sentiers du Savoir",
-   "videos": [
-    {
-     "id": "z_6eGYrARoU",
-     "title": "LA MORT DU PROPHÈTE ﷺ",
-     "date": "2026-12-07T16:19:18Z"
-    },
-    {
-     "id": "Skc3GCQrO9k",
-     "title": "BIOGRAPHIE DE L'IMAM MALIK",
-     "date": "2026-12-04T10:28:56Z"
-    }
-   ]
-  },
-  {
-   "handle": "Abdullahalalbani",
-   "title": "Abdullah Al Albani",
-   "videos": [
-    {
-     "id": "fajGsoR2oUY",
-     "title": "Les 3 fondements",
-     "date": "2026-12-07T01:20:40Z"
-    }
-   ]
-  },
-  {
-   "handle": "fatwasfr",
-   "title": "FatwasFr",
-   "videos": [
-    {
-     "id": "FvtQViLXilI",
-     "title": "🎙️Quand commence la durée de l'essuyage sur les chaussettes ? Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-12-06T18:43:22Z"
-    },
-    {
-     "id": "M6cuwWCvWZE",
-     "title": "🎙️Comment effectuer l’essuyage sur les chaussettes ? Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-12-05T19:01:12Z"
-    }
-   ]
-  },
-  {
-   "handle": "BilalAbouHafsa",
-   "title": "Bilal Abou Hafsa",
-   "videos": [
-    {
-     "id": "YlXXXRGm3r8",
-     "title": "Peut-on annuler un achat en islam ? Arnaques, défauts, vendre ce qu'on n'a pas [3/4]",
-     "date": "2026-12-06T17:00:32Z"
-    },
-    {
-     "id": "J8EI1oFUXuU",
-     "title": "Ton argent est-il halal ? Livret A, crédit, assurance : le riba expliqué [2/4]",
-     "date": "2026-12-03T19:00:34Z"
+     "id": "awJlyxHhNOM",
+     "title": "Tu construis ici mais qu’as-tu préparé pour demain ?",
+     "date": "2026-12-05T12:00:24Z"
     }
    ]
   },
@@ -202,6 +154,11 @@
    "handle": "MinhajAnNubuwwah",
    "title": "Minhaj An-Nubuwwah",
    "videos": [
+    {
+     "id": "kqEtKNAVtkI",
+     "title": "Qui prendra la relève après la mort des gens de science, si ce n’est vous ?!",
+     "date": "2026-12-08T16:14:01Z"
+    },
     {
      "id": "Tx3bAlUEICg",
      "title": "Le pantalon large et la chemise sont-ils conformes au hijab légiféré ?",
@@ -215,44 +172,87 @@
    ]
   },
   {
-   "handle": "salmanbassa",
-   "title": "Salman Bassa (da'wah salafiyyah)",
+   "handle": "Abdullahalalbani",
+   "title": "Abdullah Al Albani",
    "videos": [
     {
-     "id": "Wq0akDshgGg",
-     "title": "Précision sur une de mes traductions 🎙️ Salman Bassa",
-     "date": "2026-12-06T10:17:37Z"
+     "id": "CPlAlVNzne4",
+     "title": "Les bienfaits de l'ouïe - Abdullah Al Albani",
+     "date": "2026-12-08T09:00:01Z"
     },
     {
-     "id": "YayqQcpjjlo",
-     "title": "Le vœu est une adoration étrange 🎙️ Salman Bassa",
-     "date": "2026-12-04T06:31:47Z"
+     "id": "a57zoqYDV7k",
+     "title": "13 - Le Fiqh Simplifié  - Abdullah Al Albani",
+     "date": "2026-12-08T07:51:06Z"
+    },
+    {
+     "id": "0pz__yP4pBM",
+     "title": "13 - Les 3 fondements  - Abdullah Al Albani",
+     "date": "2026-12-08T07:37:46Z"
+    },
+    {
+     "id": "fajGsoR2oUY",
+     "title": "Les 3 fondements",
+     "date": "2026-12-07T01:20:40Z"
     }
    ]
   },
   {
-   "handle": "ilyesabousouheyl",
-   "title": "Ilyes Abou Souheyl",
+   "handle": "salmanbassa",
+   "title": "Salman Bassa (da'wah salafiyyah)",
    "videos": [
     {
-     "id": "cvmHNEIQGMo",
-     "title": "42-Un dixième de la religion suffirait-il ?",
-     "date": "2026-12-06T09:00:23Z"
+     "id": "lH6VXz5UJsU",
+     "title": "Quatre cas lors du sacrifice 🎙️ Salman Bassa",
+     "date": "2026-12-08T08:34:39Z"
     },
     {
-     "id": "awJlyxHhNOM",
-     "title": "Tu construis ici mais qu’as-tu préparé pour demain ?",
-     "date": "2026-12-05T12:00:24Z"
+     "id": "Wq0akDshgGg",
+     "title": "Précision sur une de mes traductions 🎙️ Salman Bassa",
+     "date": "2026-12-06T10:17:37Z"
+    }
+   ]
+  },
+  {
+   "handle": "fatwasfr",
+   "title": "FatwasFr",
+   "videos": [
+    {
+     "id": "DeNhpBHjSnA",
+     "title": "🎙️L'essuyage sur ces chaussettes n'est pas valide ! Cheikh 'Aziz Farhan Al 'Anizi",
+     "date": "2026-12-07T18:49:31Z"
     },
     {
-     "id": "6-YPseHAPY8",
-     "title": "41-Les grands recueils à l'épreuve de la critique",
-     "date": "2026-12-04T18:18:16Z"
+     "id": "FvtQViLXilI",
+     "title": "🎙️Quand commence la durée de l'essuyage sur les chaussettes ? Cheikh 'Aziz Farhan Al 'Anizi",
+     "date": "2026-12-06T18:43:22Z"
     },
     {
-     "id": "FDu2wOspywQ",
-     "title": "16-Tu sacrifies ton éternité pour quelques instants de plaisir",
-     "date": "2026-12-03T18:30:16Z"
+     "id": "M6cuwWCvWZE",
+     "title": "🎙️Comment effectuer l’essuyage sur les chaussettes ? Cheikh 'Aziz Farhan Al 'Anizi",
+     "date": "2026-12-05T19:01:12Z"
+    }
+   ]
+  },
+  {
+   "handle": "islam_les_sentiers_du_savoir",
+   "title": "Islam Les Sentiers du Savoir",
+   "videos": [
+    {
+     "id": "z_6eGYrARoU",
+     "title": "LA MORT DU PROPHÈTE ﷺ",
+     "date": "2026-12-07T16:19:18Z"
+    }
+   ]
+  },
+  {
+   "handle": "BilalAbouHafsa",
+   "title": "Bilal Abou Hafsa",
+   "videos": [
+    {
+     "id": "YlXXXRGm3r8",
+     "title": "Peut-on annuler un achat en islam ? Arnaques, défauts, vendre ce qu'on n'a pas [3/4]",
+     "date": "2026-12-06T17:00:32Z"
     }
    ]
   },
