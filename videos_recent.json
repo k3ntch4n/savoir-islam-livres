@@ -1,13 +1,38 @@
 {
- "generated_at": "2026-12-09T20:09:00+00:00",
+ "generated_at": "2026-12-10T22:06:31+00:00",
  "channels": [
   {
    "handle": "gghuraba",
    "title": "ghuraba",
    "videos": [
     {
+     "id": "rwN6zdr5Wak",
+     "title": "Ton mari joue avec le divorce ? Le conseil du cheikh | Cheikh Aziz Farhan al-Anizi",
+     "date": "2026-12-10T21:35:55Z"
+    },
+    {
+     "id": "c2GCLT-nu3o",
+     "title": "Sourate YOUSSOUF en français (complète) · Le meilleur des récits",
+     "date": "2026-12-10T17:41:40Z"
+    },
+    {
+     "id": "f-mZC9LfvyU",
+     "title": "« Vous, les BARBUS, vous faites peur aux enfants » sa réponse | Cheikh Ar-Rouhaylî #rappelislamique",
+     "date": "2026-12-10T17:00:02Z"
+    },
+    {
+     "id": "wYFmIOH85RA",
+     "title": "Frappé, l'âne REFUSE d'avancer… puis le cheikh arrive | Cheikh Abderrazzaq al-Badr  #rappelislamique",
+     "date": "2026-12-10T14:00:18Z"
+    },
+    {
+     "id": "Jw4psQQnBzs",
+     "title": "Tes parents te demandent TOUT ? C'est bon signe | Cheikh Soulayman ar-Rouhayli #shortsislamiques",
+     "date": "2026-12-10T10:45:11Z"
+    },
+    {
      "id": "a7X2QAxsODk",
-     "title": "Quand Al-Albani démasquait un charlatan en moins d'une minute | Cheikh Wasiullah 'Abbas",
+     "title": "Quand Cheikh Al-Albani (r) démasquait un charlatan en moins d'une minute | Cheikh Wasiullah 'Abbas",
      "date": "2026-12-09T19:19:45Z"
     },
     {
@@ -44,47 +69,32 @@
      "id": "hJOZJZSmTV4",
      "title": "La GRAVITÉ de la turpitude avec une femme MARIEÉ ! Cheikh ʿAbd ar-Razzâq al-Badr #zina #zulm",
      "date": "2026-12-06T18:59:25Z"
-    },
-    {
-     "id": "cMHyrQA-ak0",
-     "title": "Les MORTS sont-ils TRISTES qu'on ne les visite PAS ? | Cheikh ʿAzîz Farḥân al-ʿAnzî",
-     "date": "2026-12-06T16:25:22Z"
-    },
-    {
-     "id": "0XXa0KOsMlo",
-     "title": "ATTENTION : tes adhkâr du matin et du soir te pèsent ?!  | Cheikh ʿAzîz al-ʿAnzî #shorts",
-     "date": "2026-12-05T20:15:09Z"
     }
    ]
   },
   {
-   "handle": "fatwasfr",
-   "title": "FatwasFr",
+   "handle": "omradusavoir",
+   "title": "Omra DuSavoir",
    "videos": [
     {
-     "id": "bmlK3SpWSjs",
-     "title": "🎙️Entrer aux toilettes avec ses chaussettes annule-t-il l’essuyage ? Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-12-09T18:01:53Z"
+     "id": "I7w1EHpLMR8",
+     "title": "Tu pars à Médine ? Ce détail va t'éviter de te perdre",
+     "date": "2026-12-10T20:37:34Z"
     },
     {
-     "id": "q9E6hR6Dn8k",
-     "title": "🎙️Peut-on effectuer l’essuyage sur des chaussettes fines ? Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-12-08T18:01:01Z"
+     "id": "lpPnPSxEkHc",
+     "title": "Ce que tout étudiant en sciences religieuses devrait savoir - Podcast #08",
+     "date": "2026-12-10T18:23:19Z"
     },
     {
-     "id": "DeNhpBHjSnA",
-     "title": "🎙️L'essuyage sur ces chaussettes n'est pas valide ! Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-12-07T18:49:31Z"
+     "id": "kQEo8rS5sgg",
+     "title": "Tu pars en Omra avec un guide ? Sheikh ‘Abd Ar-Razzâq Al-Badr rappelle ce qui pèse sur lui",
+     "date": "2026-12-08T17:25:03Z"
     },
     {
-     "id": "FvtQViLXilI",
-     "title": "🎙️Quand commence la durée de l'essuyage sur les chaussettes ? Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-12-06T18:43:22Z"
-    },
-    {
-     "id": "M6cuwWCvWZE",
-     "title": "🎙️Comment effectuer l’essuyage sur les chaussettes ? Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-12-05T19:01:12Z"
+     "id": "6di9ZdvZjJA",
+     "title": "Maryam a accouché seule : la leçon sur l'importance d'avoir quelqu'un à ses côtés - Épisode 3/3",
+     "date": "2026-12-07T16:46:39Z"
     }
    ]
   },
@@ -92,6 +102,16 @@
    "handle": "islamlegifere",
    "title": "ISLAM LÉGIFÉRÉ",
    "videos": [
+    {
+     "id": "l4SYIz_ahvM",
+     "title": "La guidée (partie 1) - Cheikh Tchalabi",
+     "date": "2026-12-10T19:51:21Z"
+    },
+    {
+     "id": "IMj4g6YOCOg",
+     "title": "7- Elle accomplit parfaitement la prière",
+     "date": "2026-12-09T20:21:41Z"
+    },
     {
      "id": "tCSCiBwHAEY",
      "title": "39- Le sacrifice",
@@ -106,26 +126,32 @@
      "id": "AuQxL4P_HIY",
      "title": "37- Les interdits lors de l’état de sacralisation",
      "date": "2026-12-07T17:00:16Z"
+    }
+   ]
+  },
+  {
+   "handle": "fatwasfr",
+   "title": "FatwasFr",
+   "videos": [
+    {
+     "id": "2BkawhDiC6o",
+     "title": "🎙️Attention aux innovations du mois de Rajab ! Cheikh 'Aziz Farhan Al 'Anizi",
+     "date": "2026-12-10T19:17:15Z"
     },
     {
-     "id": "FixahzMR3do",
-     "title": "36- Les rites du pèlerinage",
-     "date": "2026-12-06T17:00:06Z"
+     "id": "bmlK3SpWSjs",
+     "title": "🎙️Entrer aux toilettes avec ses chaussettes annule-t-il l’essuyage ? Cheikh 'Aziz Farhan Al 'Anizi",
+     "date": "2026-12-09T18:01:53Z"
     },
     {
-     "id": "glDOqoVnYk8",
-     "title": "Le joueur devient-il mécréant en commettant du shirk dans un jeu vidéo ? #islam",
-     "date": "2026-12-06T12:46:02Z"
+     "id": "q9E6hR6Dn8k",
+     "title": "🎙️Peut-on effectuer l’essuyage sur des chaussettes fines ? Cheikh 'Aziz Farhan Al 'Anizi",
+     "date": "2026-12-08T18:01:01Z"
     },
     {
-     "id": "KWT28vJBZ4Y",
-     "title": "6- Elle accomplit fréquemment les prières surérogatoires (partie 2)",
-     "date": "2026-12-06T12:27:33Z"
-    },
-    {
-     "id": "dKLG01oLAKs",
-     "title": "La prière surérogatoire rapproche l'être humain de son Seigneur - Cheikh Tchalabi",
-     "date": "2026-12-06T11:13:00Z"
+     "id": "DeNhpBHjSnA",
+     "title": "🎙️L'essuyage sur ces chaussettes n'est pas valide ! Cheikh 'Aziz Farhan Al 'Anizi",
+     "date": "2026-12-07T18:49:31Z"
     }
    ]
   },
@@ -133,6 +159,11 @@
    "handle": "MinhajAnNubuwwah",
    "title": "Minhaj An-Nubuwwah",
    "videos": [
+    {
+     "id": "J3VMQ3c4OQY",
+     "title": "Ne faites pas désespérer les serviteurs d’Allah",
+     "date": "2026-12-10T16:00:26Z"
+    },
     {
      "id": "aAOhoC25_C4",
      "title": "Il ne suffit pas de prononcer « La ilaha illa Allah » sans en comprendre le sens",
@@ -142,11 +173,22 @@
      "id": "kqEtKNAVtkI",
      "title": "Qui prendra la relève après la mort des gens de science, si ce n’est vous ?!",
      "date": "2026-12-08T16:14:01Z"
+    }
+   ]
+  },
+  {
+   "handle": "salmanbassa",
+   "title": "Salman Bassa (da'wah salafiyyah)",
+   "videos": [
+    {
+     "id": "sWcD3821Lec",
+     "title": "Les catégories de demande de protection 🎙️ Salman Bassa",
+     "date": "2026-12-10T15:27:38Z"
     },
     {
-     "id": "Tx3bAlUEICg",
-     "title": "Le pantalon large et la chemise sont-ils conformes au hijab légiféré ?",
-     "date": "2026-12-06T15:42:38Z"
+     "id": "lH6VXz5UJsU",
+     "title": "Quatre cas lors du sacrifice 🎙️ Salman Bassa",
+     "date": "2026-12-08T08:34:39Z"
     }
    ]
   },
@@ -154,6 +196,11 @@
    "handle": "SavantsSunnah",
    "title": "Les Savants de la Sunnah ",
    "videos": [
+    {
+     "id": "FIQEGzhM3Ys",
+     "title": "📱❗Le téléphone et le train existaient déjà en arabe ancien",
+     "date": "2026-12-10T11:28:37Z"
+    },
     {
      "id": "PVwy1Gubc_0",
      "title": "Réciter Al-Fâtiha sans comprendre ce que l’on dit ? #apprendrelarabe #arabe #coran",
@@ -167,27 +214,6 @@
    ]
   },
   {
-   "handle": "omradusavoir",
-   "title": "Omra DuSavoir",
-   "videos": [
-    {
-     "id": "kQEo8rS5sgg",
-     "title": "Tu pars en Omra avec un guide ? Sheikh ‘Abd Ar-Razzâq Al-Badr rappelle ce qui pèse sur lui",
-     "date": "2026-12-08T17:25:03Z"
-    },
-    {
-     "id": "6di9ZdvZjJA",
-     "title": "Maryam a accouché seule : la leçon sur l'importance d'avoir quelqu'un à ses côtés - Épisode 3/3",
-     "date": "2026-12-07T16:46:39Z"
-    },
-    {
-     "id": "uhrR-wFTvRM",
-     "title": "Hafsa : pourquoi lui a-t-on confié les feuillets du Coran ?",
-     "date": "2026-12-06T10:25:45Z"
-    }
-   ]
-  },
-  {
    "handle": "ilyesabousouheyl",
    "title": "Ilyes Abou Souheyl",
    "videos": [
@@ -195,11 +221,6 @@
      "id": "MGM_OedNVC4",
      "title": "43-Et si ta guérison se trouvait dans ta générosité ?",
      "date": "2026-12-08T17:00:07Z"
-    },
-    {
-     "id": "cvmHNEIQGMo",
-     "title": "42-Un dixième de la religion suffirait-il ?",
-     "date": "2026-12-06T09:00:23Z"
     }
    ]
   },
@@ -230,22 +251,6 @@
    ]
   },
   {
-   "handle": "salmanbassa",
-   "title": "Salman Bassa (da'wah salafiyyah)",
-   "videos": [
-    {
-     "id": "lH6VXz5UJsU",
-     "title": "Quatre cas lors du sacrifice 🎙️ Salman Bassa",
-     "date": "2026-12-08T08:34:39Z"
-    },
-    {
-     "id": "Wq0akDshgGg",
-     "title": "Précision sur une de mes traductions 🎙️ Salman Bassa",
-     "date": "2026-12-06T10:17:37Z"
-    }
-   ]
-  },
-  {
    "handle": "islam_les_sentiers_du_savoir",
    "title": "Islam Les Sentiers du Savoir",
    "videos": [
@@ -253,17 +258,6 @@
      "id": "z_6eGYrARoU",
      "title": "LA MORT DU PROPHÈTE ﷺ",
      "date": "2026-12-07T16:19:18Z"
-    }
-   ]
-  },
-  {
-   "handle": "BilalAbouHafsa",
-   "title": "Bilal Abou Hafsa",
-   "videos": [
-    {
-     "id": "YlXXXRGm3r8",
-     "title": "Peut-on annuler un achat en islam ? Arnaques, défauts, vendre ce qu'on n'a pas [3/4]",
-     "date": "2026-12-06T17:00:32Z"
     }
    ]
   }
