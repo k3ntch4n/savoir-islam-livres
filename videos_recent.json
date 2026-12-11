@@ -1,14 +1,149 @@
 {
- "generated_at": "2026-12-10T22:06:31+00:00",
+ "generated_at": "2026-12-11T22:58:56+00:00",
  "channels": [
+  {
+   "handle": "SavantsSunnah",
+   "title": "Les Savants de la Sunnah ",
+   "videos": [
+    {
+     "id": "807GOBmZfyc",
+     "title": "Pas seulement des textes : de vraies vidéos de savants",
+     "date": "2026-12-11T19:47:43Z"
+    },
+    {
+     "id": "8KQ_PcycGe4",
+     "title": "Ce rappel te concerne ! Cheikh Souleymane ar-rouheyli",
+     "date": "2026-12-11T18:55:53Z"
+    },
+    {
+     "id": "FIQEGzhM3Ys",
+     "title": "📱❗Le téléphone et le train existaient déjà en arabe ancien",
+     "date": "2026-12-10T11:28:37Z"
+    },
+    {
+     "id": "PVwy1Gubc_0",
+     "title": "Réciter Al-Fâtiha sans comprendre ce que l’on dit ? #apprendrelarabe #arabe #coran",
+     "date": "2026-12-08T19:09:23Z"
+    },
+    {
+     "id": "WFd_3v9Vztg",
+     "title": "Apprendre l’arabe avec méthode, jusqu’à comprendre les savants | Savants Sunnah Institut",
+     "date": "2026-12-08T18:55:01Z"
+    }
+   ]
+  },
+  {
+   "handle": "fatwasfr",
+   "title": "FatwasFr",
+   "videos": [
+    {
+     "id": "NvIzfSRncVg",
+     "title": "🎙️Peut-on effectuer l'essuyage sur son voile ? Cheikh 'Aziz Farhan Al 'Anizi",
+     "date": "2026-12-11T18:38:02Z"
+    },
+    {
+     "id": "2BkawhDiC6o",
+     "title": "🎙️Attention aux innovations du mois de Rajab ! Cheikh 'Aziz Farhan Al 'Anizi",
+     "date": "2026-12-10T19:17:15Z"
+    },
+    {
+     "id": "bmlK3SpWSjs",
+     "title": "🎙️Entrer aux toilettes avec ses chaussettes annule-t-il l’essuyage ? Cheikh 'Aziz Farhan Al 'Anizi",
+     "date": "2026-12-09T18:01:53Z"
+    },
+    {
+     "id": "q9E6hR6Dn8k",
+     "title": "🎙️Peut-on effectuer l’essuyage sur des chaussettes fines ? Cheikh 'Aziz Farhan Al 'Anizi",
+     "date": "2026-12-08T18:01:01Z"
+    }
+   ]
+  },
+  {
+   "handle": "omradusavoir",
+   "title": "Omra DuSavoir",
+   "videos": [
+    {
+     "id": "RTuQ37jZnA0",
+     "title": "Personne n’osait parler ainsi au calife… sauf lui - Sufyân Ath-Thawrî",
+     "date": "2026-12-11T16:42:11Z"
+    },
+    {
+     "id": "I7w1EHpLMR8",
+     "title": "Tu pars à Médine ? Ce détail va t'éviter de te perdre",
+     "date": "2026-12-10T20:37:34Z"
+    },
+    {
+     "id": "lpPnPSxEkHc",
+     "title": "Ce que tout étudiant en sciences religieuses devrait savoir - Podcast #08",
+     "date": "2026-12-10T18:23:19Z"
+    },
+    {
+     "id": "kQEo8rS5sgg",
+     "title": "Tu pars en Omra avec un guide ? Sheikh ‘Abd Ar-Razzâq Al-Badr rappelle ce qui pèse sur lui",
+     "date": "2026-12-08T17:25:03Z"
+    }
+   ]
+  },
+  {
+   "handle": "MinhajAnNubuwwah",
+   "title": "Minhaj An-Nubuwwah",
+   "videos": [
+    {
+     "id": "Zbb_YNAh7bA",
+     "title": "Contribue à la propagation de la science, même à ton échelle",
+     "date": "2026-12-11T16:00:36Z"
+    },
+    {
+     "id": "J3VMQ3c4OQY",
+     "title": "Ne faites pas désespérer les serviteurs d’Allah",
+     "date": "2026-12-10T16:00:26Z"
+    },
+    {
+     "id": "aAOhoC25_C4",
+     "title": "Il ne suffit pas de prononcer « La ilaha illa Allah » sans en comprendre le sens",
+     "date": "2026-12-09T16:00:08Z"
+    },
+    {
+     "id": "kqEtKNAVtkI",
+     "title": "Qui prendra la relève après la mort des gens de science, si ce n’est vous ?!",
+     "date": "2026-12-08T16:14:01Z"
+    }
+   ]
+  },
+  {
+   "handle": "ilyesabousouheyl",
+   "title": "Ilyes Abou Souheyl",
+   "videos": [
+    {
+     "id": "W1n7RP0I3EU",
+     "title": "Face aux envieux : quelle attitude adopter ?",
+     "date": "2026-12-11T16:00:01Z"
+    },
+    {
+     "id": "MGM_OedNVC4",
+     "title": "43-Et si ta guérison se trouvait dans ta générosité ?",
+     "date": "2026-12-08T17:00:07Z"
+    }
+   ]
+  },
   {
    "handle": "gghuraba",
    "title": "ghuraba",
    "videos": [
     {
-     "id": "rwN6zdr5Wak",
-     "title": "Ton mari joue avec le divorce ? Le conseil du cheikh | Cheikh Aziz Farhan al-Anizi",
-     "date": "2026-12-10T21:35:55Z"
+     "id": "Gk4r4qTDM-U",
+     "title": "Dans 100 ans, nous serons tous morts et ENTERRÉS | Rappel islamique sur la mort",
+     "date": "2026-12-11T15:36:52Z"
+    },
+    {
+     "id": "d834hq4QQFs",
+     "title": "Écrire à sa FIANCÉE sur WhatsApp : est-ce permis ? | Cheikh Aziz Farhan al-Anizi",
+     "date": "2026-12-11T11:00:07Z"
+    },
+    {
+     "id": "DSvJuHAAUPs",
+     "title": "Ne soyez PAS des alliés de SHAYTAN ! #shorts #islam",
+     "date": "2026-12-11T06:00:33Z"
     },
     {
      "id": "c2GCLT-nu3o",
@@ -49,52 +184,6 @@
      "id": "AKo53YeujUw",
      "title": "Tu ne te réveilleras qu'à la MORT ? | Cheikh Ibn Uthaymin",
      "date": "2026-12-07T21:53:05Z"
-    },
-    {
-     "id": "baUTzdExfsE",
-     "title": "Épouser une femme qui a commis la fornication : les deux conditions | Cheikh ash-Shuwayʿir #mariage",
-     "date": "2026-12-07T18:30:38Z"
-    },
-    {
-     "id": "Lm_k47QToqs",
-     "title": "Tu as commis un péché ? Fais vite une aumône | Cheikh ʿAbd as-Salâm ash-Shuwayʿir #shorts",
-     "date": "2026-12-07T14:06:32Z"
-    },
-    {
-     "id": "FEnxwT2-bHc",
-     "title": "Le DHIKR qui te PROTÈGE de la sorcellerie, du MAUVAIS OEIL, de l'envie et des MALHEURS soudains",
-     "date": "2026-12-07T11:55:46Z"
-    },
-    {
-     "id": "hJOZJZSmTV4",
-     "title": "La GRAVITÉ de la turpitude avec une femme MARIEÉ ! Cheikh ʿAbd ar-Razzâq al-Badr #zina #zulm",
-     "date": "2026-12-06T18:59:25Z"
-    }
-   ]
-  },
-  {
-   "handle": "omradusavoir",
-   "title": "Omra DuSavoir",
-   "videos": [
-    {
-     "id": "I7w1EHpLMR8",
-     "title": "Tu pars à Médine ? Ce détail va t'éviter de te perdre",
-     "date": "2026-12-10T20:37:34Z"
-    },
-    {
-     "id": "lpPnPSxEkHc",
-     "title": "Ce que tout étudiant en sciences religieuses devrait savoir - Podcast #08",
-     "date": "2026-12-10T18:23:19Z"
-    },
-    {
-     "id": "kQEo8rS5sgg",
-     "title": "Tu pars en Omra avec un guide ? Sheikh ‘Abd Ar-Razzâq Al-Badr rappelle ce qui pèse sur lui",
-     "date": "2026-12-08T17:25:03Z"
-    },
-    {
-     "id": "6di9ZdvZjJA",
-     "title": "Maryam a accouché seule : la leçon sur l'importance d'avoir quelqu'un à ses côtés - Épisode 3/3",
-     "date": "2026-12-07T16:46:39Z"
     }
    ]
   },
@@ -102,6 +191,11 @@
    "handle": "islamlegifere",
    "title": "ISLAM LÉGIFÉRÉ",
    "videos": [
+    {
+     "id": "e1rwh7Z0ht0",
+     "title": "Cacher ses bienfaits par peur du mauvais œil - Abdurahman Abou Imran",
+     "date": "2026-12-11T09:57:20Z"
+    },
     {
      "id": "l4SYIz_ahvM",
      "title": "La guidée (partie 1) - Cheikh Tchalabi",
@@ -121,58 +215,6 @@
      "id": "RshcOFGYztg",
      "title": "38- La fidya et les conditions de la circumambulation et de Saffa et Marwa",
      "date": "2026-12-08T17:00:38Z"
-    },
-    {
-     "id": "AuQxL4P_HIY",
-     "title": "37- Les interdits lors de l’état de sacralisation",
-     "date": "2026-12-07T17:00:16Z"
-    }
-   ]
-  },
-  {
-   "handle": "fatwasfr",
-   "title": "FatwasFr",
-   "videos": [
-    {
-     "id": "2BkawhDiC6o",
-     "title": "🎙️Attention aux innovations du mois de Rajab ! Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-12-10T19:17:15Z"
-    },
-    {
-     "id": "bmlK3SpWSjs",
-     "title": "🎙️Entrer aux toilettes avec ses chaussettes annule-t-il l’essuyage ? Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-12-09T18:01:53Z"
-    },
-    {
-     "id": "q9E6hR6Dn8k",
-     "title": "🎙️Peut-on effectuer l’essuyage sur des chaussettes fines ? Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-12-08T18:01:01Z"
-    },
-    {
-     "id": "DeNhpBHjSnA",
-     "title": "🎙️L'essuyage sur ces chaussettes n'est pas valide ! Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-12-07T18:49:31Z"
-    }
-   ]
-  },
-  {
-   "handle": "MinhajAnNubuwwah",
-   "title": "Minhaj An-Nubuwwah",
-   "videos": [
-    {
-     "id": "J3VMQ3c4OQY",
-     "title": "Ne faites pas désespérer les serviteurs d’Allah",
-     "date": "2026-12-10T16:00:26Z"
-    },
-    {
-     "id": "aAOhoC25_C4",
-     "title": "Il ne suffit pas de prononcer « La ilaha illa Allah » sans en comprendre le sens",
-     "date": "2026-12-09T16:00:08Z"
-    },
-    {
-     "id": "kqEtKNAVtkI",
-     "title": "Qui prendra la relève après la mort des gens de science, si ce n’est vous ?!",
-     "date": "2026-12-08T16:14:01Z"
     }
    ]
   },
@@ -189,38 +231,6 @@
      "id": "lH6VXz5UJsU",
      "title": "Quatre cas lors du sacrifice 🎙️ Salman Bassa",
      "date": "2026-12-08T08:34:39Z"
-    }
-   ]
-  },
-  {
-   "handle": "SavantsSunnah",
-   "title": "Les Savants de la Sunnah ",
-   "videos": [
-    {
-     "id": "FIQEGzhM3Ys",
-     "title": "📱❗Le téléphone et le train existaient déjà en arabe ancien",
-     "date": "2026-12-10T11:28:37Z"
-    },
-    {
-     "id": "PVwy1Gubc_0",
-     "title": "Réciter Al-Fâtiha sans comprendre ce que l’on dit ? #apprendrelarabe #arabe #coran",
-     "date": "2026-12-08T19:09:23Z"
-    },
-    {
-     "id": "WFd_3v9Vztg",
-     "title": "Apprendre l’arabe avec méthode, jusqu’à comprendre les savants | Savants Sunnah Institut",
-     "date": "2026-12-08T18:55:01Z"
-    }
-   ]
-  },
-  {
-   "handle": "ilyesabousouheyl",
-   "title": "Ilyes Abou Souheyl",
-   "videos": [
-    {
-     "id": "MGM_OedNVC4",
-     "title": "43-Et si ta guérison se trouvait dans ta générosité ?",
-     "date": "2026-12-08T17:00:07Z"
     }
    ]
   },
@@ -242,22 +252,6 @@
      "id": "0pz__yP4pBM",
      "title": "13 - Les 3 fondements  - Abdullah Al Albani",
      "date": "2026-12-08T07:37:46Z"
-    },
-    {
-     "id": "fajGsoR2oUY",
-     "title": "Les 3 fondements",
-     "date": "2026-12-07T01:20:40Z"
-    }
-   ]
-  },
-  {
-   "handle": "islam_les_sentiers_du_savoir",
-   "title": "Islam Les Sentiers du Savoir",
-   "videos": [
-    {
-     "id": "z_6eGYrARoU",
-     "title": "LA MORT DU PROPHÈTE ﷺ",
-     "date": "2026-12-07T16:19:18Z"
     }
    ]
   }
