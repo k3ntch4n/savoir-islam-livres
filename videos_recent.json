@@ -1,36 +1,20 @@
 {
- "generated_at": "2026-12-13T21:00:44+00:00",
+ "generated_at": "2026-12-15T00:50:56+00:00",
  "channels": [
-  {
-   "handle": "fatwasfr",
-   "title": "FatwasFr",
-   "videos": [
-    {
-     "id": "jRhdp_sc8w4",
-     "title": "🎙️Les châtiments du menteur dans ce bas monde ! Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-12-13T17:24:19Z"
-    },
-    {
-     "id": "EyqpoNuae-g",
-     "title": "🎙️Que récitait le Prophète ﷺ avant de dormir ? Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-12-12T18:47:07Z"
-    },
-    {
-     "id": "NvIzfSRncVg",
-     "title": "🎙️Peut-on effectuer l'essuyage sur son voile ? Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-12-11T18:38:02Z"
-    },
-    {
-     "id": "2BkawhDiC6o",
-     "title": "🎙️Attention aux innovations du mois de Rajab ! Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-12-10T19:17:15Z"
-    }
-   ]
-  },
   {
    "handle": "islamlegifere",
    "title": "ISLAM LÉGIFÉRÉ",
    "videos": [
+    {
+     "id": "fV3PQVJR_qU",
+     "title": "Prendre la science uniquement des livres... - Abdelaziz Abou Sirine",
+     "date": "2026-12-14T19:11:02Z"
+    },
+    {
+     "id": "mZ1F22JSP40",
+     "title": "N'écoutez pas cet individu  #islam",
+     "date": "2026-12-14T16:55:50Z"
+    },
     {
      "id": "6MDS5O7R_xU",
      "title": "Les réseaux sociaux : éthique, dangers et solutions - Mounir Abou Ibrahim",
@@ -60,47 +44,53 @@
      "id": "e1rwh7Z0ht0",
      "title": "Cacher ses bienfaits par peur du mauvais œil - Abdurahman Abou Imran",
      "date": "2026-12-11T09:57:20Z"
-    },
-    {
-     "id": "l4SYIz_ahvM",
-     "title": "La guidée (partie 1) - Cheikh Tchalabi",
-     "date": "2026-12-10T19:51:21Z"
     }
    ]
   },
   {
-   "handle": "omradusavoir",
-   "title": "Omra DuSavoir",
+   "handle": "MinhajAnNubuwwah",
+   "title": "Minhaj An-Nubuwwah",
    "videos": [
     {
-     "id": "QLenh8CMU3s",
-     "title": "Les dattes de Maryam cachent un secret que peu de gens connaissent…",
-     "date": "2026-12-13T13:26:21Z"
+     "id": "znvDqTK9QMU",
+     "title": "Un cadeau qui peut ouvrir une porte vers l’usure",
+     "date": "2026-12-14T18:24:06Z"
     },
     {
-     "id": "AWhjF9E1ylM",
-     "title": "Zaynab bint Jahsh : pourquoi Allah l'a-t-Il mariée au Prophète ﷺ ? Podcast #10",
-     "date": "2026-12-12T22:08:35Z"
+     "id": "TuafKZdgxWs",
+     "title": "QUI SONT LES VÉRITABLES MURJIAH ?! - Cheikh Daghash Al-‘Ajmi",
+     "date": "2026-12-12T16:00:36Z"
     },
     {
-     "id": "Z5qNKfbhAgI",
-     "title": "Zaynab bint Khuzayma : pourquoi l'appelait-on la mère des pauvres ? Épisode #09",
-     "date": "2026-12-12T22:03:09Z"
+     "id": "Zbb_YNAh7bA",
+     "title": "Contribue à la propagation de la science, même à ton échelle",
+     "date": "2026-12-11T16:00:36Z"
+    }
+   ]
+  },
+  {
+   "handle": "fatwasfr",
+   "title": "FatwasFr",
+   "videos": [
+    {
+     "id": "jvo5-vvorMQ",
+     "title": "🎙️Tu te réjouis que ton mari délaisse sa mère ? Cheikh 'Aziz Farhan Al 'Anizi",
+     "date": "2026-12-14T18:24:03Z"
     },
     {
-     "id": "RTuQ37jZnA0",
-     "title": "Personne n’osait parler ainsi au calife… sauf lui - Sufyân Ath-Thawrî",
-     "date": "2026-12-11T16:42:11Z"
+     "id": "jRhdp_sc8w4",
+     "title": "🎙️Les châtiments du menteur dans ce bas monde ! Cheikh 'Aziz Farhan Al 'Anizi",
+     "date": "2026-12-13T17:24:19Z"
     },
     {
-     "id": "I7w1EHpLMR8",
-     "title": "Tu pars à Médine ? Ce détail va t'éviter de te perdre",
-     "date": "2026-12-10T20:37:34Z"
+     "id": "EyqpoNuae-g",
+     "title": "🎙️Que récitait le Prophète ﷺ avant de dormir ? Cheikh 'Aziz Farhan Al 'Anizi",
+     "date": "2026-12-12T18:47:07Z"
     },
     {
-     "id": "lpPnPSxEkHc",
-     "title": "Ce que tout étudiant en sciences religieuses devrait savoir - Podcast #08",
-     "date": "2026-12-10T18:23:19Z"
+     "id": "NvIzfSRncVg",
+     "title": "🎙️Peut-on effectuer l'essuyage sur son voile ? Cheikh 'Aziz Farhan Al 'Anizi",
+     "date": "2026-12-11T18:38:02Z"
     }
    ]
   },
@@ -108,6 +98,16 @@
    "handle": "SavantsSunnah",
    "title": "Les Savants de la Sunnah ",
    "videos": [
+    {
+     "id": "dUQgGCrK97M",
+     "title": "Vous comprenez l'arabe mais n'osez pas le parler ?",
+     "date": "2026-12-14T18:18:23Z"
+    },
+    {
+     "id": "4A_mrG20aJA",
+     "title": "le cœur et sa racine",
+     "date": "2026-12-14T11:45:42Z"
+    },
     {
      "id": "xS1l7PTC66E",
      "title": "Lire l'arabe sans harakat, pas à pas",
@@ -127,11 +127,94 @@
      "id": "8KQ_PcycGe4",
      "title": "Ce rappel te concerne ! Cheikh Souleymane ar-rouheyli",
      "date": "2026-12-11T18:55:53Z"
+    }
+   ]
+  },
+  {
+   "handle": "islam_les_sentiers_du_savoir",
+   "title": "Islam Les Sentiers du Savoir",
+   "videos": [
+    {
+     "id": "TFSYelOi7nY",
+     "title": "JURER PAR AUTRE QU'ALLAH PEUT DEVENIR DU GRAND CHIRK",
+     "date": "2026-12-14T15:50:22Z"
+    }
+   ]
+  },
+  {
+   "handle": "gghuraba",
+   "title": "ghuraba",
+   "videos": [
+    {
+     "id": "qfPvs3UpANc",
+     "title": "Faut-il TOUT pardonner en islam ? Pas toujours… | Cheikh Ibn Uthaymin",
+     "date": "2026-12-14T11:15:38Z"
     },
     {
-     "id": "FIQEGzhM3Ys",
-     "title": "📱❗Le téléphone et le train existaient déjà en arabe ancien",
-     "date": "2026-12-10T11:28:37Z"
+     "id": "OHB7SSSroqI",
+     "title": "Tu RETOMBES sans cesse dans le même péché ? | Cheikh Sâlih al-Fawzân",
+     "date": "2026-12-14T09:50:03Z"
+    },
+    {
+     "id": "mhHifl7otdc",
+     "title": "Il avait mémorisé le Coran… et personne ne le savait | Cheikh Abd ar-Razzaq al-Badr",
+     "date": "2026-12-12T20:02:11Z"
+    },
+    {
+     "id": "lTMQgTeqzHQ",
+     "title": "Plus d'argent qu'avant ? Le danger… et le remède | Cheikh ash-Shuway'ir",
+     "date": "2026-12-12T12:42:59Z"
+    },
+    {
+     "id": "3wR7k6qTylQ",
+     "title": "Où seras-tu dans 100 ans ? #shortsislamic #islam #rappelislamique",
+     "date": "2026-12-12T08:18:13Z"
+    },
+    {
+     "id": "Gk4r4qTDM-U",
+     "title": "Dans 100 ans, nous serons tous morts et ENTERRÉS | Rappel islamique sur la mort",
+     "date": "2026-12-11T15:36:52Z"
+    },
+    {
+     "id": "d834hq4QQFs",
+     "title": "Écrire à sa FIANCÉE sur WhatsApp : est-ce permis ? | Cheikh Aziz Farhan al-Anizi",
+     "date": "2026-12-11T11:00:07Z"
+    },
+    {
+     "id": "DSvJuHAAUPs",
+     "title": "Ne soyez PAS des alliés de SHAYTAN ! #shorts #islam",
+     "date": "2026-12-11T06:00:33Z"
+    }
+   ]
+  },
+  {
+   "handle": "omradusavoir",
+   "title": "Omra DuSavoir",
+   "videos": [
+    {
+     "id": "fZVZh4yM8bQ",
+     "title": "Juwayriya : comment un mariage a-t-il libéré tout un peuple ? Podcast #11",
+     "date": "2026-12-13T21:42:42Z"
+    },
+    {
+     "id": "QLenh8CMU3s",
+     "title": "Les dattes de Maryam cachent un secret que peu de gens connaissent…",
+     "date": "2026-12-13T13:26:21Z"
+    },
+    {
+     "id": "AWhjF9E1ylM",
+     "title": "Zaynab bint Jahsh : pourquoi Allah l'a-t-Il mariée au Prophète ﷺ ? Podcast #10",
+     "date": "2026-12-12T22:08:35Z"
+    },
+    {
+     "id": "Z5qNKfbhAgI",
+     "title": "Zaynab bint Khuzayma : pourquoi l'appelait-on la mère des pauvres ? Épisode #09",
+     "date": "2026-12-12T22:03:09Z"
+    },
+    {
+     "id": "RTuQ37jZnA0",
+     "title": "Personne n’osait parler ainsi au calife… sauf lui - Sufyân Ath-Thawrî",
+     "date": "2026-12-11T16:42:11Z"
     }
    ]
   },
@@ -157,57 +240,6 @@
    ]
   },
   {
-   "handle": "gghuraba",
-   "title": "ghuraba",
-   "videos": [
-    {
-     "id": "mhHifl7otdc",
-     "title": "La sincérité | Cheikh Abd ar-Razzaq al-Badr #shortsislamic",
-     "date": "2026-12-12T20:02:11Z"
-    },
-    {
-     "id": "lTMQgTeqzHQ",
-     "title": "Ne sois pas comme ça (+le remède) | Cheikh ash-Shouway'ir",
-     "date": "2026-12-12T12:42:59Z"
-    },
-    {
-     "id": "3wR7k6qTylQ",
-     "title": "Où seras-tu dans 100 ans ? #shortsislamic #islam #rappelislamique",
-     "date": "2026-12-12T08:18:13Z"
-    },
-    {
-     "id": "Gk4r4qTDM-U",
-     "title": "Dans 100 ans, nous serons tous morts et ENTERRÉS | Rappel islamique sur la mort",
-     "date": "2026-12-11T15:36:52Z"
-    },
-    {
-     "id": "d834hq4QQFs",
-     "title": "Écrire à sa FIANCÉE sur WhatsApp : est-ce permis ? | Cheikh Aziz Farhan al-Anizi",
-     "date": "2026-12-11T11:00:07Z"
-    },
-    {
-     "id": "DSvJuHAAUPs",
-     "title": "Ne soyez PAS des alliés de SHAYTAN ! #shorts #islam",
-     "date": "2026-12-11T06:00:33Z"
-    },
-    {
-     "id": "c2GCLT-nu3o",
-     "title": "Sourate YOUSSOUF en français (complète) · Le meilleur des récits",
-     "date": "2026-12-10T17:41:40Z"
-    },
-    {
-     "id": "f-mZC9LfvyU",
-     "title": "« Vous, les BARBUS, vous faites peur aux enfants » sa réponse | Cheikh Ar-Rouhaylî #rappelislamique",
-     "date": "2026-12-10T17:00:02Z"
-    },
-    {
-     "id": "wYFmIOH85RA",
-     "title": "Frappé, l'âne REFUSE d'avancer… puis le cheikh arrive | Cheikh Abderrazzaq al-Badr  #rappelislamique",
-     "date": "2026-12-10T14:00:18Z"
-    }
-   ]
-  },
-  {
    "handle": "webtchalabi",
    "title": "م.تشلابي | M.Tchalabi",
    "videos": [
@@ -219,27 +251,6 @@
    ]
   },
   {
-   "handle": "MinhajAnNubuwwah",
-   "title": "Minhaj An-Nubuwwah",
-   "videos": [
-    {
-     "id": "TuafKZdgxWs",
-     "title": "QUI SONT LES VÉRITABLES MURJIAH ?! - Cheikh Daghash Al-‘Ajmi",
-     "date": "2026-12-12T16:00:36Z"
-    },
-    {
-     "id": "Zbb_YNAh7bA",
-     "title": "Contribue à la propagation de la science, même à ton échelle",
-     "date": "2026-12-11T16:00:36Z"
-    },
-    {
-     "id": "J3VMQ3c4OQY",
-     "title": "Ne faites pas désespérer les serviteurs d’Allah",
-     "date": "2026-12-10T16:00:26Z"
-    }
-   ]
-  },
-  {
    "handle": "lesentierdusalut",
    "title": "Sentier du Salut",
    "videos": [
@@ -247,17 +258,6 @@
      "id": "VuRTIiB97SQ",
      "title": "🎥 Tafsir sourate An-Najm n°24 - Le mot « zawj » dans le Coran",
      "date": "2026-12-12T15:00:14Z"
-    }
-   ]
-  },
-  {
-   "handle": "salmanbassa",
-   "title": "Salman Bassa (da'wah salafiyyah)",
-   "videos": [
-    {
-     "id": "sWcD3821Lec",
-     "title": "Les catégories de demande de protection 🎙️ Salman Bassa",
-     "date": "2026-12-10T15:27:38Z"
     }
    ]
   }
