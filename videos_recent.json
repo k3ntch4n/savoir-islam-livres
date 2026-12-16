@@ -1,6 +1,99 @@
 {
- "generated_at": "2026-12-16T01:59:25+00:00",
+ "generated_at": "2026-12-16T16:48:44+00:00",
  "channels": [
+  {
+   "handle": "gghuraba",
+   "title": "ghuraba",
+   "videos": [
+    {
+     "id": "ulanJ9P2BMM",
+     "title": "Pourquoi tu fais TOUJOURS les mauvais choix ? | Cheikh Ibn Uthaymin",
+     "date": "2026-12-16T16:03:59Z"
+    },
+    {
+     "id": "rQgz9mEVH8o",
+     "title": "Ton père se MOQUE de toi ? La réponse du cheikh Al Fawzan",
+     "date": "2026-12-16T13:10:17Z"
+    },
+    {
+     "id": "Km6IG4QcmGA",
+     "title": "À la mort, ton âme aura une ODEUR : laquelle ? | Cheikh Sâlih al-Fawzân",
+     "date": "2026-12-15T17:03:44Z"
+    },
+    {
+     "id": "BwvvmJCEWmg",
+     "title": "Si on te demande ton SALAIRE, que répondre ? | Cheikh Aziz Farhan Al-Anizi",
+     "date": "2026-12-15T09:25:42Z"
+    },
+    {
+     "id": "qfPvs3UpANc",
+     "title": "Faut-il TOUT pardonner en islam ? Pas toujours… | Cheikh Ibn Uthaymin",
+     "date": "2026-12-14T11:15:38Z"
+    },
+    {
+     "id": "OHB7SSSroqI",
+     "title": "Tu RETOMBES sans cesse dans le même péché ? | Cheikh Sâlih al-Fawzân",
+     "date": "2026-12-14T09:50:03Z"
+    },
+    {
+     "id": "mhHifl7otdc",
+     "title": "Il avait mémorisé le Coran… et personne ne le savait | Cheikh Abd ar-Razzaq al-Badr",
+     "date": "2026-12-12T20:02:11Z"
+    },
+    {
+     "id": "lTMQgTeqzHQ",
+     "title": "Plus d'argent qu'avant ? Le danger… et le remède | Cheikh ash-Shuway'ir",
+     "date": "2026-12-12T12:42:59Z"
+    }
+   ]
+  },
+  {
+   "handle": "LaCitadelledelaFoi",
+   "title": "La Citadelle de la Foi",
+   "videos": [
+    {
+     "id": "gQCFBPtumZg",
+     "title": "LA PRIME et LES CADEAUX de NOËL",
+     "date": "2026-12-16T15:35:57Z"
+    },
+    {
+     "id": "IWJIXIJGfCs",
+     "title": "LA PRIME ET LES CADEAUX DE NOËL : HALLAL ou HARAM",
+     "date": "2026-12-16T14:06:12Z"
+    }
+   ]
+  },
+  {
+   "handle": "SavantsSunnah",
+   "title": "Les Savants de la Sunnah ",
+   "videos": [
+    {
+     "id": "w9BboE3nri8",
+     "title": "tu utilises ce mot arabe chaque semaine",
+     "date": "2026-12-16T11:57:42Z"
+    },
+    {
+     "id": "bmmPOdnU6ig",
+     "title": "visez l'excellence !",
+     "date": "2026-12-15T19:01:14Z"
+    },
+    {
+     "id": "dUQgGCrK97M",
+     "title": "Vous comprenez l'arabe mais n'osez pas le parler ?",
+     "date": "2026-12-14T18:18:23Z"
+    },
+    {
+     "id": "4A_mrG20aJA",
+     "title": "le cœur et sa racine",
+     "date": "2026-12-14T11:45:42Z"
+    },
+    {
+     "id": "xS1l7PTC66E",
+     "title": "Lire l'arabe sans harakat, pas à pas",
+     "date": "2026-12-13T11:39:35Z"
+    }
+   ]
+  },
   {
    "handle": "fatwasfr",
    "title": "FatwasFr",
@@ -24,47 +117,6 @@
      "id": "EyqpoNuae-g",
      "title": "🎙️Que récitait le Prophète ﷺ avant de dormir ? Cheikh 'Aziz Farhan Al 'Anizi",
      "date": "2026-12-12T18:47:07Z"
-    }
-   ]
-  },
-  {
-   "handle": "SavantsSunnah",
-   "title": "Les Savants de la Sunnah ",
-   "videos": [
-    {
-     "id": "bmmPOdnU6ig",
-     "title": "visez l'excellence !",
-     "date": "2026-12-15T19:01:14Z"
-    },
-    {
-     "id": "dUQgGCrK97M",
-     "title": "Vous comprenez l'arabe mais n'osez pas le parler ?",
-     "date": "2026-12-14T18:18:23Z"
-    },
-    {
-     "id": "4A_mrG20aJA",
-     "title": "le cœur et sa racine",
-     "date": "2026-12-14T11:45:42Z"
-    },
-    {
-     "id": "xS1l7PTC66E",
-     "title": "Lire l'arabe sans harakat, pas à pas",
-     "date": "2026-12-13T11:39:35Z"
-    },
-    {
-     "id": "NWVPFi4TMVw",
-     "title": "l'origine surprenante de ce mot arabe",
-     "date": "2026-12-12T11:38:41Z"
-    },
-    {
-     "id": "807GOBmZfyc",
-     "title": "Pas seulement des textes : de vraies vidéos de savants",
-     "date": "2026-12-11T19:47:43Z"
-    },
-    {
-     "id": "8KQ_PcycGe4",
-     "title": "Ce rappel te concerne ! Cheikh Souleymane ar-rouheyli",
-     "date": "2026-12-11T18:55:53Z"
     }
    ]
   },
@@ -111,47 +163,6 @@
      "id": "UpkX-xsnDGQ",
      "title": "8- Elle s'acquitte de l'aumône obligatoire (zakat)",
      "date": "2026-12-13T08:44:51Z"
-    }
-   ]
-  },
-  {
-   "handle": "gghuraba",
-   "title": "ghuraba",
-   "videos": [
-    {
-     "id": "Km6IG4QcmGA",
-     "title": "À la mort, ton âme aura une ODEUR : laquelle ? | Cheikh Sâlih al-Fawzân",
-     "date": "2026-12-15T17:03:44Z"
-    },
-    {
-     "id": "BwvvmJCEWmg",
-     "title": "Si on te demande ton SALAIRE, que répondre ? | Cheikh Aziz Farhan Al-Anizi",
-     "date": "2026-12-15T09:25:42Z"
-    },
-    {
-     "id": "qfPvs3UpANc",
-     "title": "Faut-il TOUT pardonner en islam ? Pas toujours… | Cheikh Ibn Uthaymin",
-     "date": "2026-12-14T11:15:38Z"
-    },
-    {
-     "id": "OHB7SSSroqI",
-     "title": "Tu RETOMBES sans cesse dans le même péché ? | Cheikh Sâlih al-Fawzân",
-     "date": "2026-12-14T09:50:03Z"
-    },
-    {
-     "id": "mhHifl7otdc",
-     "title": "Il avait mémorisé le Coran… et personne ne le savait | Cheikh Abd ar-Razzaq al-Badr",
-     "date": "2026-12-12T20:02:11Z"
-    },
-    {
-     "id": "lTMQgTeqzHQ",
-     "title": "Plus d'argent qu'avant ? Le danger… et le remède | Cheikh ash-Shuway'ir",
-     "date": "2026-12-12T12:42:59Z"
-    },
-    {
-     "id": "3wR7k6qTylQ",
-     "title": "Où seras-tu dans 100 ans ? #shortsislamic #islam #rappelislamique",
-     "date": "2026-12-12T08:18:13Z"
     }
    ]
   },
@@ -248,11 +259,6 @@
      "id": "H0CDMDvr3fs",
      "title": "38-Être musulman, c'est aussi protéger les autres",
      "date": "2026-12-13T09:00:37Z"
-    },
-    {
-     "id": "Xi4gR35tAGE",
-     "title": "L'aumône : éloigner les malheurs et expier les péchés",
-     "date": "2026-12-12T12:39:24Z"
     }
    ]
   },
