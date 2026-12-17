@@ -64,7 +64,12 @@ def books_by_id(data: dict | None) -> dict[str, dict]:
 
 
 def videos_by_id(data: dict | None) -> dict[str, str]:
-    """videoId -> titre, pour toutes les vidéos de content.json sauf la une."""
+    """videoId -> titre, pour toutes les vidéos de content.json.
+
+    La une est exclue (elle change chaque jour) et les questions-réponses
+    aussi : elles renvoient à une vidéo déjà publiée, ce n'est pas une
+    nouveauté à annoncer.
+    """
     out: dict[str, str] = {}
 
     def walk(node):
@@ -73,7 +78,7 @@ def videos_by_id(data: dict | None) -> dict[str, str]:
             if isinstance(vid, str) and vid:
                 out.setdefault(vid, (node.get("title") or "").strip())
             for key, child in node.items():
-                if key != "featured":
+                if key not in ("featured", "faq"):
                     walk(child)
         elif isinstance(node, list):
             for child in node:
