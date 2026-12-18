@@ -1,10 +1,97 @@
 {
- "generated_at": "2026-12-17T12:33:43+00:00",
+ "generated_at": "2026-12-18T12:08:45+00:00",
  "channels": [
+  {
+   "handle": "gghuraba",
+   "title": "ghuraba",
+   "videos": [
+    {
+     "id": "uFkrxiOjBLo",
+     "title": "La dharîra, un REMEDE prophétique contre les boutons | Cheikh Abd ar-Razzaq al-Badr",
+     "date": "2026-12-18T11:10:20Z"
+    },
+    {
+     "id": "-Ak62jrTLZg",
+     "title": "Ce dont tu te PLAINS, un autre prie pour l'avoir | Shukr #shortsislamic",
+     "date": "2026-12-17T18:11:33Z"
+    },
+    {
+     "id": "0cwjlkmo2rQ",
+     "title": "Tu arrives en RETARD au travail ? Et ton salaire ? | Cheikh Ibn Uthaymin",
+     "date": "2026-12-17T07:52:43Z"
+    },
+    {
+     "id": "D4e8YOcdYMM",
+     "title": "Les CARACTERISTIQUES des femmes soldats d'IBLIS | Cheikh Abd ar-razzaq al-Badr",
+     "date": "2026-12-16T17:00:35Z"
+    },
+    {
+     "id": "ulanJ9P2BMM",
+     "title": "Pourquoi tu n'arrives PAS à discerner la VÉRITÉ ? | Cheikh Ibn Uthaymin",
+     "date": "2026-12-16T16:03:59Z"
+    },
+    {
+     "id": "rQgz9mEVH8o",
+     "title": "Ton père se MOQUE de toi ? La réponse du cheikh Al Fawzan",
+     "date": "2026-12-16T13:10:17Z"
+    },
+    {
+     "id": "Km6IG4QcmGA",
+     "title": "À la mort, ton âme aura une ODEUR : laquelle ? | Cheikh Sâlih al-Fawzân",
+     "date": "2026-12-15T17:03:44Z"
+    },
+    {
+     "id": "BwvvmJCEWmg",
+     "title": "Si on te demande ton SALAIRE, que répondre ? | Cheikh Aziz Farhan Al-Anizi",
+     "date": "2026-12-15T09:25:42Z"
+    }
+   ]
+  },
+  {
+   "handle": "omradusavoir",
+   "title": "Omra DuSavoir",
+   "videos": [
+    {
+     "id": "-YL8BOJGMiM",
+     "title": "Un puits acheté contre une promesse du Prophète ﷺ",
+     "date": "2026-12-18T09:30:45Z"
+    },
+    {
+     "id": "BADYc8T9wpI",
+     "title": "Ta Omra commence bien avant d'arriver à La Mecque - Le rappel de Maroine",
+     "date": "2026-12-17T11:15:46Z"
+    },
+    {
+     "id": "khMbF1Z2fAI",
+     "title": "Pourquoi invoquer Allah si tout est déjà écrit ? - Podcast #13",
+     "date": "2026-12-16T22:57:13Z"
+    },
+    {
+     "id": "5ldI-o9Tr_8",
+     "title": "Noël et le jour de l’an : et notre Islam dans tout ça ? - Podcast #12",
+     "date": "2026-12-16T22:28:32Z"
+    },
+    {
+     "id": "7Y6PGm5Fxqs",
+     "title": "Une seule datte, deux filles : le geste d'une mère qui a touché le Prophète ﷺ",
+     "date": "2026-12-16T18:21:25Z"
+    },
+    {
+     "id": "bfOijKzsmpQ",
+     "title": "Il pouvait enfin se venger de ceux qui l’avaient emprisonné - Ibn Taymiyya",
+     "date": "2026-12-15T09:53:49Z"
+    }
+   ]
+  },
   {
    "handle": "islamlegifere",
    "title": "ISLAM LÉGIFÉRÉ",
    "videos": [
+    {
+     "id": "-pufb3NZiho",
+     "title": "Pensez à vos futurs enfants dans votre recherche du mariage - Abou Ibrahim Mounir",
+     "date": "2026-12-18T06:52:27Z"
+    },
     {
      "id": "079ASpd5yMw",
      "title": "1- Introduction de Riyad as-Salihin",
@@ -44,140 +131,32 @@
      "id": "mZ1F22JSP40",
      "title": "N'écoutez pas cet individu  #islam",
      "date": "2026-12-14T16:55:50Z"
-    },
-    {
-     "id": "6MDS5O7R_xU",
-     "title": "Les réseaux sociaux : éthique, dangers et solutions - Mounir Abou Ibrahim",
-     "date": "2026-12-13T17:01:41Z"
-    },
-    {
-     "id": "A7Ucb3Ox9DE",
-     "title": "La récitation du dhikr à voix haute après la prière - Cheikh Muhammad ibn Hadi Al Madkhali  #islam",
-     "date": "2026-12-13T15:28:29Z"
-    },
-    {
-     "id": "1ih8TGkUKVU",
-     "title": "Deux choses obligatoires pour rentrer en Islam - Cheikh Tchalabi",
-     "date": "2026-12-13T13:59:23Z"
     }
    ]
   },
   {
-   "handle": "omradusavoir",
-   "title": "Omra DuSavoir",
+   "handle": "SunnahBayan",
+   "title": "Savants Sunnah Institut ",
    "videos": [
     {
-     "id": "BADYc8T9wpI",
-     "title": "Ta Omra commence bien avant d'arriver à La Mecque - Le rappel de Maroine",
-     "date": "2026-12-17T11:15:46Z"
+     "id": "-4dyb0yhdx4",
+     "title": "Votre bureau d'étude",
+     "date": "2026-12-17T18:32:26Z"
     },
     {
-     "id": "khMbF1Z2fAI",
-     "title": "Pourquoi invoquer Allah si tout est déjà écrit ? - Podcast #13",
-     "date": "2026-12-16T22:57:13Z"
+     "id": "0AcgFIvNKX0",
+     "title": "tu utilises ce mot arabe tous les jours",
+     "date": "2026-12-16T11:51:32Z"
     },
     {
-     "id": "5ldI-o9Tr_8",
-     "title": "Noël et le jour de l’an : et notre Islam dans tout ça ? - Podcast #12",
-     "date": "2026-12-16T22:28:32Z"
+     "id": "2nUOePItTS4",
+     "title": "visez l'excellence !",
+     "date": "2026-12-15T19:17:30Z"
     },
     {
-     "id": "7Y6PGm5Fxqs",
-     "title": "Une seule datte, deux filles : le geste d'une mère qui a touché le Prophète ﷺ",
-     "date": "2026-12-16T18:21:25Z"
-    },
-    {
-     "id": "bfOijKzsmpQ",
-     "title": "Il pouvait enfin se venger de ceux qui l’avaient emprisonné - Ibn Taymiyya",
-     "date": "2026-12-15T09:53:49Z"
-    },
-    {
-     "id": "fZVZh4yM8bQ",
-     "title": "Juwayriya : comment un mariage a-t-il libéré tout un peuple ? Podcast #11",
-     "date": "2026-12-13T21:42:42Z"
-    },
-    {
-     "id": "QLenh8CMU3s",
-     "title": "Les dattes de Maryam cachent un secret que peu de gens connaissent…",
-     "date": "2026-12-13T13:26:21Z"
-    }
-   ]
-  },
-  {
-   "handle": "gghuraba",
-   "title": "ghuraba",
-   "videos": [
-    {
-     "id": "0cwjlkmo2rQ",
-     "title": "Tu arrives en RETARD au travail ? Et ton salaire ? | Cheikh Ibn Uthaymin",
-     "date": "2026-12-17T07:52:43Z"
-    },
-    {
-     "id": "D4e8YOcdYMM",
-     "title": "Les CARACTERISTIQUES des femmes soldats d'IBLIS | Cheikh Abd ar-razzaq al-Badr",
-     "date": "2026-12-16T17:00:35Z"
-    },
-    {
-     "id": "ulanJ9P2BMM",
-     "title": "Pourquoi tu fais TOUJOURS les mauvais choix ? | Cheikh Ibn Uthaymin",
-     "date": "2026-12-16T16:03:59Z"
-    },
-    {
-     "id": "rQgz9mEVH8o",
-     "title": "Ton père se MOQUE de toi ? La réponse du cheikh Al Fawzan",
-     "date": "2026-12-16T13:10:17Z"
-    },
-    {
-     "id": "Km6IG4QcmGA",
-     "title": "À la mort, ton âme aura une ODEUR : laquelle ? | Cheikh Sâlih al-Fawzân",
-     "date": "2026-12-15T17:03:44Z"
-    },
-    {
-     "id": "BwvvmJCEWmg",
-     "title": "Si on te demande ton SALAIRE, que répondre ? | Cheikh Aziz Farhan Al-Anizi",
-     "date": "2026-12-15T09:25:42Z"
-    },
-    {
-     "id": "qfPvs3UpANc",
-     "title": "Faut-il TOUT pardonner en islam ? Pas toujours… | Cheikh Ibn Uthaymin",
-     "date": "2026-12-14T11:15:38Z"
-    },
-    {
-     "id": "OHB7SSSroqI",
-     "title": "Tu RETOMBES sans cesse dans le même péché ? | Cheikh Sâlih al-Fawzân",
-     "date": "2026-12-14T09:50:03Z"
-    }
-   ]
-  },
-  {
-   "handle": "islam_les_sentiers_du_savoir",
-   "title": "Islam Les Sentiers du Savoir",
-   "videos": [
-    {
-     "id": "R9cvNVE8QHs",
-     "title": "LE BONHEUR DE LA FEMME RÉSIDE DANS SON FOYER",
-     "date": "2026-12-16T18:19:59Z"
-    },
-    {
-     "id": "TFSYelOi7nY",
-     "title": "JURER PAR AUTRE QU'ALLAH PEUT DEVENIR DU GRAND CHIRK",
-     "date": "2026-12-14T15:50:22Z"
-    }
-   ]
-  },
-  {
-   "handle": "LaCitadelledelaFoi",
-   "title": "La Citadelle de la Foi",
-   "videos": [
-    {
-     "id": "gQCFBPtumZg",
-     "title": "LA PRIME et LES CADEAUX de NOËL",
-     "date": "2026-12-16T15:35:57Z"
-    },
-    {
-     "id": "IWJIXIJGfCs",
-     "title": "LA PRIME ET LES CADEAUX DE NOËL : HALLAL ou HARAM",
-     "date": "2026-12-16T14:06:12Z"
+     "id": "jv94sSHoIFo",
+     "title": "Vous comprenez l'arabe mais n'osez pas le parler ?",
+     "date": "2026-12-14T19:00:20Z"
     }
    ]
   },
@@ -185,6 +164,11 @@
    "handle": "SavantsSunnah",
    "title": "Les Savants de la Sunnah ",
    "videos": [
+    {
+     "id": "g2n-oX3ZO8Y",
+     "title": "📚 Votre bureau d'étude",
+     "date": "2026-12-17T18:26:02Z"
+    },
     {
      "id": "w9BboE3nri8",
      "title": "tu utilises ce mot arabe chaque semaine",
@@ -199,11 +183,38 @@
      "id": "dUQgGCrK97M",
      "title": "Vous comprenez l'arabe mais n'osez pas le parler ?",
      "date": "2026-12-14T18:18:23Z"
+    }
+   ]
+  },
+  {
+   "handle": "LaCitadelledelaFoi",
+   "title": "La Citadelle de la Foi",
+   "videos": [
+    {
+     "id": "rKQ9u30GD_o",
+     "title": "ATTENTION MES CHERS PARENTS PENDANT NOËL #islam#noel #noel#parents",
+     "date": "2026-12-17T18:07:57Z"
     },
     {
-     "id": "4A_mrG20aJA",
-     "title": "le cœur et sa racine",
-     "date": "2026-12-14T11:45:42Z"
+     "id": "gQCFBPtumZg",
+     "title": "LA PRIME et LES CADEAUX de NOËL",
+     "date": "2026-12-16T15:35:57Z"
+    },
+    {
+     "id": "IWJIXIJGfCs",
+     "title": "LA PRIME ET LES CADEAUX DE NOËL : HALLAL ou HARAM",
+     "date": "2026-12-16T14:06:12Z"
+    }
+   ]
+  },
+  {
+   "handle": "islam_les_sentiers_du_savoir",
+   "title": "Islam Les Sentiers du Savoir",
+   "videos": [
+    {
+     "id": "R9cvNVE8QHs",
+     "title": "LE BONHEUR DE LA FEMME RÉSIDE DANS SON FOYER",
+     "date": "2026-12-16T18:19:59Z"
     }
    ]
   },
@@ -220,11 +231,6 @@
      "id": "jvo5-vvorMQ",
      "title": "🎙️Tu te réjouis que ton mari délaisse sa mère ? Cheikh 'Aziz Farhan Al 'Anizi",
      "date": "2026-12-14T18:24:03Z"
-    },
-    {
-     "id": "jRhdp_sc8w4",
-     "title": "🎙️Les châtiments du menteur dans ce bas monde ! Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-12-13T17:24:19Z"
     }
    ]
   },
