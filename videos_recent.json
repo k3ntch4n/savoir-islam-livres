@@ -1,29 +1,34 @@
 {
- "generated_at": "2026-12-19T11:37:28+00:00",
+ "generated_at": "2026-12-20T11:45:16+00:00",
  "channels": [
   {
-   "handle": "Abdullahalalbani",
-   "title": "Abdullah Al Albani",
+   "handle": "gghuraba",
+   "title": "ghuraba",
    "videos": [
     {
-     "id": "tMF8Bx-ExZo",
-     "title": "15 [Fin] - Les 3 fondements - Abdullah Al Albani",
-     "date": "2026-12-19T10:11:41Z"
+     "id": "l4rUmYdDDbk",
+     "title": "Et si Allah te laissait à TOI-MÊME ? | Cheikh Salih Al-Shaykh",
+     "date": "2026-12-20T11:01:14Z"
     },
     {
-     "id": "eeFCsGws04g",
-     "title": "14 - Fiqh Simplifié - Abdullah Al Albani",
-     "date": "2026-12-19T09:51:49Z"
+     "id": "1YQMoanivx0",
+     "title": "Pourquoi tu n'arrives PAS à te CONCENTRER ? | Cheikh Souleyman ar-Rouhayli",
+     "date": "2026-12-19T17:00:13Z"
     },
     {
-     "id": "4Vxko_9l0Aw",
-     "title": "14 - Les 3 fondements - Abdullah Al Albani",
-     "date": "2026-12-19T09:31:15Z"
+     "id": "uFkrxiOjBLo",
+     "title": "La dharîra, un REMEDE prophétique contre les boutons | Cheikh Abd ar-Razzaq al-Badr",
+     "date": "2026-12-18T11:10:20Z"
     },
     {
-     "id": "0-k__izK7gA",
-     "title": "14 - Les 40 Nawawi - Abdullah Al Albani",
-     "date": "2026-12-19T09:12:19Z"
+     "id": "-Ak62jrTLZg",
+     "title": "Ce dont tu te PLAINS, un autre prie pour l'avoir | Shukr #shortsislamic",
+     "date": "2026-12-17T18:11:33Z"
+    },
+    {
+     "id": "0cwjlkmo2rQ",
+     "title": "Tu arrives en RETARD au travail ? Et ton salaire ? | Cheikh Ibn Uthaymin",
+     "date": "2026-12-17T07:52:43Z"
     }
    ]
   },
@@ -31,6 +36,31 @@
    "handle": "islamlegifere",
    "title": "ISLAM LÉGIFÉRÉ",
    "videos": [
+    {
+     "id": "uRwgLg4c1hc",
+     "title": "13- Elle obéit à Allah",
+     "date": "2026-12-20T09:21:40Z"
+    },
+    {
+     "id": "1FWX6l_l2Gs",
+     "title": "La Omra est obligatoire - Cheikh Tchalabi",
+     "date": "2026-12-20T08:07:25Z"
+    },
+    {
+     "id": "1x0di-fBUME",
+     "title": "3- Chapitre sur la sincérité",
+     "date": "2026-12-19T18:03:03Z"
+    },
+    {
+     "id": "sCjIB8YaUeA",
+     "title": "Des actes d'adorations spécifiques à Rajab? - Cheikh Salih Al Fawzan #islam",
+     "date": "2026-12-19T16:15:06Z"
+    },
+    {
+     "id": "tk8JH7Hw-ck",
+     "title": "📚 L’explication des deux attestations de foi",
+     "date": "2026-12-19T13:22:04Z"
+    },
     {
      "id": "yFulzesejY8",
      "title": "12- Elle accomplit le petit pèlerinage (Omra)",
@@ -70,11 +100,54 @@
      "id": "LJ4jlhQB_L8",
      "title": "Se marier sans en parler à ses parents ? Abou Ibrahim Mounir",
      "date": "2026-12-16T19:59:50Z"
+    }
+   ]
+  },
+  {
+   "handle": "LaCitadelledelaFoi",
+   "title": "La Citadelle de la Foi",
+   "videos": [
+    {
+     "id": "0TqCvpXQ68Y",
+     "title": "Accepter les cadeaux De Noël",
+     "date": "2026-12-19T16:15:53Z"
     },
     {
-     "id": "f0RfwxazEJI",
-     "title": "Rappel sur l'au-delà - Abou Ibrahim Mounir",
-     "date": "2026-12-16T17:44:13Z"
+     "id": "rKQ9u30GD_o",
+     "title": "ATTENTION MES CHERS PARENTS PENDANT NOËL #islam#noel #noel#parents",
+     "date": "2026-12-17T18:07:57Z"
+    }
+   ]
+  },
+  {
+   "handle": "lesentierdusalut",
+   "title": "Sentier du Salut",
+   "videos": [
+    {
+     "id": "lkGSp8zNdWU",
+     "title": "🎥 Al-Adab Al-Mufrad #245 - Apprendre par cœur les paroles du Prophète ﷺ",
+     "date": "2026-12-19T15:00:17Z"
+    }
+   ]
+  },
+  {
+   "handle": "SunnahBayan",
+   "title": "Savants Sunnah Institut ",
+   "videos": [
+    {
+     "id": "3RvLfswViPc",
+     "title": "L'origine surprenante de ce mot",
+     "date": "2026-12-19T11:57:36Z"
+    },
+    {
+     "id": "n5hiRdRWmH4",
+     "title": "Le meilleur moyen pour ne pas abandonner #apprendrelarabe #apprends #languearabe",
+     "date": "2026-12-18T19:17:24Z"
+    },
+    {
+     "id": "-4dyb0yhdx4",
+     "title": "Votre bureau d'étude",
+     "date": "2026-12-17T18:32:26Z"
     }
    ]
   },
@@ -82,6 +155,11 @@
    "handle": "SavantsSunnah",
    "title": "Les Savants de la Sunnah ",
    "videos": [
+    {
+     "id": "oMW3WwSDTfU",
+     "title": "L'origine surprenante de ce mot",
+     "date": "2026-12-19T11:51:46Z"
+    },
     {
      "id": "g1mtx5UVUFs",
      "title": "Le meilleur moyen pour ne pas abandonner",
@@ -91,11 +169,32 @@
      "id": "g2n-oX3ZO8Y",
      "title": "📚 Votre bureau d'étude",
      "date": "2026-12-17T18:26:02Z"
+    }
+   ]
+  },
+  {
+   "handle": "Abdullahalalbani",
+   "title": "Abdullah Al Albani",
+   "videos": [
+    {
+     "id": "tMF8Bx-ExZo",
+     "title": "15 [Fin] - Les 3 fondements - Abdullah Al Albani",
+     "date": "2026-12-19T10:11:41Z"
     },
     {
-     "id": "w9BboE3nri8",
-     "title": "tu utilises ce mot arabe chaque semaine",
-     "date": "2026-12-16T11:57:42Z"
+     "id": "eeFCsGws04g",
+     "title": "14 - Fiqh Simplifié - Abdullah Al Albani",
+     "date": "2026-12-19T09:51:49Z"
+    },
+    {
+     "id": "4Vxko_9l0Aw",
+     "title": "14 - Les 3 fondements - Abdullah Al Albani",
+     "date": "2026-12-19T09:31:15Z"
+    },
+    {
+     "id": "0-k__izK7gA",
+     "title": "14 - Les 40 Nawawi - Abdullah Al Albani",
+     "date": "2026-12-19T09:12:19Z"
     }
    ]
   },
@@ -107,27 +206,6 @@
      "id": "eW0TCJ4Drd4",
      "title": "🚨 ANNONCE 🚨",
      "date": "2026-12-18T19:59:59Z"
-    }
-   ]
-  },
-  {
-   "handle": "SunnahBayan",
-   "title": "Savants Sunnah Institut ",
-   "videos": [
-    {
-     "id": "n5hiRdRWmH4",
-     "title": "Le meilleur moyen pour ne pas abandonner #apprendrelarabe #apprends #languearabe",
-     "date": "2026-12-18T19:17:24Z"
-    },
-    {
-     "id": "-4dyb0yhdx4",
-     "title": "Votre bureau d'étude",
-     "date": "2026-12-17T18:32:26Z"
-    },
-    {
-     "id": "0AcgFIvNKX0",
-     "title": "tu utilises ce mot arabe tous les jours",
-     "date": "2026-12-16T11:51:32Z"
     }
    ]
   },
@@ -159,11 +237,6 @@
      "id": "5ldI-o9Tr_8",
      "title": "Noël et le jour de l’an : et notre Islam dans tout ça ? - Podcast #12",
      "date": "2026-12-16T22:28:32Z"
-    },
-    {
-     "id": "7Y6PGm5Fxqs",
-     "title": "Une seule datte, deux filles : le geste d'une mère qui a touché le Prophète ﷺ",
-     "date": "2026-12-16T18:21:25Z"
     }
    ]
   },
@@ -197,85 +270,6 @@
      "id": "6vwnjhHb16E",
      "title": "Conférence dans une prison américaine (extrait) du Shaykh Falāḥ Moundakār رحمه الله",
      "date": "2026-12-18T14:43:04Z"
-    }
-   ]
-  },
-  {
-   "handle": "gghuraba",
-   "title": "ghuraba",
-   "videos": [
-    {
-     "id": "uFkrxiOjBLo",
-     "title": "La dharîra, un REMEDE prophétique contre les boutons | Cheikh Abd ar-Razzaq al-Badr",
-     "date": "2026-12-18T11:10:20Z"
-    },
-    {
-     "id": "-Ak62jrTLZg",
-     "title": "Ce dont tu te PLAINS, un autre prie pour l'avoir | Shukr #shortsislamic",
-     "date": "2026-12-17T18:11:33Z"
-    },
-    {
-     "id": "0cwjlkmo2rQ",
-     "title": "Tu arrives en RETARD au travail ? Et ton salaire ? | Cheikh Ibn Uthaymin",
-     "date": "2026-12-17T07:52:43Z"
-    },
-    {
-     "id": "D4e8YOcdYMM",
-     "title": "Les CARACTERISTIQUES des femmes soldats d'IBLIS | Cheikh Abd ar-razzaq al-Badr",
-     "date": "2026-12-16T17:00:35Z"
-    },
-    {
-     "id": "ulanJ9P2BMM",
-     "title": "Pourquoi tu n'arrives PAS à discerner la VÉRITÉ ? | Cheikh Ibn Uthaymin",
-     "date": "2026-12-16T16:03:59Z"
-    },
-    {
-     "id": "rQgz9mEVH8o",
-     "title": "Ton père se MOQUE de toi ? La réponse du cheikh Al Fawzan",
-     "date": "2026-12-16T13:10:17Z"
-    }
-   ]
-  },
-  {
-   "handle": "LaCitadelledelaFoi",
-   "title": "La Citadelle de la Foi",
-   "videos": [
-    {
-     "id": "rKQ9u30GD_o",
-     "title": "ATTENTION MES CHERS PARENTS PENDANT NOËL #islam#noel #noel#parents",
-     "date": "2026-12-17T18:07:57Z"
-    },
-    {
-     "id": "gQCFBPtumZg",
-     "title": "LA PRIME et LES CADEAUX de NOËL",
-     "date": "2026-12-16T15:35:57Z"
-    },
-    {
-     "id": "IWJIXIJGfCs",
-     "title": "LA PRIME ET LES CADEAUX DE NOËL : HALLAL ou HARAM",
-     "date": "2026-12-16T14:06:12Z"
-    }
-   ]
-  },
-  {
-   "handle": "islam_les_sentiers_du_savoir",
-   "title": "Islam Les Sentiers du Savoir",
-   "videos": [
-    {
-     "id": "R9cvNVE8QHs",
-     "title": "LE BONHEUR DE LA FEMME RÉSIDE DANS SON FOYER",
-     "date": "2026-12-16T18:19:59Z"
-    }
-   ]
-  },
-  {
-   "handle": "fatwasfr",
-   "title": "FatwasFr",
-   "videos": [
-    {
-     "id": "QVqbh_Usry8",
-     "title": "🎙️Tes proches rompent les liens avec toi ? Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-12-15T19:25:30Z"
     }
    ]
   }
