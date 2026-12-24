@@ -1,19 +1,80 @@
 {
- "generated_at": "2026-12-23T13:16:21+00:00",
+ "generated_at": "2026-12-24T13:25:56+00:00",
  "channels": [
   {
-   "handle": "islam_les_sentiers_du_savoir",
-   "title": "Islam Les Sentiers du Savoir",
+   "handle": "omradusavoir",
+   "title": "Omra DuSavoir",
    "videos": [
     {
-     "id": "WCDt12pJ_qA",
-     "title": "L'IMPORTANCE D'APPRENDRE LES NOMS D'ALLAH",
-     "date": "2026-12-23T12:01:07Z"
+     "id": "c1q8jrxr6Po",
+     "title": "Et si la baraka de ton repas se trouvait précisément dans ce que tu allais jeter ?",
+     "date": "2026-12-24T12:40:42Z"
     },
     {
-     "id": "YDraypdPuS8",
-     "title": "EST-CE QUE L'ARCHE DE NOÉ A ETE RETROUVÉE? (IBN KATHIR)",
-     "date": "2026-12-21T06:33:05Z"
+     "id": "pBKwPmaNrT4",
+     "title": "Il frappe chez Cheikh Ibn Baz et l’impensable se produit…",
+     "date": "2026-12-23T07:09:57Z"
+    },
+    {
+     "id": "RwhMhd5VMR8",
+     "title": "Sais-tu qu’en faisant cela, tu empruntes un chemin vers le Paradis ?",
+     "date": "2026-12-22T17:28:51Z"
+    },
+    {
+     "id": "wEfz2eCLRno",
+     "title": "Au berceau, 'Isa (paix sur lui) a déjà répondu à ce qu'on dirait de lui des siècles plus tard…",
+     "date": "2026-12-20T17:24:59Z"
+    },
+    {
+     "id": "7e3FWTAELp8",
+     "title": "Pourquoi ce grand savant a-t-il fait modifier la porte de sa bibliothèque ? - Cheikh Al-Albani",
+     "date": "2026-12-20T16:53:03Z"
+    }
+   ]
+  },
+  {
+   "handle": "gghuraba",
+   "title": "ghuraba",
+   "videos": [
+    {
+     "id": "pgA2WHrIVsY",
+     "title": "Après la JANÂBA, tu peux prier avec le même vêtement ? | Cheikh Sâlih al-Fawzân",
+     "date": "2026-12-24T11:49:07Z"
+    },
+    {
+     "id": "_gDsfbaDIUs",
+     "title": "Paralysie du sommeil : BLOQUÉ dans ton lit, que faire ? | Cheikh Aziz Farhan Al-Anizi",
+     "date": "2026-12-23T21:04:52Z"
+    },
+    {
+     "id": "9g89PlvL8TM",
+     "title": "Il entend le verset des MENSTRUES et se met à PLEURER : pourquoi ? | Cheikh Abd ar-Razzaq al-Badr",
+     "date": "2026-12-23T16:59:29Z"
+    },
+    {
+     "id": "N5vyPxE6M9M",
+     "title": "Ma femme me manque de RESPECT devant les enfants : que faire ? | Cheikh Aziz Farhan Al-Anizi",
+     "date": "2026-12-22T16:46:28Z"
+    },
+    {
+     "id": "Pa9wg3Zp37s",
+     "title": "Un simple « J'aime »… et tu es ASSOCIÉ au péché ? | Cheikh Aziz Farhan Al-Anizi",
+     "date": "2026-12-21T20:13:49Z"
+    },
+    {
+     "id": "Q5Sq0JJHu0w",
+     "title": "Les ÉPOUX peuvent-ils être entièrement DÉVÊTUS ? | Cheikh Souleyman ar-Rouhayli",
+     "date": "2026-12-21T16:00:24Z"
+    },
+    {
+     "id": "0zkfK_h2gzQ",
+     "title": "Tu as 19 ans : dois-tu déjà te MARIER ? | Cheikh Sâlih al-Fawzân",
+     "date": "2026-12-21T11:58:11Z"
+    },
+    {
+     "id": "lNiCn5EEgm8",
+     "title": "Un AVEUGLE suit une corde jusqu'à la mosquée. Et toi ? | Cheikh Aziz Farhan Al-Anizi",
+     "date": "2026-12-20T12:48:12Z"
     }
    ]
   },
@@ -21,6 +82,26 @@
    "handle": "islamlegifere",
    "title": "ISLAM LÉGIFÉRÉ",
    "videos": [
+    {
+     "id": "TPIvtxav1uU",
+     "title": "6- Chapitre sur la sincérité",
+     "date": "2026-12-24T10:00:33Z"
+    },
+    {
+     "id": "JaCIeJA3XTE",
+     "title": "15- Elle porte le voile légal",
+     "date": "2026-12-23T21:06:45Z"
+    },
+    {
+     "id": "syJxAjbxCls",
+     "title": "Ne sois pas orgueilleux face à la science - Mounir Abou Ibrahim",
+     "date": "2026-12-23T18:58:55Z"
+    },
+    {
+     "id": "yGv2DV7G_FA",
+     "title": "43- La vente des arbres, plantes, récoltes et fruits",
+     "date": "2026-12-23T17:00:37Z"
+    },
     {
      "id": "2FQePQbOSNY",
      "title": "5- Chapitre sur la sincérité",
@@ -75,31 +156,65 @@
      "id": "UuHOzHpQ8L8",
      "title": "comment peut-il gâcher sa vie ? - Cheikh Salih Al Utheymin #islam",
      "date": "2026-12-20T12:54:14Z"
+    }
+   ]
+  },
+  {
+   "handle": "fatwasfr",
+   "title": "FatwasFr",
+   "videos": [
+    {
+     "id": "IapNU1sSAUU",
+     "title": "🎙️Tu écris à tes amis, mais qu’en est-il de tes parents ? Cheikh 'Aziz Farhan Al 'Anizi",
+     "date": "2026-12-23T18:54:31Z"
+    }
+   ]
+  },
+  {
+   "handle": "SavantsSunnah",
+   "title": "Les Savants de la Sunnah ",
+   "videos": [
+    {
+     "id": "3n8WoJSN260",
+     "title": "📚 Cet outil va devenir indispensable !",
+     "date": "2026-12-23T16:23:56Z"
     },
     {
-     "id": "uRwgLg4c1hc",
-     "title": "13- Elle obéit à Allah",
-     "date": "2026-12-20T09:21:40Z"
+     "id": "gnUfur-7VT4",
+     "title": "1 mot pour... Le jour & la nuit !",
+     "date": "2026-12-22T11:13:54Z"
+    }
+   ]
+  },
+  {
+   "handle": "SunnahBayan",
+   "title": "Savants Sunnah Institut ",
+   "videos": [
+    {
+     "id": "ce7l7nj7JZA",
+     "title": "📚 Cet outil va devenir indispensable !",
+     "date": "2026-12-23T16:22:11Z"
     },
     {
-     "id": "1FWX6l_l2Gs",
-     "title": "La Omra est obligatoire - Cheikh Tchalabi",
-     "date": "2026-12-20T08:07:25Z"
+     "id": "WLfPHlATyiQ",
+     "title": "Un mot pour... Le jour & la nuit !",
+     "date": "2026-12-22T11:15:50Z"
+    }
+   ]
+  },
+  {
+   "handle": "islam_les_sentiers_du_savoir",
+   "title": "Islam Les Sentiers du Savoir",
+   "videos": [
+    {
+     "id": "WCDt12pJ_qA",
+     "title": "L'IMPORTANCE D'APPRENDRE LES NOMS D'ALLAH",
+     "date": "2026-12-23T12:01:07Z"
     },
     {
-     "id": "1x0di-fBUME",
-     "title": "3- Chapitre sur la sincérité",
-     "date": "2026-12-19T18:03:03Z"
-    },
-    {
-     "id": "sCjIB8YaUeA",
-     "title": "Des actes d'adorations spécifiques à Rajab? - Cheikh Salih Al Fawzan #islam",
-     "date": "2026-12-19T16:15:06Z"
-    },
-    {
-     "id": "tk8JH7Hw-ck",
-     "title": "📚 L’explication des deux attestations de foi",
-     "date": "2026-12-19T13:22:04Z"
+     "id": "YDraypdPuS8",
+     "title": "EST-CE QUE L'ARCHE DE NOÉ A ETE RETROUVÉE? (IBN KATHIR)",
+     "date": "2026-12-21T06:33:05Z"
     }
    ]
   },
@@ -120,32 +235,6 @@
    ]
   },
   {
-   "handle": "omradusavoir",
-   "title": "Omra DuSavoir",
-   "videos": [
-    {
-     "id": "pBKwPmaNrT4",
-     "title": "Il frappe chez Cheikh Ibn Baz et l’impensable se produit…",
-     "date": "2026-12-23T07:09:57Z"
-    },
-    {
-     "id": "RwhMhd5VMR8",
-     "title": "Sais-tu qu’en faisant cela, tu empruntes un chemin vers le Paradis ?",
-     "date": "2026-12-22T17:28:51Z"
-    },
-    {
-     "id": "wEfz2eCLRno",
-     "title": "Au berceau, 'Isa (paix sur lui) a déjà répondu à ce qu'on dirait de lui des siècles plus tard…",
-     "date": "2026-12-20T17:24:59Z"
-    },
-    {
-     "id": "7e3FWTAELp8",
-     "title": "Pourquoi ce grand savant a-t-il fait modifier la porte de sa bibliothèque ? - Cheikh Al-Albani",
-     "date": "2026-12-20T16:53:03Z"
-    }
-   ]
-  },
-  {
    "handle": "LaCitadelledelaFoi",
    "title": "La Citadelle de la Foi",
    "videos": [
@@ -158,52 +247,6 @@
      "id": "Dqcu5rq0Mv0",
      "title": "Pourquoi ce n’est pas gratuit ? #podcastshort",
      "date": "2026-12-20T19:36:14Z"
-    },
-    {
-     "id": "0TqCvpXQ68Y",
-     "title": "Accepter les cadeaux De Noël",
-     "date": "2026-12-19T16:15:53Z"
-    }
-   ]
-  },
-  {
-   "handle": "gghuraba",
-   "title": "ghuraba",
-   "videos": [
-    {
-     "id": "N5vyPxE6M9M",
-     "title": "Ma femme me manque de RESPECT devant les enfants : que faire ? | Cheikh Aziz Farhan Al-Anizi",
-     "date": "2026-12-22T16:46:28Z"
-    },
-    {
-     "id": "Pa9wg3Zp37s",
-     "title": "Un simple « J'aime »… et tu es ASSOCIÉ au péché ? | Cheikh Aziz Farhan Al-Anizi",
-     "date": "2026-12-21T20:13:49Z"
-    },
-    {
-     "id": "Q5Sq0JJHu0w",
-     "title": "Les ÉPOUX peuvent-ils être entièrement DÉVÊTUS ? | Cheikh Souleyman ar-Rouhayli",
-     "date": "2026-12-21T16:00:24Z"
-    },
-    {
-     "id": "0zkfK_h2gzQ",
-     "title": "Tu as 19 ans : dois-tu déjà te MARIER ? | Cheikh Sâlih al-Fawzân",
-     "date": "2026-12-21T11:58:11Z"
-    },
-    {
-     "id": "lNiCn5EEgm8",
-     "title": "Un AVEUGLE suit une corde jusqu'à la mosquée. Et toi ? | Cheikh Aziz Farhan Al-Anizi",
-     "date": "2026-12-20T12:48:12Z"
-    },
-    {
-     "id": "l4rUmYdDDbk",
-     "title": "Et si Allah te laissait à TOI-MÊME ? | Cheikh Salih Al-Shaykh",
-     "date": "2026-12-20T11:01:14Z"
-    },
-    {
-     "id": "1YQMoanivx0",
-     "title": "Pourquoi tu n'arrives PAS à te CONCENTRER ? | Cheikh Souleyman ar-Rouhayli",
-     "date": "2026-12-19T17:00:13Z"
     }
    ]
   },
@@ -215,43 +258,6 @@
      "id": "jWTIsWEfc6s",
      "title": "🎥 Kitab At-Tawhid #181 - Le seul jugement dont nous avons besoin",
      "date": "2026-12-22T15:00:14Z"
-    },
-    {
-     "id": "lkGSp8zNdWU",
-     "title": "🎥 Al-Adab Al-Mufrad #245 - Apprendre par cœur les paroles du Prophète ﷺ",
-     "date": "2026-12-19T15:00:17Z"
-    }
-   ]
-  },
-  {
-   "handle": "SunnahBayan",
-   "title": "Savants Sunnah Institut ",
-   "videos": [
-    {
-     "id": "WLfPHlATyiQ",
-     "title": "Un mot pour... Le jour & la nuit !",
-     "date": "2026-12-22T11:15:50Z"
-    },
-    {
-     "id": "53_0eZ7616U",
-     "title": "Un mot... deux sens opposés",
-     "date": "2026-12-20T11:50:35Z"
-    }
-   ]
-  },
-  {
-   "handle": "SavantsSunnah",
-   "title": "Les Savants de la Sunnah ",
-   "videos": [
-    {
-     "id": "gnUfur-7VT4",
-     "title": "1 mot pour... Le jour & la nuit !",
-     "date": "2026-12-22T11:13:54Z"
-    },
-    {
-     "id": "OFEef63zcuk",
-     "title": "Un mot... deux sens opposés !",
-     "date": "2026-12-20T11:52:16Z"
     }
    ]
   }
