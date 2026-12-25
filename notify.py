@@ -68,7 +68,8 @@ def videos_by_id(data: dict | None) -> dict[str, str]:
 
     La une est exclue (elle change chaque jour) et les questions-réponses
     aussi : elles renvoient à une vidéo déjà publiée, ce n'est pas une
-    nouveauté à annoncer.
+    nouveauté à annoncer. Les récitateurs (adhkar choisis à la main) non
+    plus : les récitations arrivent par la collecte quotidienne.
     """
     out: dict[str, str] = {}
 
@@ -78,7 +79,7 @@ def videos_by_id(data: dict | None) -> dict[str, str]:
             if isinstance(vid, str) and vid:
                 out.setdefault(vid, (node.get("title") or "").strip())
             for key, child in node.items():
-                if key not in ("featured", "faq"):
+                if key not in ("featured", "faq", "reciters"):
                     walk(child)
         elif isinstance(node, list):
             for child in node:
