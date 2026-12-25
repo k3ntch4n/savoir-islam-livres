@@ -10,6 +10,11 @@ listés dans content.json (clé "reciters").
 Format : {"generated_at", "channels": [{handle, title, videos}],
           "playlists": [{id, title, channel, videos: [ids]}]}
 
+L'API YouTube renvoie parfois une liste « uploads » incomplète sur les grosses
+chaînes : les vidéos déjà connues sont donc gardées (fusion avec le fichier
+précédent). Les vidéos supprimées sont écartées par le site
+(scripts/detect-unavailable.mjs).
+
 Quota : 1 unité par chaîne + 1 par page de 50 vidéos. Jamais search.list.
 
 Usage : YT_API_KEY=... python tools/build_recitations.py
@@ -38,6 +43,10 @@ def main() -> int:
         sys.exit("Variable d'environnement YT_API_KEY absente.")
     reciters = json.loads(CONTENT_JSON.read_text(encoding="utf-8")).get("reciters", [])
     yt = build("youtube", "v3", developerKey=api_key, cache_discovery=False)
+    previous = {}
+    if OUT.exists():
+        for c in json.loads(OUT.read_text(encoding="utf-8")).get("channels", []):
+            previous[c["handle"].lower()] = c["videos"]
 
     channels, playlists = [], []
     for r in reciters:
@@ -62,10 +71,12 @@ def main() -> int:
                 print(f"{len(r['playlists'])} playlist(s), {len(videos)} vidéos.")
             else:
                 all_v = fetch_playlist_videos(yt, uploads)
-                videos = [v for v in all_v
+                merged = {v["id"]: v for v in previous.get(handle.lower(), [])}
+                merged.update({v["id"]: v for v in all_v})
+                videos = [v for v in merged.values()
                           if v["title"].lower() not in UNAVAILABLE and is_quran(v["title"])]
                 videos.sort(key=lambda v: v["date"], reverse=True)
-                print(f"{len(videos)} récitations gardées sur {len(all_v)} vidéos.")
+                print(f"{len(videos)} récitations gardées ({len(all_v)} vidéos lues).")
         except HttpError as e:
             print(f"erreur API ({e.status_code}), sauté.")
             continue
