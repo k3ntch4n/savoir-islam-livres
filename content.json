@@ -884,23 +884,65 @@
     },
     {
       "name": "Wadee Al Yemeni",
-      "url": "https://www.youtube.com/@alsheikhwadeealyemeni-4479"
+      "url": "https://www.youtube.com/@alsheikhwadeealyemeni-4479",
+      "adhkar": [
+        {
+          "videoId": "sXpDW3AyaOc",
+          "title": "Adhkar du matin (أذكار الصباح)"
+        },
+        {
+          "videoId": "qKfFEhgzEZs",
+          "title": "Adhkar du soir (أذكار المساء)"
+        }
+      ]
     },
     {
       "name": "Fatih Seferagic",
       "url": "https://www.youtube.com/@FatihSeferagic"
     },
     {
-      "name": "Coran avec traduction française",
+      "name": "Autres récitateurs",
       "url": "https://www.youtube.com/@quranicrecitations7481",
       "playlists": [
         {
+          "id": "PLxpAkjlGauHfNQ54UPl7tCW4JidJHXWSi",
+          "title": "Abdur Rahman As-Sudais",
+          "group": "Récitateurs"
+        },
+        {
+          "id": "PLxpAkjlGauHeD3wJTi-hmORqsCd7npmmS",
+          "title": "Yasser Al Dosari",
+          "group": "Récitateurs"
+        },
+        {
+          "id": "PLxpAkjlGauHfT0uaIB-ueBEaxVf6qpTO8",
+          "title": "Maher Al Muaiqly",
+          "group": "Récitateurs"
+        },
+        {
+          "id": "PLxpAkjlGauHfKAYuQLRNAZomoezhfhRZe",
+          "title": "Muhammad Al Luhaidan",
+          "group": "Récitateurs"
+        },
+        {
+          "id": "PLxpAkjlGauHfMFWX22VZWOKpzjr-vH_BM",
+          "title": "Mahmoud Khalil Al Hussary",
+          "group": "Récitateurs"
+        },
+        {
+          "id": "PLxpAkjlGauHfys563g31aAloPigOAqfOD",
+          "title": "Sa'ad Al Ghamdi",
+          "group": "Récitateurs"
+        },
+        {
           "id": "PLxpAkjlGauHdrQf69_P_HnxLFio3wmk51",
-          "title": "Le Coran en français : version 1"
+          "title": "Le Coran en français : version 1",
+          "group": "Coran avec traduction française"
         },
         {
           "id": "PLxpAkjlGauHe1wuV_mB8m3aEf4PyOSvtQ",
-          "title": "Le Coran en français : version 2"
+          "title": "Le Coran en français : version 2",
+          "group": "Coran avec traduction française"
         }
       ]
     }
