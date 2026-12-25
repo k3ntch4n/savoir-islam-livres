@@ -1,0 +1,48 @@
+name: Catalogue des récitations
+
+# Reconstruit recitations_catalog.json (vidéos du Coran des récitateurs de
+# content.json, voir tools/build_recitations.py). Lancé à la main ou chaque
+# lundi. Aucune notification : les nouvelles récitations arrivent dans
+# videos_recent.json par la collecte quotidienne.
+on:
+  schedule:
+    - cron: "0 4 * * 1"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: recitations
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Dépendances
+        run: pip install --quiet google-api-python-client
+
+      - name: Construire le catalogue
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+        run: python3 tools/build_recitations.py
+
+      - name: Committer recitations_catalog.json
+        run: |
+          git add recitations_catalog.json
+          if git diff --cached --quiet; then
+            echo "Rien à committer."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "actu: catalogue des récitations"
+          git pull --rebase
+          git push

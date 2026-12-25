@@ -3,8 +3,8 @@
 
 Tourne 1x/jour via GitHub Actions, heure variable selon la charge (voir
 .github/workflows/daily-recent.yml). Pour chaque chaîne listée dans
-content.json, lit la 1re page (50 vidéos les plus récentes) de sa playlist
-« uploads », puis garde les RECENT_COUNT vidéos les plus récentes toutes
+content.json (et chaque récitateur de "reciters", vidéos du Coran seulement),
+lit la 1re page (50 vidéos les plus récentes) de sa playlist « uploads », puis garde les RECENT_COUNT vidéos les plus récentes toutes
 chaînes confondues.
 
 videos_recent.json a le même format que videos_catalog.json (en plus petit) :
@@ -34,6 +34,8 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import unquote
+
+from quran_filter import is_quran
 
 ROOT = Path(__file__).parent
 CONTENT = ROOT / "content.json"
@@ -66,8 +68,11 @@ def collect(api_key: str) -> list[dict]:
 
     yt = build("youtube", "v3", developerKey=api_key, cache_discovery=False)
     content = json.loads(CONTENT.read_text(encoding="utf-8"))
+    # Récitateurs (hors ceux limités à des playlists) : seulement le Coran.
+    sources = [(ch, False) for ch in content.get("channels", [])]
+    sources += [(r, True) for r in content.get("reciters", []) if not r.get("playlists")]
     out = []
-    for ch in content.get("channels", []):
+    for ch, quran_only in sources:
         handle = handle_from_url(ch.get("url", ""))
         if not handle:
             continue
@@ -92,6 +97,8 @@ def collect(api_key: str) -> list[dict]:
             sn, cd = it["snippet"], it.get("contentDetails", {})
             vid = cd.get("videoId") or sn.get("resourceId", {}).get("videoId")
             if not vid:
+                continue
+            if quran_only and not is_quran(sn.get("title", "")):
                 continue
             videos.append({
                 "id": vid,

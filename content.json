@@ -877,6 +877,34 @@
       ]
     }
   ],
+  "reciters": [
+    {
+      "name": "Mishary Rashid Alafasy",
+      "url": "https://www.youtube.com/@alafasy"
+    },
+    {
+      "name": "Wadee Al Yemeni",
+      "url": "https://www.youtube.com/@alsheikhwadeealyemeni-4479"
+    },
+    {
+      "name": "Fatih Seferagic",
+      "url": "https://www.youtube.com/@FatihSeferagic"
+    },
+    {
+      "name": "Coran avec traduction française",
+      "url": "https://www.youtube.com/@quranicrecitations7481",
+      "playlists": [
+        {
+          "id": "PLxpAkjlGauHdrQf69_P_HnxLFio3wmk51",
+          "title": "Le Coran en français : version 1"
+        },
+        {
+          "id": "PLxpAkjlGauHe1wuV_mB8m3aEf4PyOSvtQ",
+          "title": "Le Coran en français : version 2"
+        }
+      ]
+    }
+  ],
   "playlists": [
     {
       "name": "Cours d'arabe en vidéo — playlists",
