@@ -1,10 +1,15 @@
 {
- "generated_at": "2026-12-25T13:14:39+00:00",
+ "generated_at": "2026-12-26T12:36:13+00:00",
  "channels": [
   {
    "handle": "gghuraba",
    "title": "ghuraba",
    "videos": [
+    {
+     "id": "2XYxFCzWI44",
+     "title": "Faut-il INTERROGER son conjoint sur son PASSÉ ? | Cheikh Aziz Farhan Al-Anizi",
+     "date": "2026-12-26T11:15:26Z"
+    },
     {
      "id": "e5RutYD2eDk",
      "title": "Peut-on PRIER derrière un imam qui se RASE la barbe ? | Cheikh Al-Fawzan",
@@ -34,57 +39,38 @@
      "id": "9g89PlvL8TM",
      "title": "Il entend le verset des MENSTRUES et se met à PLEURER : pourquoi ? | Cheikh Abd ar-Razzaq al-Badr",
      "date": "2026-12-23T16:59:29Z"
-    },
-    {
-     "id": "N5vyPxE6M9M",
-     "title": "Ma femme me manque de RESPECT devant les enfants : que faire ? | Cheikh Aziz Farhan Al-Anizi",
-     "date": "2026-12-22T16:46:28Z"
-    },
-    {
-     "id": "Pa9wg3Zp37s",
-     "title": "Un simple « J'aime »… et tu es ASSOCIÉ au péché ? | Cheikh Aziz Farhan Al-Anizi",
-     "date": "2026-12-21T20:13:49Z"
     }
    ]
   },
   {
-   "handle": "omradusavoir",
-   "title": "Omra DuSavoir",
+   "handle": "ilyesabousouheyl",
+   "title": "Ilyes Abou Souheyl",
    "videos": [
     {
-     "id": "eAcO2zFDtu8",
-     "title": "Qui était Maymouna, la dernière femme que le Prophète ﷺ a épousée ? Podcast #16",
-     "date": "2026-12-25T11:00:27Z"
+     "id": "2pAnOE20t4s",
+     "title": "Aimer le Prophète ﷺ : pourquoi et comment ?",
+     "date": "2026-12-26T10:49:02Z"
     },
     {
-     "id": "tWEMgJ4-7fM",
-     "title": "Safiyya : pourquoi le Prophète ﷺ lui a-t-il rappelé ses origines ? Podcast #15",
-     "date": "2026-12-25T07:00:10Z"
+     "id": "Hec9fmL2bUI",
+     "title": "Quand on ne trouve personne pour lire le Coran sur soi",
+     "date": "2026-12-23T10:00:09Z"
+    }
+   ]
+  },
+  {
+   "handle": "SunnahBayan",
+   "title": "Savants Sunnah Institut ",
+   "videos": [
+    {
+     "id": "DlkbvZbQwPI",
+     "title": "l'application est là, étudiez partout !",
+     "date": "2026-12-26T10:31:08Z"
     },
     {
-     "id": "I-Wfxv2CqXw",
-     "title": "Ce chameau a pleuré devant le Prophète ﷺ… et voici pourquoi",
-     "date": "2026-12-24T19:28:55Z"
-    },
-    {
-     "id": "ouyKLTiqiwE",
-     "title": "Oumm Habiba : comment a-t-elle épousé le Prophète ﷺ depuis l’Abyssinie ? Podcast #14",
-     "date": "2026-12-24T15:12:42Z"
-    },
-    {
-     "id": "c1q8jrxr6Po",
-     "title": "Et si la baraka de ton repas se trouvait précisément dans ce que tu allais jeter ?",
-     "date": "2026-12-24T12:40:42Z"
-    },
-    {
-     "id": "pBKwPmaNrT4",
-     "title": "Il frappe chez Cheikh Ibn Baz et l’impensable se produit…",
-     "date": "2026-12-23T07:09:57Z"
-    },
-    {
-     "id": "RwhMhd5VMR8",
-     "title": "Sais-tu qu’en faisant cela, tu empruntes un chemin vers le Paradis ?",
-     "date": "2026-12-22T17:28:51Z"
+     "id": "ce7l7nj7JZA",
+     "title": "📚 Cet outil va devenir indispensable !",
+     "date": "2026-12-23T16:22:11Z"
     }
    ]
   },
@@ -92,6 +78,21 @@
    "handle": "islamlegifere",
    "title": "ISLAM LÉGIFÉRÉ",
    "videos": [
+    {
+     "id": "I0akGtv_XdE",
+     "title": "8- Fin du chapitre sur la sincérité",
+     "date": "2026-12-26T10:00:37Z"
+    },
+    {
+     "id": "M9CrCiB0Y3E",
+     "title": "La critique et l'éloge envers ta personne - Abou Ibrahim Mounir",
+     "date": "2026-12-26T07:37:10Z"
+    },
+    {
+     "id": "UKIfLVj00So",
+     "title": "45- La vente optionnelle (suite)",
+     "date": "2026-12-25T17:00:29Z"
+    },
     {
      "id": "D_J5RFZfDHg",
      "title": "7- Chapitre sur la sincérité",
@@ -151,21 +152,74 @@
      "id": "S95CAlArWFM",
      "title": "Ils disent : \"Ce sont des salafis durs \" -  Souleymân Bébel #islam",
      "date": "2026-12-22T19:14:54Z"
+    }
+   ]
+  },
+  {
+   "handle": "SavantsSunnah",
+   "title": "Les Savants de la Sunnah ",
+   "videos": [
+    {
+     "id": "w6d-wBhJ9cU",
+     "title": "📚 Lisez, Touchez, Comprenez !",
+     "date": "2026-12-25T17:21:34Z"
     },
     {
-     "id": "GcpM0vdYjOI",
-     "title": "42- Les règles du commerce",
-     "date": "2026-12-22T17:00:39Z"
+     "id": "3n8WoJSN260",
+     "title": "📚 Cet outil va devenir indispensable !",
+     "date": "2026-12-23T16:23:56Z"
+    }
+   ]
+  },
+  {
+   "handle": "alafasy",
+   "title": "Alafasy",
+   "videos": [
+    {
+     "id": "KNQcMosORR8",
+     "title": "سورة الشعراء أبي الحارث عن الكسائي - مشاري راشد العفاسي | Surah Ash-Shu'ara Alafasy",
+     "date": "2026-12-25T16:02:34Z"
+    }
+   ]
+  },
+  {
+   "handle": "omradusavoir",
+   "title": "Omra DuSavoir",
+   "videos": [
+    {
+     "id": "vudU0zxRHCk",
+     "title": "Ce que l’étudiant croyait impossible, cet homme le faisait chaque jour - Cheikh ‘Abderrazzaq Al-Badr",
+     "date": "2026-12-25T15:07:41Z"
     },
     {
-     "id": "z2IGbE0OgVU",
-     "title": "Est-ce que les gens du paradis se reconnaîtront? - Mufti Salih Al Fawzan #islam",
-     "date": "2026-12-21T19:57:30Z"
+     "id": "eAcO2zFDtu8",
+     "title": "Qui était Maymouna, la dernière femme que le Prophète ﷺ a épousée ? Podcast #16",
+     "date": "2026-12-25T11:00:27Z"
     },
     {
-     "id": "57J038H5S9A",
-     "title": "13- Elle obéit à Allah (partie 2)",
-     "date": "2026-12-21T19:22:18Z"
+     "id": "tWEMgJ4-7fM",
+     "title": "Safiyya : pourquoi le Prophète ﷺ lui a-t-il rappelé ses origines ? Podcast #15",
+     "date": "2026-12-25T07:00:10Z"
+    },
+    {
+     "id": "I-Wfxv2CqXw",
+     "title": "Ce chameau a pleuré devant le Prophète ﷺ… et voici pourquoi",
+     "date": "2026-12-24T19:28:55Z"
+    },
+    {
+     "id": "ouyKLTiqiwE",
+     "title": "Oumm Habiba : comment a-t-elle épousé le Prophète ﷺ depuis l’Abyssinie ? Podcast #14",
+     "date": "2026-12-24T15:12:42Z"
+    },
+    {
+     "id": "c1q8jrxr6Po",
+     "title": "Et si la baraka de ton repas se trouvait précisément dans ce que tu allais jeter ?",
+     "date": "2026-12-24T12:40:42Z"
+    },
+    {
+     "id": "pBKwPmaNrT4",
+     "title": "Il frappe chez Cheikh Ibn Baz et l’impensable se produit…",
+     "date": "2026-12-23T07:09:57Z"
     }
    ]
   },
@@ -197,38 +251,6 @@
    ]
   },
   {
-   "handle": "SavantsSunnah",
-   "title": "Les Savants de la Sunnah ",
-   "videos": [
-    {
-     "id": "3n8WoJSN260",
-     "title": "📚 Cet outil va devenir indispensable !",
-     "date": "2026-12-23T16:23:56Z"
-    },
-    {
-     "id": "gnUfur-7VT4",
-     "title": "1 mot pour... Le jour & la nuit !",
-     "date": "2026-12-22T11:13:54Z"
-    }
-   ]
-  },
-  {
-   "handle": "SunnahBayan",
-   "title": "Savants Sunnah Institut ",
-   "videos": [
-    {
-     "id": "ce7l7nj7JZA",
-     "title": "📚 Cet outil va devenir indispensable !",
-     "date": "2026-12-23T16:22:11Z"
-    },
-    {
-     "id": "WLfPHlATyiQ",
-     "title": "Un mot pour... Le jour & la nuit !",
-     "date": "2026-12-22T11:15:50Z"
-    }
-   ]
-  },
-  {
    "handle": "islam_les_sentiers_du_savoir",
    "title": "Islam Les Sentiers du Savoir",
    "videos": [
@@ -236,28 +258,6 @@
      "id": "WCDt12pJ_qA",
      "title": "L'IMPORTANCE D'APPRENDRE LES NOMS D'ALLAH",
      "date": "2026-12-23T12:01:07Z"
-    }
-   ]
-  },
-  {
-   "handle": "ilyesabousouheyl",
-   "title": "Ilyes Abou Souheyl",
-   "videos": [
-    {
-     "id": "Hec9fmL2bUI",
-     "title": "Quand on ne trouve personne pour lire le Coran sur soi",
-     "date": "2026-12-23T10:00:09Z"
-    }
-   ]
-  },
-  {
-   "handle": "lesentierdusalut",
-   "title": "Sentier du Salut",
-   "videos": [
-    {
-     "id": "jWTIsWEfc6s",
-     "title": "🎥 Kitab At-Tawhid #181 - Le seul jugement dont nous avons besoin",
-     "date": "2026-12-22T15:00:14Z"
     }
    ]
   }
