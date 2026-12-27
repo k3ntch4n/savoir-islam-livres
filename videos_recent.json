@@ -1,83 +1,45 @@
 {
- "generated_at": "2026-12-26T12:36:13+00:00",
+ "generated_at": "2026-12-27T12:47:42+00:00",
  "channels": [
-  {
-   "handle": "gghuraba",
-   "title": "ghuraba",
-   "videos": [
-    {
-     "id": "2XYxFCzWI44",
-     "title": "Faut-il INTERROGER son conjoint sur son PASSÉ ? | Cheikh Aziz Farhan Al-Anizi",
-     "date": "2026-12-26T11:15:26Z"
-    },
-    {
-     "id": "e5RutYD2eDk",
-     "title": "Peut-on PRIER derrière un imam qui se RASE la barbe ? | Cheikh Al-Fawzan",
-     "date": "2026-12-25T12:11:25Z"
-    },
-    {
-     "id": "dd3Cto2swmk",
-     "title": "Tu rates souvent le FAJR : es-tu un hypocrite ? | Cheikh Sâlih al-Fawzân",
-     "date": "2026-12-24T21:50:59Z"
-    },
-    {
-     "id": "26VMRQNTGws",
-     "title": "Que dit le MORT quand on le porte ? | Cheikh Abd ar-Razzaq al-Badr",
-     "date": "2026-12-24T16:00:03Z"
-    },
-    {
-     "id": "pgA2WHrIVsY",
-     "title": "Après la JANÂBA, tu peux prier avec le même vêtement ? | Cheikh Sâlih al-Fawzân",
-     "date": "2026-12-24T11:49:07Z"
-    },
-    {
-     "id": "_gDsfbaDIUs",
-     "title": "Paralysie du sommeil : BLOQUÉ dans ton lit, que faire ? | Cheikh Aziz Farhan Al-Anizi",
-     "date": "2026-12-23T21:04:52Z"
-    },
-    {
-     "id": "9g89PlvL8TM",
-     "title": "Il entend le verset des MENSTRUES et se met à PLEURER : pourquoi ? | Cheikh Abd ar-Razzaq al-Badr",
-     "date": "2026-12-23T16:59:29Z"
-    }
-   ]
-  },
-  {
-   "handle": "ilyesabousouheyl",
-   "title": "Ilyes Abou Souheyl",
-   "videos": [
-    {
-     "id": "2pAnOE20t4s",
-     "title": "Aimer le Prophète ﷺ : pourquoi et comment ?",
-     "date": "2026-12-26T10:49:02Z"
-    },
-    {
-     "id": "Hec9fmL2bUI",
-     "title": "Quand on ne trouve personne pour lire le Coran sur soi",
-     "date": "2026-12-23T10:00:09Z"
-    }
-   ]
-  },
-  {
-   "handle": "SunnahBayan",
-   "title": "Savants Sunnah Institut ",
-   "videos": [
-    {
-     "id": "DlkbvZbQwPI",
-     "title": "l'application est là, étudiez partout !",
-     "date": "2026-12-26T10:31:08Z"
-    },
-    {
-     "id": "ce7l7nj7JZA",
-     "title": "📚 Cet outil va devenir indispensable !",
-     "date": "2026-12-23T16:22:11Z"
-    }
-   ]
-  },
   {
    "handle": "islamlegifere",
    "title": "ISLAM LÉGIFÉRÉ",
    "videos": [
+    {
+     "id": "gDbzZoCx1HA",
+     "title": "La solution contre les fitan - Cheikh ۶Abd Allah ibn Salih al Qousayyir رحمه الله #islam",
+     "date": "2026-12-27T12:03:43Z"
+    },
+    {
+     "id": "ByddvP3YAaw",
+     "title": "Sourate Al Kahf récitation complète",
+     "date": "2026-12-27T11:28:16Z"
+    },
+    {
+     "id": "6wihtYumEsM",
+     "title": "9- Hadiths sur le repentir",
+     "date": "2026-12-27T10:00:17Z"
+    },
+    {
+     "id": "cq5ZahhdD5g",
+     "title": "L'opposition des ash'arites à la croyance des salafs...] - Abdurahman Abou Imran",
+     "date": "2026-12-26T21:44:26Z"
+    },
+    {
+     "id": "-wcaZ_xLTuc",
+     "title": "46- Chapitre Salam",
+     "date": "2026-12-26T17:00:28Z"
+    },
+    {
+     "id": "IaM_A_zhzzo",
+     "title": "Hommage fidèle au jurisconsulte de Médine - Cheikh Souleymane Ar-Rouheyli #islam",
+     "date": "2026-12-26T16:49:46Z"
+    },
+    {
+     "id": "iAxSm-ZtG60",
+     "title": "Qu'est ce que l'Islam ? - Cheikh Muhammad Hisham at-Tahiri",
+     "date": "2026-12-26T15:26:56Z"
+    },
     {
      "id": "I0akGtv_XdE",
      "title": "8- Fin du chapitre sur la sincérité",
@@ -117,68 +79,79 @@
      "id": "22Ses7lHJAE",
      "title": "Le savoir OBLIGATOIRE pour tous - Mounir Abou Ibrahim",
      "date": "2026-12-24T16:17:02Z"
-    },
-    {
-     "id": "TPIvtxav1uU",
-     "title": "6- Chapitre sur la sincérité",
-     "date": "2026-12-24T10:00:33Z"
-    },
-    {
-     "id": "JaCIeJA3XTE",
-     "title": "15- Elle porte le voile légal",
-     "date": "2026-12-23T21:06:45Z"
-    },
-    {
-     "id": "syJxAjbxCls",
-     "title": "Ne sois pas orgueilleux face à la science - Mounir Abou Ibrahim",
-     "date": "2026-12-23T18:58:55Z"
-    },
-    {
-     "id": "yGv2DV7G_FA",
-     "title": "43- La vente des arbres, plantes, récoltes et fruits",
-     "date": "2026-12-23T17:00:37Z"
-    },
-    {
-     "id": "2FQePQbOSNY",
-     "title": "5- Chapitre sur la sincérité",
-     "date": "2026-12-23T10:00:24Z"
-    },
-    {
-     "id": "3k0-k4-RUdY",
-     "title": "14- Elle évite toute situation d'isolement avec un étranger",
-     "date": "2026-12-22T19:50:15Z"
-    },
-    {
-     "id": "S95CAlArWFM",
-     "title": "Ils disent : \"Ce sont des salafis durs \" -  Souleymân Bébel #islam",
-     "date": "2026-12-22T19:14:54Z"
     }
    ]
   },
   {
-   "handle": "SavantsSunnah",
-   "title": "Les Savants de la Sunnah ",
+   "handle": "gghuraba",
+   "title": "ghuraba",
    "videos": [
     {
-     "id": "w6d-wBhJ9cU",
-     "title": "📚 Lisez, Touchez, Comprenez !",
-     "date": "2026-12-25T17:21:34Z"
+     "id": "WJo9VYKJtbE",
+     "title": "Pourquoi les études RELIGIEUSES renforcent l'intelligence plus que les maths ? | Cheikh al-Usaymi",
+     "date": "2026-12-27T11:08:13Z"
     },
     {
-     "id": "3n8WoJSN260",
-     "title": "📚 Cet outil va devenir indispensable !",
-     "date": "2026-12-23T16:23:56Z"
+     "id": "QQFOqJf4D94",
+     "title": "Habitude secrète : il se repent, puis RETOMBE depuis des années | Cheikh Al-Fawzan",
+     "date": "2026-12-26T18:20:21Z"
+    },
+    {
+     "id": "_knMSX3bJV4",
+     "title": "« Bonne année ! » | Cheikh Sâlih al-Fawzân",
+     "date": "2026-12-26T13:22:14Z"
+    },
+    {
+     "id": "2XYxFCzWI44",
+     "title": "Faut-il INTERROGER son conjoint sur son PASSÉ ? | Cheikh Aziz Farhan Al-Anizi",
+     "date": "2026-12-26T11:15:26Z"
+    },
+    {
+     "id": "e5RutYD2eDk",
+     "title": "Peut-on PRIER derrière un imam qui se RASE la barbe ? | Cheikh Al-Fawzan",
+     "date": "2026-12-25T12:11:25Z"
+    },
+    {
+     "id": "dd3Cto2swmk",
+     "title": "Tu rates souvent le FAJR : es-tu un hypocrite ? | Cheikh Sâlih al-Fawzân",
+     "date": "2026-12-24T21:50:59Z"
+    },
+    {
+     "id": "26VMRQNTGws",
+     "title": "Que dit le MORT quand on le porte ? | Cheikh Abd ar-Razzaq al-Badr",
+     "date": "2026-12-24T16:00:03Z"
+    },
+    {
+     "id": "pgA2WHrIVsY",
+     "title": "Après la JANÂBA, tu peux prier avec le même vêtement ? | Cheikh Sâlih al-Fawzân",
+     "date": "2026-12-24T11:49:07Z"
     }
    ]
   },
   {
-   "handle": "alafasy",
-   "title": "Alafasy",
+   "handle": "ilyesabousouheyl",
+   "title": "Ilyes Abou Souheyl",
    "videos": [
     {
-     "id": "KNQcMosORR8",
-     "title": "سورة الشعراء أبي الحارث عن الكسائي - مشاري راشد العفاسي | Surah Ash-Shu'ara Alafasy",
-     "date": "2026-12-25T16:02:34Z"
+     "id": "qadwkmuNTQ0",
+     "title": "40-Vouloir le bien des autres : une condition de la foi",
+     "date": "2026-12-27T09:00:23Z"
+    },
+    {
+     "id": "2pAnOE20t4s",
+     "title": "Aimer le Prophète ﷺ : pourquoi et comment ?",
+     "date": "2026-12-26T10:49:02Z"
+    }
+   ]
+  },
+  {
+   "handle": "salmanbassa",
+   "title": "Salman Bassa (da'wah salafiyyah)",
+   "videos": [
+    {
+     "id": "NpxhdhwklEE",
+     "title": "La foi aux Anges 🎙️ Salman Bassa",
+     "date": "2026-12-27T08:56:05Z"
     }
    ]
   },
@@ -186,6 +159,16 @@
    "handle": "omradusavoir",
    "title": "Omra DuSavoir",
    "videos": [
+    {
+     "id": "Zinaxvhk_aY",
+     "title": "Un seul mot a suffi à Cheikh Al-‘Uthaymîn pour savoir que son élève n'avait pas compris…",
+     "date": "2026-12-27T08:07:58Z"
+    },
+    {
+     "id": "8Ve28IhlyJc",
+     "title": "« Parmi 7 milliards de personnes, c'est toi qu'Allah a choisi »",
+     "date": "2026-12-26T20:17:47Z"
+    },
     {
      "id": "vudU0zxRHCk",
      "title": "Ce que l’étudiant croyait impossible, cet homme le faisait chaque jour - Cheikh ‘Abderrazzaq Al-Badr",
@@ -215,11 +198,55 @@
      "id": "c1q8jrxr6Po",
      "title": "Et si la baraka de ton repas se trouvait précisément dans ce que tu allais jeter ?",
      "date": "2026-12-24T12:40:42Z"
+    }
+   ]
+  },
+  {
+   "handle": "alafasy",
+   "title": "Alafasy",
+   "videos": [
+    {
+     "id": "KNQcMosORR8",
+     "title": "سورة الشعراء أبي الحارث عن الكسائي - مشاري راشد العفاسي | Surah Ash-Shu'ara Alafasy",
+     "date": "2026-12-26T15:00:07Z"
+    }
+   ]
+  },
+  {
+   "handle": "Abdullahalalbani",
+   "title": "Abdullah Al Albani",
+   "videos": [
+    {
+     "id": "hzk5xz3-9Lk",
+     "title": "15 - Les 40 Nawawi  - Abdullah Al Albani",
+     "date": "2026-12-26T13:42:45Z"
     },
     {
-     "id": "pBKwPmaNrT4",
-     "title": "Il frappe chez Cheikh Ibn Baz et l’impensable se produit…",
-     "date": "2026-12-23T07:09:57Z"
+     "id": "R_Noinc-JL0",
+     "title": "Profite de cinq choses avant cinq autres - Abdullah Al Albani",
+     "date": "2026-12-26T13:27:35Z"
+    }
+   ]
+  },
+  {
+   "handle": "SunnahBayan",
+   "title": "Savants Sunnah Institut ",
+   "videos": [
+    {
+     "id": "DlkbvZbQwPI",
+     "title": "l'application est là, étudiez partout !",
+     "date": "2026-12-26T10:31:08Z"
+    }
+   ]
+  },
+  {
+   "handle": "SavantsSunnah",
+   "title": "Les Savants de la Sunnah ",
+   "videos": [
+    {
+     "id": "w6d-wBhJ9cU",
+     "title": "📚 Lisez, Touchez, Comprenez !",
+     "date": "2026-12-25T17:21:34Z"
     }
    ]
   },
@@ -231,33 +258,6 @@
      "id": "z91cZw3bE4I",
      "title": "LE SPORT DE COMBAT",
      "date": "2026-12-25T00:22:02Z"
-    },
-    {
-     "id": "T4daiWCwq5c",
-     "title": "🎄 CADEAUX DE NOËL : Un musulman a-t-il le droit d'en offrir ?",
-     "date": "2026-12-22T18:14:36Z"
-    }
-   ]
-  },
-  {
-   "handle": "fatwasfr",
-   "title": "FatwasFr",
-   "videos": [
-    {
-     "id": "IapNU1sSAUU",
-     "title": "🎙️Tu écris à tes amis, mais qu’en est-il de tes parents ? Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-12-23T18:54:31Z"
-    }
-   ]
-  },
-  {
-   "handle": "islam_les_sentiers_du_savoir",
-   "title": "Islam Les Sentiers du Savoir",
-   "videos": [
-    {
-     "id": "WCDt12pJ_qA",
-     "title": "L'IMPORTANCE D'APPRENDRE LES NOMS D'ALLAH",
-     "date": "2026-12-23T12:01:07Z"
     }
    ]
   }
