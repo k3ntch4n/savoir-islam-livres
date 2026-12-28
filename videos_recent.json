@@ -1,10 +1,119 @@
 {
- "generated_at": "2026-12-27T12:47:42+00:00",
+ "generated_at": "2026-12-28T15:47:58+00:00",
  "channels": [
+  {
+   "handle": "alafasy",
+   "title": "Alafasy",
+   "videos": [
+    {
+     "id": "9JpfWBJyitE",
+     "title": "سورة النمل أبي الحارث عن الكسائي - مشاري راشد العفاسي | Surah An-Naml Alafasy",
+     "date": "2026-12-28T15:00:09Z"
+    },
+    {
+     "id": "GlohAcVKyPg",
+     "title": "سورة البقرة | الشيخ مشاري راشد العفاسي 1427هـ 2006م | Surah Al-Baqarah Alafasy",
+     "date": "2026-12-28T11:42:09Z"
+    },
+    {
+     "id": "RR07XMkY1KQ",
+     "title": "سورة مريم | ﴿ولم أكن بدعائك رب شقيا﴾ — مشاري راشد العفاسي 1431هـ",
+     "date": "2026-12-28T09:58:17Z"
+    },
+    {
+     "id": "KNQcMosORR8",
+     "title": "سورة الشعراء أبي الحارث عن الكسائي - مشاري راشد العفاسي | Surah Ash-Shu'ara Alafasy",
+     "date": "2026-12-26T15:00:07Z"
+    }
+   ]
+  },
+  {
+   "handle": "LaCitadelledelaFoi",
+   "title": "La Citadelle de la Foi",
+   "videos": [
+    {
+     "id": "QdWKUdUHRH8",
+     "title": "Une session \"éducation des enfants\" cela vous intéresse ?",
+     "date": "2026-12-28T14:51:39Z"
+    }
+   ]
+  },
+  {
+   "handle": "Abdullahalalbani",
+   "title": "Abdullah Al Albani",
+   "videos": [
+    {
+     "id": "J_L9Xo0Dxng",
+     "title": "Les Noms d'Allah : Al Ghaffâr et Al Ghâfir - Abdullah Al Albani",
+     "date": "2026-12-28T14:29:04Z"
+    },
+    {
+     "id": "nxkJUAXcank",
+     "title": "Les conditions de Laa Illaha Illa Allah - Abdullah Al Albani",
+     "date": "2026-12-28T13:57:00Z"
+    },
+    {
+     "id": "fRLJtbY1V0E",
+     "title": "01 - Kitaab At Tawhid - Abdullah Al Albani",
+     "date": "2026-12-28T13:15:42Z"
+    },
+    {
+     "id": "dF3UoxRSk-s",
+     "title": "16 - Les 40 Nawawi - Abdullah Al Albani",
+     "date": "2026-12-28T11:41:04Z"
+    },
+    {
+     "id": "hzk5xz3-9Lk",
+     "title": "15 - Les 40 Nawawi  - Abdullah Al Albani",
+     "date": "2026-12-26T13:42:45Z"
+    },
+    {
+     "id": "R_Noinc-JL0",
+     "title": "Profite de cinq choses avant cinq autres - Abdullah Al Albani",
+     "date": "2026-12-26T13:27:35Z"
+    }
+   ]
+  },
+  {
+   "handle": "salmanbassa",
+   "title": "Salman Bassa (da'wah salafiyyah)",
+   "videos": [
+    {
+     "id": "cPgO3F-I69Y",
+     "title": "La foi aux Livres d'Allahﷻ 🎙️ Salman Bassa",
+     "date": "2026-12-28T12:23:32Z"
+    },
+    {
+     "id": "NpxhdhwklEE",
+     "title": "La foi aux Anges 🎙️ Salman Bassa",
+     "date": "2026-12-27T08:56:05Z"
+    }
+   ]
+  },
   {
    "handle": "islamlegifere",
    "title": "ISLAM LÉGIFÉRÉ",
    "videos": [
+    {
+     "id": "AVYNqzHwFHc",
+     "title": "10 - Hadiths sur le repentir",
+     "date": "2026-12-28T10:00:01Z"
+    },
+    {
+     "id": "PVR6Gh-jjgM",
+     "title": "Sois véridique et tu seras récompensé - Abu Safia",
+     "date": "2026-12-27T19:56:05Z"
+    },
+    {
+     "id": "lc644DbuJnk",
+     "title": "47- Chapitre de l’hypothèque",
+     "date": "2026-12-27T17:00:31Z"
+    },
+    {
+     "id": "j3JwWFAx92o",
+     "title": "La compréhension des textes par la langue arabe - Cheikh Salih Al-'Ousaymi حفظه الله",
+     "date": "2026-12-27T14:39:01Z"
+    },
     {
      "id": "gDbzZoCx1HA",
      "title": "La solution contre les fitan - Cheikh ۶Abd Allah ibn Salih al Qousayyir رحمه الله #islam",
@@ -54,31 +163,59 @@
      "id": "UKIfLVj00So",
      "title": "45- La vente optionnelle (suite)",
      "date": "2026-12-25T17:00:29Z"
+    }
+   ]
+  },
+  {
+   "handle": "omradusavoir",
+   "title": "Omra DuSavoir",
+   "videos": [
+    {
+     "id": "6AlwNuwLAF4",
+     "title": "Omar a reçu le bien le plus précieux de sa vie… voici ce qu'il en a fait",
+     "date": "2026-12-27T20:16:11Z"
     },
     {
-     "id": "D_J5RFZfDHg",
-     "title": "7- Chapitre sur la sincérité",
-     "date": "2026-12-25T10:00:03Z"
+     "id": "Zinaxvhk_aY",
+     "title": "Un seul mot a suffi à Cheikh Al-‘Uthaymîn pour savoir que son élève n'avait pas compris…",
+     "date": "2026-12-27T08:07:58Z"
     },
     {
-     "id": "qo9lFbTXAJ0",
-     "title": "Le gaspillage d'eau pendant les ablutions - Abou Safiya",
-     "date": "2026-12-25T08:16:48Z"
+     "id": "8Ve28IhlyJc",
+     "title": "« Parmi 7 milliards de personnes, c'est toi qu'Allah a choisi »",
+     "date": "2026-12-26T20:17:47Z"
+    }
+   ]
+  },
+  {
+   "handle": "SavantsSunnah",
+   "title": "Les Savants de la Sunnah ",
+   "videos": [
+    {
+     "id": "S9pxbMl8Ss4",
+     "title": "Vos leçons, à votre façon !",
+     "date": "2026-12-27T19:36:55Z"
     },
     {
-     "id": "PJTKmlW6UcY",
-     "title": "Apprends à lire l'arabe avant le ramadan #islam",
-     "date": "2026-12-24T20:30:01Z"
+     "id": "w6d-wBhJ9cU",
+     "title": "📚 Lisez, Touchez, Comprenez !",
+     "date": "2026-12-25T17:21:34Z"
+    }
+   ]
+  },
+  {
+   "handle": "SunnahBayan",
+   "title": "Savants Sunnah Institut ",
+   "videos": [
+    {
+     "id": "qKCawVJunJE",
+     "title": "📚 vos leçons, à votre façon !",
+     "date": "2026-12-27T19:19:53Z"
     },
     {
-     "id": "l7vfK-jqk5E",
-     "title": "44- La vente de l’option",
-     "date": "2026-12-24T17:00:33Z"
-    },
-    {
-     "id": "22Ses7lHJAE",
-     "title": "Le savoir OBLIGATOIRE pour tous - Mounir Abou Ibrahim",
-     "date": "2026-12-24T16:17:02Z"
+     "id": "DlkbvZbQwPI",
+     "title": "l'application est là, étudiez partout !",
+     "date": "2026-12-26T10:31:08Z"
     }
    ]
   },
@@ -105,26 +242,6 @@
      "id": "2XYxFCzWI44",
      "title": "Faut-il INTERROGER son conjoint sur son PASSÉ ? | Cheikh Aziz Farhan Al-Anizi",
      "date": "2026-12-26T11:15:26Z"
-    },
-    {
-     "id": "e5RutYD2eDk",
-     "title": "Peut-on PRIER derrière un imam qui se RASE la barbe ? | Cheikh Al-Fawzan",
-     "date": "2026-12-25T12:11:25Z"
-    },
-    {
-     "id": "dd3Cto2swmk",
-     "title": "Tu rates souvent le FAJR : es-tu un hypocrite ? | Cheikh Sâlih al-Fawzân",
-     "date": "2026-12-24T21:50:59Z"
-    },
-    {
-     "id": "26VMRQNTGws",
-     "title": "Que dit le MORT quand on le porte ? | Cheikh Abd ar-Razzaq al-Badr",
-     "date": "2026-12-24T16:00:03Z"
-    },
-    {
-     "id": "pgA2WHrIVsY",
-     "title": "Après la JANÂBA, tu peux prier avec le même vêtement ? | Cheikh Sâlih al-Fawzân",
-     "date": "2026-12-24T11:49:07Z"
     }
    ]
   },
@@ -141,123 +258,6 @@
      "id": "2pAnOE20t4s",
      "title": "Aimer le Prophète ﷺ : pourquoi et comment ?",
      "date": "2026-12-26T10:49:02Z"
-    }
-   ]
-  },
-  {
-   "handle": "salmanbassa",
-   "title": "Salman Bassa (da'wah salafiyyah)",
-   "videos": [
-    {
-     "id": "NpxhdhwklEE",
-     "title": "La foi aux Anges 🎙️ Salman Bassa",
-     "date": "2026-12-27T08:56:05Z"
-    }
-   ]
-  },
-  {
-   "handle": "omradusavoir",
-   "title": "Omra DuSavoir",
-   "videos": [
-    {
-     "id": "Zinaxvhk_aY",
-     "title": "Un seul mot a suffi à Cheikh Al-‘Uthaymîn pour savoir que son élève n'avait pas compris…",
-     "date": "2026-12-27T08:07:58Z"
-    },
-    {
-     "id": "8Ve28IhlyJc",
-     "title": "« Parmi 7 milliards de personnes, c'est toi qu'Allah a choisi »",
-     "date": "2026-12-26T20:17:47Z"
-    },
-    {
-     "id": "vudU0zxRHCk",
-     "title": "Ce que l’étudiant croyait impossible, cet homme le faisait chaque jour - Cheikh ‘Abderrazzaq Al-Badr",
-     "date": "2026-12-25T15:07:41Z"
-    },
-    {
-     "id": "eAcO2zFDtu8",
-     "title": "Qui était Maymouna, la dernière femme que le Prophète ﷺ a épousée ? Podcast #16",
-     "date": "2026-12-25T11:00:27Z"
-    },
-    {
-     "id": "tWEMgJ4-7fM",
-     "title": "Safiyya : pourquoi le Prophète ﷺ lui a-t-il rappelé ses origines ? Podcast #15",
-     "date": "2026-12-25T07:00:10Z"
-    },
-    {
-     "id": "I-Wfxv2CqXw",
-     "title": "Ce chameau a pleuré devant le Prophète ﷺ… et voici pourquoi",
-     "date": "2026-12-24T19:28:55Z"
-    },
-    {
-     "id": "ouyKLTiqiwE",
-     "title": "Oumm Habiba : comment a-t-elle épousé le Prophète ﷺ depuis l’Abyssinie ? Podcast #14",
-     "date": "2026-12-24T15:12:42Z"
-    },
-    {
-     "id": "c1q8jrxr6Po",
-     "title": "Et si la baraka de ton repas se trouvait précisément dans ce que tu allais jeter ?",
-     "date": "2026-12-24T12:40:42Z"
-    }
-   ]
-  },
-  {
-   "handle": "alafasy",
-   "title": "Alafasy",
-   "videos": [
-    {
-     "id": "KNQcMosORR8",
-     "title": "سورة الشعراء أبي الحارث عن الكسائي - مشاري راشد العفاسي | Surah Ash-Shu'ara Alafasy",
-     "date": "2026-12-26T15:00:07Z"
-    }
-   ]
-  },
-  {
-   "handle": "Abdullahalalbani",
-   "title": "Abdullah Al Albani",
-   "videos": [
-    {
-     "id": "hzk5xz3-9Lk",
-     "title": "15 - Les 40 Nawawi  - Abdullah Al Albani",
-     "date": "2026-12-26T13:42:45Z"
-    },
-    {
-     "id": "R_Noinc-JL0",
-     "title": "Profite de cinq choses avant cinq autres - Abdullah Al Albani",
-     "date": "2026-12-26T13:27:35Z"
-    }
-   ]
-  },
-  {
-   "handle": "SunnahBayan",
-   "title": "Savants Sunnah Institut ",
-   "videos": [
-    {
-     "id": "DlkbvZbQwPI",
-     "title": "l'application est là, étudiez partout !",
-     "date": "2026-12-26T10:31:08Z"
-    }
-   ]
-  },
-  {
-   "handle": "SavantsSunnah",
-   "title": "Les Savants de la Sunnah ",
-   "videos": [
-    {
-     "id": "w6d-wBhJ9cU",
-     "title": "📚 Lisez, Touchez, Comprenez !",
-     "date": "2026-12-25T17:21:34Z"
-    }
-   ]
-  },
-  {
-   "handle": "LaCitadelledelaFoi",
-   "title": "La Citadelle de la Foi",
-   "videos": [
-    {
-     "id": "z91cZw3bE4I",
-     "title": "LE SPORT DE COMBAT",
-     "date": "2026-12-25T00:22:02Z"
     }
    ]
   }
