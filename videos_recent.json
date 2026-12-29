@@ -1,99 +1,45 @@
 {
- "generated_at": "2026-12-28T15:47:58+00:00",
+ "generated_at": "2026-12-29T14:40:50+00:00",
  "channels": [
-  {
-   "handle": "alafasy",
-   "title": "Alafasy",
-   "videos": [
-    {
-     "id": "9JpfWBJyitE",
-     "title": "سورة النمل أبي الحارث عن الكسائي - مشاري راشد العفاسي | Surah An-Naml Alafasy",
-     "date": "2026-12-28T15:00:09Z"
-    },
-    {
-     "id": "GlohAcVKyPg",
-     "title": "سورة البقرة | الشيخ مشاري راشد العفاسي 1427هـ 2006م | Surah Al-Baqarah Alafasy",
-     "date": "2026-12-28T11:42:09Z"
-    },
-    {
-     "id": "RR07XMkY1KQ",
-     "title": "سورة مريم | ﴿ولم أكن بدعائك رب شقيا﴾ — مشاري راشد العفاسي 1431هـ",
-     "date": "2026-12-28T09:58:17Z"
-    },
-    {
-     "id": "KNQcMosORR8",
-     "title": "سورة الشعراء أبي الحارث عن الكسائي - مشاري راشد العفاسي | Surah Ash-Shu'ara Alafasy",
-     "date": "2026-12-26T15:00:07Z"
-    }
-   ]
-  },
-  {
-   "handle": "LaCitadelledelaFoi",
-   "title": "La Citadelle de la Foi",
-   "videos": [
-    {
-     "id": "QdWKUdUHRH8",
-     "title": "Une session \"éducation des enfants\" cela vous intéresse ?",
-     "date": "2026-12-28T14:51:39Z"
-    }
-   ]
-  },
-  {
-   "handle": "Abdullahalalbani",
-   "title": "Abdullah Al Albani",
-   "videos": [
-    {
-     "id": "J_L9Xo0Dxng",
-     "title": "Les Noms d'Allah : Al Ghaffâr et Al Ghâfir - Abdullah Al Albani",
-     "date": "2026-12-28T14:29:04Z"
-    },
-    {
-     "id": "nxkJUAXcank",
-     "title": "Les conditions de Laa Illaha Illa Allah - Abdullah Al Albani",
-     "date": "2026-12-28T13:57:00Z"
-    },
-    {
-     "id": "fRLJtbY1V0E",
-     "title": "01 - Kitaab At Tawhid - Abdullah Al Albani",
-     "date": "2026-12-28T13:15:42Z"
-    },
-    {
-     "id": "dF3UoxRSk-s",
-     "title": "16 - Les 40 Nawawi - Abdullah Al Albani",
-     "date": "2026-12-28T11:41:04Z"
-    },
-    {
-     "id": "hzk5xz3-9Lk",
-     "title": "15 - Les 40 Nawawi  - Abdullah Al Albani",
-     "date": "2026-12-26T13:42:45Z"
-    },
-    {
-     "id": "R_Noinc-JL0",
-     "title": "Profite de cinq choses avant cinq autres - Abdullah Al Albani",
-     "date": "2026-12-26T13:27:35Z"
-    }
-   ]
-  },
-  {
-   "handle": "salmanbassa",
-   "title": "Salman Bassa (da'wah salafiyyah)",
-   "videos": [
-    {
-     "id": "cPgO3F-I69Y",
-     "title": "La foi aux Livres d'Allahﷻ 🎙️ Salman Bassa",
-     "date": "2026-12-28T12:23:32Z"
-    },
-    {
-     "id": "NpxhdhwklEE",
-     "title": "La foi aux Anges 🎙️ Salman Bassa",
-     "date": "2026-12-27T08:56:05Z"
-    }
-   ]
-  },
   {
    "handle": "islamlegifere",
    "title": "ISLAM LÉGIFÉRÉ",
    "videos": [
+    {
+     "id": "6NSRhOuB8QQ",
+     "title": "73 groupes : 1 au paradis et 72 en enfer - Cheikh Tchalabi",
+     "date": "2026-12-29T11:55:00Z"
+    },
+    {
+     "id": "NHNknWXYXGk",
+     "title": "11- Hadiths sur le repentir",
+     "date": "2026-12-29T10:00:04Z"
+    },
+    {
+     "id": "fE3DHo6eGAs",
+     "title": "Celui qui s'oppose au messager d'Allah ﷺ - Cheikh Sâlih Sindî #islam",
+     "date": "2026-12-29T09:27:19Z"
+    },
+    {
+     "id": "lluA_L33g9w",
+     "title": "Recommandation du Shaykh Walid Boughdadi  a l’égard de notre grand frère Abd Al-Ghaffar Abou Salama",
+     "date": "2026-12-29T07:43:58Z"
+    },
+    {
+     "id": "3xof-hmhboU",
+     "title": "1- L’histoire de Salmân al-Fârisî (Le chercheur de vérité)",
+     "date": "2026-12-28T21:40:24Z"
+    },
+    {
+     "id": "700Ft8FPDho",
+     "title": "16- Elle porte le voile légal (partie 2)",
+     "date": "2026-12-28T17:40:47Z"
+    },
+    {
+     "id": "VpyGPP_9Peg",
+     "title": "48- Chapitre de la garantie",
+     "date": "2026-12-28T17:00:34Z"
+    },
     {
      "id": "AVYNqzHwFHc",
      "title": "10 - Hadiths sur le repentir",
@@ -128,41 +74,111 @@
      "id": "6wihtYumEsM",
      "title": "9- Hadiths sur le repentir",
      "date": "2026-12-27T10:00:17Z"
+    }
+   ]
+  },
+  {
+   "handle": "SunnahBayan",
+   "title": "Savants Sunnah Institut ",
+   "videos": [
+    {
+     "id": "ypXw_5ytHZM",
+     "title": "QUI a cassé la vitre ?! #apprendrelarabe #apprendre",
+     "date": "2026-12-29T11:42:47Z"
     },
     {
-     "id": "cq5ZahhdD5g",
-     "title": "L'opposition des ash'arites à la croyance des salafs...] - Abdurahman Abou Imran",
-     "date": "2026-12-26T21:44:26Z"
+     "id": "Z0FELI4rkV0",
+     "title": "connais-tu leurs pluriels ? #apprendrelarabe #apprendre",
+     "date": "2026-12-28T17:31:14Z"
     },
     {
-     "id": "-wcaZ_xLTuc",
-     "title": "46- Chapitre Salam",
-     "date": "2026-12-26T17:00:28Z"
+     "id": "qKCawVJunJE",
+     "title": "📚 vos leçons, à votre façon !",
+     "date": "2026-12-27T19:19:53Z"
+    }
+   ]
+  },
+  {
+   "handle": "gghuraba",
+   "title": "ghuraba",
+   "videos": [
+    {
+     "id": "4yyU3ANm4uY",
+     "title": "Un SEUL élève à MÉDINE, un autre un jour de PLUIE : deux cheikhs, une leçon | Cheikh Musaid at-Tayar",
+     "date": "2026-12-29T11:38:35Z"
     },
     {
-     "id": "IaM_A_zhzzo",
-     "title": "Hommage fidèle au jurisconsulte de Médine - Cheikh Souleymane Ar-Rouheyli #islam",
-     "date": "2026-12-26T16:49:46Z"
+     "id": "3nniJ2_2HSE",
+     "title": "Les gens détestent leur IMAM : à tort ou à juste titre ? | Cheikh Sâlih al-Fawzân",
+     "date": "2026-12-28T17:24:21Z"
     },
     {
-     "id": "iAxSm-ZtG60",
-     "title": "Qu'est ce que l'Islam ? - Cheikh Muhammad Hisham at-Tahiri",
-     "date": "2026-12-26T15:26:56Z"
+     "id": "WJo9VYKJtbE",
+     "title": "Pourquoi les études RELIGIEUSES renforcent l'intelligence plus que les maths ? | Cheikh al-Usaymi",
+     "date": "2026-12-27T11:08:13Z"
+    }
+   ]
+  },
+  {
+   "handle": "alafasy",
+   "title": "Alafasy",
+   "videos": [
+    {
+     "id": "UD6M8NcNnJY",
+     "title": "سورة ق | ﴿أفلم ينظروا إلى السماء فوقهم كيف بنيناها وزيناها﴾ — مشاري راشد العفاسي 1431هـ",
+     "date": "2026-12-29T08:38:32Z"
     },
     {
-     "id": "I0akGtv_XdE",
-     "title": "8- Fin du chapitre sur la sincérité",
-     "date": "2026-12-26T10:00:37Z"
+     "id": "tezSVGtYOkQ",
+     "title": "سورة آل عمران الشيخ مشاري راشد العفاسي 1424هـ 2003م | Surah Aal-e-Imran Alafasy",
+     "date": "2026-12-29T03:29:40Z"
     },
     {
-     "id": "M9CrCiB0Y3E",
-     "title": "La critique et l'éloge envers ta personne - Abou Ibrahim Mounir",
-     "date": "2026-12-26T07:37:10Z"
+     "id": "j9FLG3xf43Q",
+     "title": "سورة يوسف | ﴿لا تقتلوا يوسف وألقوه في غيابة الجب﴾ — مشاري راشد العفاسي 1429هـ",
+     "date": "2026-12-28T18:30:23Z"
     },
     {
-     "id": "UKIfLVj00So",
-     "title": "45- La vente optionnelle (suite)",
-     "date": "2026-12-25T17:00:29Z"
+     "id": "9JpfWBJyitE",
+     "title": "سورة النمل أبي الحارث عن الكسائي - مشاري راشد العفاسي | Surah An-Naml Alafasy",
+     "date": "2026-12-28T15:00:09Z"
+    },
+    {
+     "id": "GlohAcVKyPg",
+     "title": "سورة البقرة | الشيخ مشاري راشد العفاسي 1427هـ 2006م | Surah Al-Baqarah Alafasy",
+     "date": "2026-12-28T11:42:09Z"
+    },
+    {
+     "id": "RR07XMkY1KQ",
+     "title": "سورة مريم | ﴿ولم أكن بدعائك رب شقيا﴾ — مشاري راشد العفاسي 1431هـ",
+     "date": "2026-12-28T09:58:17Z"
+    }
+   ]
+  },
+  {
+   "handle": "islam_les_sentiers_du_savoir",
+   "title": "Islam Les Sentiers du Savoir",
+   "videos": [
+    {
+     "id": "Tc9rHklr1oQ",
+     "title": "COMPORTEMENT À ADOPTER QUAND ON RECOIT DES INVITÉS",
+     "date": "2026-12-28T20:59:21Z"
+    }
+   ]
+  },
+  {
+   "handle": "LaCitadelledelaFoi",
+   "title": "La Citadelle de la Foi",
+   "videos": [
+    {
+     "id": "z_urw3oeCRg",
+     "title": "Écrit session en commentaire",
+     "date": "2026-12-28T20:45:16Z"
+    },
+    {
+     "id": "QdWKUdUHRH8",
+     "title": "Une session \"éducation des enfants\" cela vous intéresse ?",
+     "date": "2026-12-28T14:51:39Z"
     }
    ]
   },
@@ -170,6 +186,11 @@
    "handle": "omradusavoir",
    "title": "Omra DuSavoir",
    "videos": [
+    {
+     "id": "xijLXfDRJ1c",
+     "title": "Ce que beaucoup ignorent sur l'origine du 1er janvier",
+     "date": "2026-12-28T20:09:28Z"
+    },
     {
      "id": "6AlwNuwLAF4",
      "title": "Omar a reçu le bien le plus précieux de sa vie… voici ce qu'il en a fait",
@@ -179,11 +200,48 @@
      "id": "Zinaxvhk_aY",
      "title": "Un seul mot a suffi à Cheikh Al-‘Uthaymîn pour savoir que son élève n'avait pas compris…",
      "date": "2026-12-27T08:07:58Z"
+    }
+   ]
+  },
+  {
+   "handle": "Abdullahalalbani",
+   "title": "Abdullah Al Albani",
+   "videos": [
+    {
+     "id": "J_L9Xo0Dxng",
+     "title": "Les Noms d'Allah : Al Ghaffâr et Al Ghâfir - Abdullah Al Albani",
+     "date": "2026-12-28T14:29:04Z"
     },
     {
-     "id": "8Ve28IhlyJc",
-     "title": "« Parmi 7 milliards de personnes, c'est toi qu'Allah a choisi »",
-     "date": "2026-12-26T20:17:47Z"
+     "id": "nxkJUAXcank",
+     "title": "Les conditions de Laa Illaha Illa Allah - Abdullah Al Albani",
+     "date": "2026-12-28T13:57:00Z"
+    },
+    {
+     "id": "fRLJtbY1V0E",
+     "title": "01 - Kitaab At Tawhid - Abdullah Al Albani",
+     "date": "2026-12-28T13:15:42Z"
+    },
+    {
+     "id": "dF3UoxRSk-s",
+     "title": "16 - Les 40 Nawawi - Abdullah Al Albani",
+     "date": "2026-12-28T11:41:04Z"
+    }
+   ]
+  },
+  {
+   "handle": "salmanbassa",
+   "title": "Salman Bassa (da'wah salafiyyah)",
+   "videos": [
+    {
+     "id": "cPgO3F-I69Y",
+     "title": "La foi aux Livres d'Allahﷻ 🎙️ Salman Bassa",
+     "date": "2026-12-28T12:23:32Z"
+    },
+    {
+     "id": "NpxhdhwklEE",
+     "title": "La foi aux Anges 🎙️ Salman Bassa",
+     "date": "2026-12-27T08:56:05Z"
     }
    ]
   },
@@ -195,53 +253,6 @@
      "id": "S9pxbMl8Ss4",
      "title": "Vos leçons, à votre façon !",
      "date": "2026-12-27T19:36:55Z"
-    },
-    {
-     "id": "w6d-wBhJ9cU",
-     "title": "📚 Lisez, Touchez, Comprenez !",
-     "date": "2026-12-25T17:21:34Z"
-    }
-   ]
-  },
-  {
-   "handle": "SunnahBayan",
-   "title": "Savants Sunnah Institut ",
-   "videos": [
-    {
-     "id": "qKCawVJunJE",
-     "title": "📚 vos leçons, à votre façon !",
-     "date": "2026-12-27T19:19:53Z"
-    },
-    {
-     "id": "DlkbvZbQwPI",
-     "title": "l'application est là, étudiez partout !",
-     "date": "2026-12-26T10:31:08Z"
-    }
-   ]
-  },
-  {
-   "handle": "gghuraba",
-   "title": "ghuraba",
-   "videos": [
-    {
-     "id": "WJo9VYKJtbE",
-     "title": "Pourquoi les études RELIGIEUSES renforcent l'intelligence plus que les maths ? | Cheikh al-Usaymi",
-     "date": "2026-12-27T11:08:13Z"
-    },
-    {
-     "id": "QQFOqJf4D94",
-     "title": "Habitude secrète : il se repent, puis RETOMBE depuis des années | Cheikh Al-Fawzan",
-     "date": "2026-12-26T18:20:21Z"
-    },
-    {
-     "id": "_knMSX3bJV4",
-     "title": "« Bonne année ! » | Cheikh Sâlih al-Fawzân",
-     "date": "2026-12-26T13:22:14Z"
-    },
-    {
-     "id": "2XYxFCzWI44",
-     "title": "Faut-il INTERROGER son conjoint sur son PASSÉ ? | Cheikh Aziz Farhan Al-Anizi",
-     "date": "2026-12-26T11:15:26Z"
     }
    ]
   },
@@ -253,11 +264,6 @@
      "id": "qadwkmuNTQ0",
      "title": "40-Vouloir le bien des autres : une condition de la foi",
      "date": "2026-12-27T09:00:23Z"
-    },
-    {
-     "id": "2pAnOE20t4s",
-     "title": "Aimer le Prophète ﷺ : pourquoi et comment ?",
-     "date": "2026-12-26T10:49:02Z"
     }
    ]
   }
