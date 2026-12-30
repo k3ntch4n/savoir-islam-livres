@@ -1,10 +1,102 @@
 {
- "generated_at": "2026-12-29T14:40:50+00:00",
+ "generated_at": "2026-12-30T13:48:23+00:00",
  "channels": [
+  {
+   "handle": "alafasy",
+   "title": "Alafasy",
+   "videos": [
+    {
+     "id": "dyE0Y00K9Q4",
+     "title": "سورة إبراهيم | ﴿وإن تعدوا نعمة الله لا تحصوها﴾ — مشاري راشد العفاسي 1431هـ",
+     "date": "2026-12-30T12:30:17Z"
+    },
+    {
+     "id": "1f6BpzbesGw",
+     "title": "سورة هود | ﴿ولئن أذقنا الإنسان منا رحمة ثم نزعناها منه إنه ليئوس كفور﴾ — مشاري راشد العفاسي 1426هـ",
+     "date": "2026-12-30T08:46:35Z"
+    },
+    {
+     "id": "DutNMOWQoME",
+     "title": "سورة ق | ﴿ادخلوها بسلام ذلك يوم الخلود﴾ — مشاري راشد العفاسي 1431هـ",
+     "date": "2026-12-29T18:30:36Z"
+    },
+    {
+     "id": "UD6M8NcNnJY",
+     "title": "سورة ق | ﴿أفلم ينظروا إلى السماء فوقهم كيف بنيناها وزيناها﴾ — مشاري راشد العفاسي 1431هـ",
+     "date": "2026-12-29T08:38:32Z"
+    },
+    {
+     "id": "tezSVGtYOkQ",
+     "title": "سورة آل عمران الشيخ مشاري راشد العفاسي 1424هـ 2003م | Surah Aal-e-Imran Alafasy",
+     "date": "2026-12-29T03:29:40Z"
+    },
+    {
+     "id": "j9FLG3xf43Q",
+     "title": "سورة يوسف | ﴿لا تقتلوا يوسف وألقوه في غيابة الجب﴾ — مشاري راشد العفاسي 1429هـ",
+     "date": "2026-12-28T18:30:23Z"
+    },
+    {
+     "id": "9JpfWBJyitE",
+     "title": "سورة النمل أبي الحارث عن الكسائي - مشاري راشد العفاسي | Surah An-Naml Alafasy",
+     "date": "2026-12-28T15:00:09Z"
+    },
+    {
+     "id": "GlohAcVKyPg",
+     "title": "سورة البقرة | الشيخ مشاري راشد العفاسي 1427هـ 2006م | Surah Al-Baqarah Alafasy",
+     "date": "2026-12-28T11:42:09Z"
+    },
+    {
+     "id": "RR07XMkY1KQ",
+     "title": "سورة مريم | ﴿ولم أكن بدعائك رب شقيا﴾ — مشاري راشد العفاسي 1431هـ",
+     "date": "2026-12-28T09:58:17Z"
+    }
+   ]
+  },
+  {
+   "handle": "gghuraba",
+   "title": "ghuraba",
+   "videos": [
+    {
+     "id": "GN3YvuCDOLE",
+     "title": "Comment savoir si Allah t'ÉPROUVE ou te PUNIT ? | Cheikh Aziz Farhan Al-Anizi",
+     "date": "2026-12-30T11:04:00Z"
+    },
+    {
+     "id": "4J8_P_RMqrw",
+     "title": "Graine de NIGELLE (habba sawda) : ce que le Prophète ﷺ en a dit | Cheikh Abd ar-Razzaq al-Badr",
+     "date": "2026-12-29T17:00:20Z"
+    },
+    {
+     "id": "4yyU3ANm4uY",
+     "title": "Un SEUL élève à MÉDINE, un autre un jour de PLUIE : deux cheikhs, une leçon | Cheikh Musaid at-Tayar",
+     "date": "2026-12-29T11:38:35Z"
+    },
+    {
+     "id": "3nniJ2_2HSE",
+     "title": "Les gens détestent leur IMAM : à tort ou à juste titre ? | Cheikh Sâlih al-Fawzân",
+     "date": "2026-12-28T17:24:21Z"
+    }
+   ]
+  },
   {
    "handle": "islamlegifere",
    "title": "ISLAM LÉGIFÉRÉ",
    "videos": [
+    {
+     "id": "EHQWesGN4LY",
+     "title": "12- Hadiths sur le repentir",
+     "date": "2026-12-30T10:00:22Z"
+    },
+    {
+     "id": "53y--9giHkg",
+     "title": "Conseils aux musulmans vivant en terre de kufr - Cheikh Mohamed Ibn Hadi Al Madkhali حفظه الله",
+     "date": "2026-12-29T20:28:43Z"
+    },
+    {
+     "id": "W8VuYeqmOHo",
+     "title": "49- La mise sous tutelle",
+     "date": "2026-12-29T17:00:24Z"
+    },
     {
      "id": "6NSRhOuB8QQ",
      "title": "73 groupes : 1 au paradis et 72 en enfer - Cheikh Tchalabi",
@@ -44,36 +136,70 @@
      "id": "AVYNqzHwFHc",
      "title": "10 - Hadiths sur le repentir",
      "date": "2026-12-28T10:00:01Z"
+    }
+   ]
+  },
+  {
+   "handle": "fatwasfr",
+   "title": "FatwasFr",
+   "videos": [
+    {
+     "id": "bE1xQ5JrYhk",
+     "title": "🎙️La bienfaisance envers les parents ne s'arrête pas à leur mort ! Cheikh 'Aziz Farhan Al 'Anizi",
+     "date": "2026-12-29T20:35:28Z"
+    }
+   ]
+  },
+  {
+   "handle": "omradusavoir",
+   "title": "Omra DuSavoir",
+   "videos": [
+    {
+     "id": "Iya83fgyzrY",
+     "title": "Comment Abou Houreyra a-t-il rapporté autant de hadiths en si peu de temps ? - Podcast #18",
+     "date": "2026-12-29T19:44:20Z"
     },
     {
-     "id": "PVR6Gh-jjgM",
-     "title": "Sois véridique et tu seras récompensé - Abu Safia",
-     "date": "2026-12-27T19:56:05Z"
+     "id": "zsEBT4Nw69o",
+     "title": "Hijra : suffit-il de changer de pays pour se rapprocher d’Allah ? - Podcast #17",
+     "date": "2026-12-29T19:21:58Z"
     },
     {
-     "id": "lc644DbuJnk",
-     "title": "47- Chapitre de l’hypothèque",
-     "date": "2026-12-27T17:00:31Z"
+     "id": "xijLXfDRJ1c",
+     "title": "Ce que beaucoup ignorent sur l'origine du 1er janvier",
+     "date": "2026-12-28T20:09:28Z"
+    }
+   ]
+  },
+  {
+   "handle": "LaCitadelledelaFoi",
+   "title": "La Citadelle de la Foi",
+   "videos": [
+    {
+     "id": "Kh2LPPsBaxA",
+     "title": "L’éducation de l’enfant",
+     "date": "2026-12-29T19:16:32Z"
     },
     {
-     "id": "j3JwWFAx92o",
-     "title": "La compréhension des textes par la langue arabe - Cheikh Salih Al-'Ousaymi حفظه الله",
-     "date": "2026-12-27T14:39:01Z"
+     "id": "z_urw3oeCRg",
+     "title": "Écrit session en commentaire",
+     "date": "2026-12-28T20:45:16Z"
     },
     {
-     "id": "gDbzZoCx1HA",
-     "title": "La solution contre les fitan - Cheikh ۶Abd Allah ibn Salih al Qousayyir رحمه الله #islam",
-     "date": "2026-12-27T12:03:43Z"
-    },
+     "id": "QdWKUdUHRH8",
+     "title": "Une session \"éducation des enfants\" cela vous intéresse ?",
+     "date": "2026-12-28T14:51:39Z"
+    }
+   ]
+  },
+  {
+   "handle": "lesentierdusalut",
+   "title": "Sentier du Salut",
+   "videos": [
     {
-     "id": "ByddvP3YAaw",
-     "title": "Sourate Al Kahf récitation complète",
-     "date": "2026-12-27T11:28:16Z"
-    },
-    {
-     "id": "6wihtYumEsM",
-     "title": "9- Hadiths sur le repentir",
-     "date": "2026-12-27T10:00:17Z"
+     "id": "DWQYxit8QdE",
+     "title": "🎥 Tafsir sourate An-Najm n°25 - Le Seigneur de Sirius",
+     "date": "2026-12-29T15:00:32Z"
     }
    ]
   },
@@ -90,68 +216,6 @@
      "id": "Z0FELI4rkV0",
      "title": "connais-tu leurs pluriels ? #apprendrelarabe #apprendre",
      "date": "2026-12-28T17:31:14Z"
-    },
-    {
-     "id": "qKCawVJunJE",
-     "title": "📚 vos leçons, à votre façon !",
-     "date": "2026-12-27T19:19:53Z"
-    }
-   ]
-  },
-  {
-   "handle": "gghuraba",
-   "title": "ghuraba",
-   "videos": [
-    {
-     "id": "4yyU3ANm4uY",
-     "title": "Un SEUL élève à MÉDINE, un autre un jour de PLUIE : deux cheikhs, une leçon | Cheikh Musaid at-Tayar",
-     "date": "2026-12-29T11:38:35Z"
-    },
-    {
-     "id": "3nniJ2_2HSE",
-     "title": "Les gens détestent leur IMAM : à tort ou à juste titre ? | Cheikh Sâlih al-Fawzân",
-     "date": "2026-12-28T17:24:21Z"
-    },
-    {
-     "id": "WJo9VYKJtbE",
-     "title": "Pourquoi les études RELIGIEUSES renforcent l'intelligence plus que les maths ? | Cheikh al-Usaymi",
-     "date": "2026-12-27T11:08:13Z"
-    }
-   ]
-  },
-  {
-   "handle": "alafasy",
-   "title": "Alafasy",
-   "videos": [
-    {
-     "id": "UD6M8NcNnJY",
-     "title": "سورة ق | ﴿أفلم ينظروا إلى السماء فوقهم كيف بنيناها وزيناها﴾ — مشاري راشد العفاسي 1431هـ",
-     "date": "2026-12-29T08:38:32Z"
-    },
-    {
-     "id": "tezSVGtYOkQ",
-     "title": "سورة آل عمران الشيخ مشاري راشد العفاسي 1424هـ 2003م | Surah Aal-e-Imran Alafasy",
-     "date": "2026-12-29T03:29:40Z"
-    },
-    {
-     "id": "j9FLG3xf43Q",
-     "title": "سورة يوسف | ﴿لا تقتلوا يوسف وألقوه في غيابة الجب﴾ — مشاري راشد العفاسي 1429هـ",
-     "date": "2026-12-28T18:30:23Z"
-    },
-    {
-     "id": "9JpfWBJyitE",
-     "title": "سورة النمل أبي الحارث عن الكسائي - مشاري راشد العفاسي | Surah An-Naml Alafasy",
-     "date": "2026-12-28T15:00:09Z"
-    },
-    {
-     "id": "GlohAcVKyPg",
-     "title": "سورة البقرة | الشيخ مشاري راشد العفاسي 1427هـ 2006م | Surah Al-Baqarah Alafasy",
-     "date": "2026-12-28T11:42:09Z"
-    },
-    {
-     "id": "RR07XMkY1KQ",
-     "title": "سورة مريم | ﴿ولم أكن بدعائك رب شقيا﴾ — مشاري راشد العفاسي 1431هـ",
-     "date": "2026-12-28T09:58:17Z"
     }
    ]
   },
@@ -163,43 +227,6 @@
      "id": "Tc9rHklr1oQ",
      "title": "COMPORTEMENT À ADOPTER QUAND ON RECOIT DES INVITÉS",
      "date": "2026-12-28T20:59:21Z"
-    }
-   ]
-  },
-  {
-   "handle": "LaCitadelledelaFoi",
-   "title": "La Citadelle de la Foi",
-   "videos": [
-    {
-     "id": "z_urw3oeCRg",
-     "title": "Écrit session en commentaire",
-     "date": "2026-12-28T20:45:16Z"
-    },
-    {
-     "id": "QdWKUdUHRH8",
-     "title": "Une session \"éducation des enfants\" cela vous intéresse ?",
-     "date": "2026-12-28T14:51:39Z"
-    }
-   ]
-  },
-  {
-   "handle": "omradusavoir",
-   "title": "Omra DuSavoir",
-   "videos": [
-    {
-     "id": "xijLXfDRJ1c",
-     "title": "Ce que beaucoup ignorent sur l'origine du 1er janvier",
-     "date": "2026-12-28T20:09:28Z"
-    },
-    {
-     "id": "6AlwNuwLAF4",
-     "title": "Omar a reçu le bien le plus précieux de sa vie… voici ce qu'il en a fait",
-     "date": "2026-12-27T20:16:11Z"
-    },
-    {
-     "id": "Zinaxvhk_aY",
-     "title": "Un seul mot a suffi à Cheikh Al-‘Uthaymîn pour savoir que son élève n'avait pas compris…",
-     "date": "2026-12-27T08:07:58Z"
     }
    ]
   },
@@ -237,33 +264,6 @@
      "id": "cPgO3F-I69Y",
      "title": "La foi aux Livres d'Allahﷻ 🎙️ Salman Bassa",
      "date": "2026-12-28T12:23:32Z"
-    },
-    {
-     "id": "NpxhdhwklEE",
-     "title": "La foi aux Anges 🎙️ Salman Bassa",
-     "date": "2026-12-27T08:56:05Z"
-    }
-   ]
-  },
-  {
-   "handle": "SavantsSunnah",
-   "title": "Les Savants de la Sunnah ",
-   "videos": [
-    {
-     "id": "S9pxbMl8Ss4",
-     "title": "Vos leçons, à votre façon !",
-     "date": "2026-12-27T19:36:55Z"
-    }
-   ]
-  },
-  {
-   "handle": "ilyesabousouheyl",
-   "title": "Ilyes Abou Souheyl",
-   "videos": [
-    {
-     "id": "qadwkmuNTQ0",
-     "title": "40-Vouloir le bien des autres : une condition de la foi",
-     "date": "2026-12-27T09:00:23Z"
     }
    ]
   }
