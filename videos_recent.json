@@ -1,26 +1,30 @@
 {
- "generated_at": "2026-12-31T13:59:46+00:00",
+ "generated_at": "2027-01-01T14:39:02+00:00",
  "channels": [
-  {
-   "handle": "Abdullahalalbani",
-   "title": "Abdullah Al Albani",
-   "videos": [
-    {
-     "id": "nMFZtM0Ylgc",
-     "title": "Les causes du bonheur - Sheykh Mansour Al-Khaalidi",
-     "date": "2026-12-31T13:52:09Z"
-    },
-    {
-     "id": "FXPqgUBarJ4",
-     "title": "Les 40 Nawawi - Hadith 15",
-     "date": "2026-12-31T08:10:20Z"
-    }
-   ]
-  },
   {
    "handle": "alafasy",
    "title": "Alafasy",
    "videos": [
+    {
+     "id": "_6SJWGBgNBY",
+     "title": "سورة الأنعام الشيخ مشاري راشد العفاسي 1424هـ 2003م | Surah Al-An'am Alafasy",
+     "date": "2027-01-01T13:00:33Z"
+    },
+    {
+     "id": "8Whc3yUfQZk",
+     "title": "سورة طه | ﴿ويسألونك عن الجبال فقل ينسفها ربي نسفا﴾ — مشاري راشد العفاسي 1431هـ",
+     "date": "2027-01-01T12:30:13Z"
+    },
+    {
+     "id": "LsNLRi5yoRQ",
+     "title": "زيارة لإذاعة القرآن بالرياض صوت القرآن الذي رافق الأجيال لأكثر من نصف قرن | مشاري راشد العفاسي",
+     "date": "2027-01-01T10:02:46Z"
+    },
+    {
+     "id": "5cLRKIlZXgc",
+     "title": "سورة طه | ﴿ومن أعرض عن ذكري فإن له معيشة ضنكا﴾ — مشاري راشد العفاسي 1431هـ",
+     "date": "2027-01-01T08:43:07Z"
+    },
     {
      "id": "QfKuzPJ5BN8",
      "title": "سورة المائدة الشيخ مشاري راشد العفاسي 1424هـ 2003م | Surah Al-Ma'idah Alafasy",
@@ -60,21 +64,6 @@
      "id": "1f6BpzbesGw",
      "title": "سورة هود | ﴿ولئن أذقنا الإنسان منا رحمة ثم نزعناها منه إنه ليئوس كفور﴾ — مشاري راشد العفاسي 1426هـ",
      "date": "2026-12-30T08:46:35Z"
-    },
-    {
-     "id": "DutNMOWQoME",
-     "title": "سورة ق | ﴿ادخلوها بسلام ذلك يوم الخلود﴾ — مشاري راشد العفاسي 1431هـ",
-     "date": "2026-12-29T18:30:36Z"
-    },
-    {
-     "id": "UD6M8NcNnJY",
-     "title": "سورة ق | ﴿أفلم ينظروا إلى السماء فوقهم كيف بنيناها وزيناها﴾ — مشاري راشد العفاسي 1431هـ",
-     "date": "2026-12-29T08:38:32Z"
-    },
-    {
-     "id": "tezSVGtYOkQ",
-     "title": "سورة آل عمران الشيخ مشاري راشد العفاسي 1424هـ 2003م | Surah Aal-e-Imran Alafasy",
-     "date": "2026-12-29T03:29:40Z"
     }
    ]
   },
@@ -82,6 +71,31 @@
    "handle": "islamlegifere",
    "title": "ISLAM LÉGIFÉRÉ",
    "videos": [
+    {
+     "id": "2gj9tyK-6q4",
+     "title": "14 - Hadiths sur le repentir",
+     "date": "2027-01-01T10:00:09Z"
+    },
+    {
+     "id": "PakzHXqFLn0",
+     "title": "Les causes du bonheur - Cheikh Mansour Al-Khalidi",
+     "date": "2027-01-01T08:23:06Z"
+    },
+    {
+     "id": "Wetwgh3r8gg",
+     "title": "16- Elle évite la mixité inconsidérée avec les hommes",
+     "date": "2027-01-01T07:05:20Z"
+    },
+    {
+     "id": "gGYtY0N3skU",
+     "title": "Les mises en garde en Islam - Abd Rahman Abu 'Imrân حفظه االه",
+     "date": "2026-12-31T17:37:53Z"
+    },
+    {
+     "id": "dn_uxaBNhYw",
+     "title": "51- La conciliation",
+     "date": "2026-12-31T17:00:32Z"
+    },
     {
      "id": "3AP6fDq5B4A",
      "title": "13- Hadiths sur le repentir",
@@ -106,41 +120,27 @@
      "id": "EHQWesGN4LY",
      "title": "12- Hadiths sur le repentir",
      "date": "2026-12-30T10:00:22Z"
+    }
+   ]
+  },
+  {
+   "handle": "gghuraba",
+   "title": "ghuraba",
+   "videos": [
+    {
+     "id": "NKTPxy6YfZc",
+     "title": "QUI te dit qu'Allah ne te PARDONNERA pas ? | Cheikh Aziz Farhan Al-Anizi",
+     "date": "2027-01-01T06:45:24Z"
     },
     {
-     "id": "53y--9giHkg",
-     "title": "Conseils aux musulmans vivant en terre de kufr - Cheikh Mohamed Ibn Hadi Al Madkhali حفظه الله",
-     "date": "2026-12-29T20:28:43Z"
+     "id": "G8gI1YOOjhw",
+     "title": "Si tu fais ÇA, ta FEMME finira par te DÉTESTER, même si tu es GENTIL | Cheikh Salih Al-Shaykh",
+     "date": "2026-12-31T16:18:48Z"
     },
     {
-     "id": "W8VuYeqmOHo",
-     "title": "49- La mise sous tutelle",
-     "date": "2026-12-29T17:00:24Z"
-    },
-    {
-     "id": "6NSRhOuB8QQ",
-     "title": "73 groupes : 1 au paradis et 72 en enfer - Cheikh Tchalabi",
-     "date": "2026-12-29T11:55:00Z"
-    },
-    {
-     "id": "NHNknWXYXGk",
-     "title": "11- Hadiths sur le repentir",
-     "date": "2026-12-29T10:00:04Z"
-    },
-    {
-     "id": "fE3DHo6eGAs",
-     "title": "Celui qui s'oppose au messager d'Allah ﷺ - Cheikh Sâlih Sindî #islam",
-     "date": "2026-12-29T09:27:19Z"
-    },
-    {
-     "id": "lluA_L33g9w",
-     "title": "Recommandation du Shaykh Walid Boughdadi  a l’égard de notre grand frère Abd Al-Ghaffar Abou Salama",
-     "date": "2026-12-29T07:43:58Z"
-    },
-    {
-     "id": "3xof-hmhboU",
-     "title": "1- L’histoire de Salmân al-Fârisî (Le chercheur de vérité)",
-     "date": "2026-12-28T21:40:24Z"
+     "id": "GN3YvuCDOLE",
+     "title": "Maladie, deuil, travail perdu : est-ce qu'Allah me PUNIT ? | Cheikh Aziz Farhan Al-Anizi",
+     "date": "2026-12-30T11:04:00Z"
     }
    ]
   },
@@ -149,14 +149,72 @@
    "title": "Savants Sunnah Institut ",
    "videos": [
     {
+     "id": "UgJOOp9ktt4",
+     "title": "Comment retenir le vocabulaire arabe ? 8 conseils simples",
+     "date": "2026-12-31T20:39:19Z"
+    },
+    {
      "id": "vvsf3XJEyc8",
      "title": "💬 Que veut dire ce mot ?",
      "date": "2026-12-30T20:29:27Z"
+    }
+   ]
+  },
+  {
+   "handle": "MosquéeAbouBakrEssedik",
+   "title": "Mosquée Abou Bakr Essedik",
+   "videos": [
+    {
+     "id": "bTUtT9lVwUg",
+     "title": "Les caractéristiques physiques du Prophète ﷺ",
+     "date": "2026-12-31T18:58:14Z"
     },
     {
-     "id": "ypXw_5ytHZM",
-     "title": "QUI a cassé la vitre ?! #apprendrelarabe #apprendre",
-     "date": "2026-12-29T11:42:47Z"
+     "id": "4UEBAivrjJk",
+     "title": "Explication du chapitre de l'ascétisme et de la scrupulosité (2/2)",
+     "date": "2026-12-31T18:53:17Z"
+    },
+    {
+     "id": "-ZrtYjEFNes",
+     "title": "Explication du chapitre de l'ascétisme et de la scrupulosité (1/2)",
+     "date": "2026-12-31T18:50:35Z"
+    },
+    {
+     "id": "w5ti8eXvDAw",
+     "title": "Le relàchement spirituel : ses manifestations,ses cause et ses remèdes",
+     "date": "2026-12-31T18:28:20Z"
+    }
+   ]
+  },
+  {
+   "handle": "omradusavoir",
+   "title": "Omra DuSavoir",
+   "videos": [
+    {
+     "id": "O3gdkFwD-Ac",
+     "title": "Le poste dont tout le monde rêvait, il n'en voulait pas - Cheikh ‘Abdelmouhsin Al-‘Abbâd",
+     "date": "2026-12-31T18:46:53Z"
+    },
+    {
+     "id": "zE6GI-mbdVY",
+     "title": "Il te sourit chaque jour… et personne ne sait qu'il est dans le besoin",
+     "date": "2026-12-31T17:57:36Z"
+    }
+   ]
+  },
+  {
+   "handle": "Abdullahalalbani",
+   "title": "Abdullah Al Albani",
+   "videos": [
+    {
+     "id": "nMFZtM0Ylgc",
+     "title": "Les causes du bonheur - Sheykh Mansour Al-Khaalidi",
+     "date": "2026-12-31T13:52:09Z"
+    },
+    {
+     "id": "FXPqgUBarJ4",
+     "title": "Les 40 Nawawi - Hadith 15",
+     "date": "2026-12-31T08:10:20Z"
     }
    ]
   },
@@ -168,11 +226,6 @@
      "id": "4VjPGEl5wgE",
      "title": "🎙️Les buffets à volonté sont-ils permis en Islam ? Cheikh 'Aziz Farhan Al 'Anizi",
      "date": "2026-12-30T18:25:20Z"
-    },
-    {
-     "id": "bE1xQ5JrYhk",
-     "title": "🎙️La bienfaisance envers les parents ne s'arrête pas à leur mort ! Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-12-29T20:35:28Z"
     }
    ]
   },
@@ -184,11 +237,6 @@
      "id": "6_QoFdLWsPM",
      "title": "LA CITADELLE DU MARIAGE #1 : INTRODUCTION | Mouqabala",
      "date": "2026-12-30T17:48:55Z"
-    },
-    {
-     "id": "Kh2LPPsBaxA",
-     "title": "L’éducation de l’enfant",
-     "date": "2026-12-29T19:16:32Z"
     }
    ]
   },
@@ -216,54 +264,6 @@
      "id": "4o9vnVUWuoQ",
      "title": "30 décembre 2026",
      "date": "2026-12-30T14:56:18Z"
-    }
-   ]
-  },
-  {
-   "handle": "gghuraba",
-   "title": "ghuraba",
-   "videos": [
-    {
-     "id": "GN3YvuCDOLE",
-     "title": "Comment savoir si Allah t'ÉPROUVE ou te PUNIT ? | Cheikh Aziz Farhan Al-Anizi",
-     "date": "2026-12-30T11:04:00Z"
-    },
-    {
-     "id": "4J8_P_RMqrw",
-     "title": "Graine de NIGELLE (habba sawda) : ce que le Prophète ﷺ en a dit | Cheikh Abd ar-Razzaq al-Badr",
-     "date": "2026-12-29T17:00:20Z"
-    },
-    {
-     "id": "4yyU3ANm4uY",
-     "title": "Un SEUL élève à MÉDINE, un autre un jour de PLUIE : deux cheikhs, une leçon | Cheikh Musaid at-Tayar",
-     "date": "2026-12-29T11:38:35Z"
-    }
-   ]
-  },
-  {
-   "handle": "omradusavoir",
-   "title": "Omra DuSavoir",
-   "videos": [
-    {
-     "id": "Iya83fgyzrY",
-     "title": "Comment Abou Houreyra a-t-il rapporté autant de hadiths en si peu de temps ? - Podcast #18",
-     "date": "2026-12-29T19:44:20Z"
-    },
-    {
-     "id": "zsEBT4Nw69o",
-     "title": "Hijra : suffit-il de changer de pays pour se rapprocher d’Allah ? - Podcast #17",
-     "date": "2026-12-29T19:21:58Z"
-    }
-   ]
-  },
-  {
-   "handle": "lesentierdusalut",
-   "title": "Sentier du Salut",
-   "videos": [
-    {
-     "id": "DWQYxit8QdE",
-     "title": "🎥 Tafsir sourate An-Najm n°25 - Le Seigneur de Sirius",
-     "date": "2026-12-29T15:00:32Z"
     }
    ]
   }
