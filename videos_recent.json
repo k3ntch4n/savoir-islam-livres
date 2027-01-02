@@ -1,10 +1,20 @@
 {
- "generated_at": "2027-01-01T14:39:02+00:00",
+ "generated_at": "2027-01-02T13:12:11+00:00",
  "channels": [
   {
    "handle": "alafasy",
    "title": "Alafasy",
    "videos": [
+    {
+     "id": "8FmHLvVBMrE",
+     "title": "سورة الأعراف الشيخ مشاري راشد العفاسي 1424هـ 2003م | Surah Al-A'raf Alafasy",
+     "date": "2027-01-02T13:00:34Z"
+    },
+    {
+     "id": "LMSa-tup_Ow",
+     "title": "سورة فصلت | ﴿إن الذين آمنوا وعملوا الصالحات لهم أجر غير ممنون﴾ — مشاري راشد العفاسي 1429هـ",
+     "date": "2027-01-02T09:00:31Z"
+    },
     {
      "id": "_6SJWGBgNBY",
      "title": "سورة الأنعام الشيخ مشاري راشد العفاسي 1424هـ 2003م | Surah Al-An'am Alafasy",
@@ -44,26 +54,74 @@
      "id": "3nJM2lu6cB4",
      "title": "خواتيم سورة القصص | مشاري راشد العفاسي",
      "date": "2026-12-30T21:37:24Z"
+    }
+   ]
+  },
+  {
+   "handle": "gghuraba",
+   "title": "ghuraba",
+   "videos": [
+    {
+     "id": "1CvCx9XfExk",
+     "title": "Un \"ANGE\" venait le chercher chaque SOIR… puis son cheikh l'a SUIVI | Cheikh al-Usaymi",
+     "date": "2027-01-02T12:48:14Z"
     },
     {
-     "id": "noNUBK95L0Q",
-     "title": "سورة القصص أبي الحارث عن الكسائي - مشاري راشد العفاسي | Surah Al-Qasas Alafasy",
-     "date": "2026-12-30T15:00:37Z"
+     "id": "gi7w_jNPS3M",
+     "title": "Le mari qui HUMILIE sa femme et INSULTE sa famille : que dit l'islam ? | Cheikh Ibn Uthaymîn",
+     "date": "2027-01-01T16:31:04Z"
     },
     {
-     "id": "jcd7BkITrDs",
-     "title": "سورة النساء الشيخ مشاري راشد العفاسي 1424هـ 2003م | Surah An-Nisa Alafasy",
-     "date": "2026-12-30T15:00:07Z"
+     "id": "NKTPxy6YfZc",
+     "title": "QUI te dit qu'Allah ne te PARDONNERA pas ? | Cheikh Aziz Farhan Al-Anizi",
+     "date": "2027-01-01T06:45:24Z"
     },
     {
-     "id": "dyE0Y00K9Q4",
-     "title": "سورة إبراهيم | ﴿وإن تعدوا نعمة الله لا تحصوها﴾ — مشاري راشد العفاسي 1431هـ",
-     "date": "2026-12-30T12:30:17Z"
+     "id": "G8gI1YOOjhw",
+     "title": "Si tu fais ÇA, ta FEMME finira par te DÉTESTER, même si tu es GENTIL | Cheikh Salih Al-Shaykh",
+     "date": "2026-12-31T16:18:48Z"
+    }
+   ]
+  },
+  {
+   "handle": "omradusavoir",
+   "title": "Omra DuSavoir",
+   "videos": [
+    {
+     "id": "KAKhcqsFru4",
+     "title": "Pas le temps d'apprendre ta religion ? Voici la méthode d'Omar ibn Al-Khattab",
+     "date": "2027-01-02T11:51:11Z"
     },
     {
-     "id": "1f6BpzbesGw",
-     "title": "سورة هود | ﴿ولئن أذقنا الإنسان منا رحمة ثم نزعناها منه إنه ليئوس كفور﴾ — مشاري راشد العفاسي 1426هـ",
-     "date": "2026-12-30T08:46:35Z"
+     "id": "iFisahcLRCE",
+     "title": "Ton voisin aurait presque pu hériter de toi",
+     "date": "2027-01-01T23:04:22Z"
+    },
+    {
+     "id": "i8OWz7ZyEZI",
+     "title": "La porte de la Kaaba cache une histoire que peu de gens connaissent…",
+     "date": "2027-01-01T18:26:02Z"
+    },
+    {
+     "id": "O3gdkFwD-Ac",
+     "title": "Le poste dont tout le monde rêvait, il n'en voulait pas - Cheikh ‘Abdelmouhsin Al-‘Abbâd",
+     "date": "2026-12-31T18:46:53Z"
+    },
+    {
+     "id": "zE6GI-mbdVY",
+     "title": "Il te sourit chaque jour… et personne ne sait qu'il est dans le besoin",
+     "date": "2026-12-31T17:57:36Z"
+    }
+   ]
+  },
+  {
+   "handle": "islam_les_sentiers_du_savoir",
+   "title": "Islam Les Sentiers du Savoir",
+   "videos": [
+    {
+     "id": "PooaSXSfT6Q",
+     "title": "LES INSUFFLATIONS DE SHAYTAN (IBN TAYMIYYAH)",
+     "date": "2027-01-02T10:56:02Z"
     }
    ]
   },
@@ -71,6 +129,26 @@
    "handle": "islamlegifere",
    "title": "ISLAM LÉGIFÉRÉ",
    "videos": [
+    {
+     "id": "-zpOC-jqjrE",
+     "title": "15- Hadiths sur le repentir",
+     "date": "2027-01-02T10:00:28Z"
+    },
+    {
+     "id": "xF4HShfC-8s",
+     "title": "17- Elle ne serre la main à aucun homme hormis ces \" Mahrams \"",
+     "date": "2027-01-02T07:00:00Z"
+    },
+    {
+     "id": "Hn5Zvp-1w1o",
+     "title": "L'importance de la sincérité - Abd Al Majid Abou Safiya",
+     "date": "2027-01-01T20:47:43Z"
+    },
+    {
+     "id": "gMOKyh0D2EQ",
+     "title": "52- Le mandat",
+     "date": "2027-01-01T17:00:18Z"
+    },
     {
      "id": "2gj9tyK-6q4",
      "title": "14 - Hadiths sur le repentir",
@@ -105,42 +183,43 @@
      "id": "cN1ORfmZfvg",
      "title": "CONSEILS EN CETTE PÉRIODE DE FIN D'ANNÉE - Shaykh Tchalabi حفظه الله",
      "date": "2026-12-30T21:09:12Z"
-    },
-    {
-     "id": "q6PUWrS7R38",
-     "title": "La guidée (partie 2) - Cheikh Tchalabi",
-     "date": "2026-12-30T17:59:36Z"
-    },
-    {
-     "id": "h9pY8eGuLuQ",
-     "title": "50- La mise sous tutelle suite",
-     "date": "2026-12-30T17:00:03Z"
-    },
-    {
-     "id": "EHQWesGN4LY",
-     "title": "12- Hadiths sur le repentir",
-     "date": "2026-12-30T10:00:22Z"
     }
    ]
   },
   {
-   "handle": "gghuraba",
-   "title": "ghuraba",
+   "handle": "LaCitadelledelaFoi",
+   "title": "La Citadelle de la Foi",
    "videos": [
     {
-     "id": "NKTPxy6YfZc",
-     "title": "QUI te dit qu'Allah ne te PARDONNERA pas ? | Cheikh Aziz Farhan Al-Anizi",
-     "date": "2027-01-01T06:45:24Z"
+     "id": "DU-A1PFV5Kk",
+     "title": "Le leadership de ton enfant se construit dès son plus jeune âge !",
+     "date": "2027-01-01T19:48:41Z"
+    }
+   ]
+  },
+  {
+   "handle": "MosquéeAbouBakrEssedik",
+   "title": "Mosquée Abou Bakr Essedik",
+   "videos": [
+    {
+     "id": "w5ti8eXvDAw",
+     "title": "Le relàchement spirituel : ses manifestations,ses cause et ses remèdes",
+     "date": "2027-01-01T18:05:09Z"
     },
     {
-     "id": "G8gI1YOOjhw",
-     "title": "Si tu fais ÇA, ta FEMME finira par te DÉTESTER, même si tu es GENTIL | Cheikh Salih Al-Shaykh",
-     "date": "2026-12-31T16:18:48Z"
+     "id": "bTUtT9lVwUg",
+     "title": "Les caractéristiques physiques du Prophète ﷺ",
+     "date": "2026-12-31T18:58:14Z"
     },
     {
-     "id": "GN3YvuCDOLE",
-     "title": "Maladie, deuil, travail perdu : est-ce qu'Allah me PUNIT ? | Cheikh Aziz Farhan Al-Anizi",
-     "date": "2026-12-30T11:04:00Z"
+     "id": "4UEBAivrjJk",
+     "title": "Explication du chapitre de l'ascétisme et de la scrupulosité (2/2)",
+     "date": "2026-12-31T18:53:17Z"
+    },
+    {
+     "id": "-ZrtYjEFNes",
+     "title": "Explication du chapitre de l'ascétisme et de la scrupulosité (1/2)",
+     "date": "2026-12-31T18:50:35Z"
     }
    ]
   },
@@ -161,48 +240,6 @@
    ]
   },
   {
-   "handle": "MosquéeAbouBakrEssedik",
-   "title": "Mosquée Abou Bakr Essedik",
-   "videos": [
-    {
-     "id": "bTUtT9lVwUg",
-     "title": "Les caractéristiques physiques du Prophète ﷺ",
-     "date": "2026-12-31T18:58:14Z"
-    },
-    {
-     "id": "4UEBAivrjJk",
-     "title": "Explication du chapitre de l'ascétisme et de la scrupulosité (2/2)",
-     "date": "2026-12-31T18:53:17Z"
-    },
-    {
-     "id": "-ZrtYjEFNes",
-     "title": "Explication du chapitre de l'ascétisme et de la scrupulosité (1/2)",
-     "date": "2026-12-31T18:50:35Z"
-    },
-    {
-     "id": "w5ti8eXvDAw",
-     "title": "Le relàchement spirituel : ses manifestations,ses cause et ses remèdes",
-     "date": "2026-12-31T18:28:20Z"
-    }
-   ]
-  },
-  {
-   "handle": "omradusavoir",
-   "title": "Omra DuSavoir",
-   "videos": [
-    {
-     "id": "O3gdkFwD-Ac",
-     "title": "Le poste dont tout le monde rêvait, il n'en voulait pas - Cheikh ‘Abdelmouhsin Al-‘Abbâd",
-     "date": "2026-12-31T18:46:53Z"
-    },
-    {
-     "id": "zE6GI-mbdVY",
-     "title": "Il te sourit chaque jour… et personne ne sait qu'il est dans le besoin",
-     "date": "2026-12-31T17:57:36Z"
-    }
-   ]
-  },
-  {
    "handle": "Abdullahalalbani",
    "title": "Abdullah Al Albani",
    "videos": [
@@ -215,55 +252,6 @@
      "id": "FXPqgUBarJ4",
      "title": "Les 40 Nawawi - Hadith 15",
      "date": "2026-12-31T08:10:20Z"
-    }
-   ]
-  },
-  {
-   "handle": "fatwasfr",
-   "title": "FatwasFr",
-   "videos": [
-    {
-     "id": "4VjPGEl5wgE",
-     "title": "🎙️Les buffets à volonté sont-ils permis en Islam ? Cheikh 'Aziz Farhan Al 'Anizi",
-     "date": "2026-12-30T18:25:20Z"
-    }
-   ]
-  },
-  {
-   "handle": "LaCitadelledelaFoi",
-   "title": "La Citadelle de la Foi",
-   "videos": [
-    {
-     "id": "6_QoFdLWsPM",
-     "title": "LA CITADELLE DU MARIAGE #1 : INTRODUCTION | Mouqabala",
-     "date": "2026-12-30T17:48:55Z"
-    }
-   ]
-  },
-  {
-   "handle": "BilalAbouHafsa",
-   "title": "Bilal Abou Hafsa",
-   "videos": [
-    {
-     "id": "lf7RPTH69ZA",
-     "title": "Session « Ramadan pas à pas »",
-     "date": "2026-12-30T16:01:17Z"
-    }
-   ]
-  },
-  {
-   "handle": "Abu_junayd",
-   "title": "Abu_junayd",
-   "videos": [
-    {
-     "id": "J7D6b6684VA",
-     "title": "30 décembre 2026",
-     "date": "2026-12-30T14:57:05Z"
-    },
-    {
-     "id": "4o9vnVUWuoQ",
-     "title": "30 décembre 2026",
-     "date": "2026-12-30T14:56:18Z"
     }
    ]
   }
